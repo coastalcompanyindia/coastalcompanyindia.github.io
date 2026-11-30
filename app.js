@@ -20,7 +20,7 @@
     ],
     wa_btn: ['WhatsApp us', 'WhatsApp ಮಾಡಿ', 'WhatsApp செய்யுங்கள்'],
     privacy: ['Privacy policy', 'ಗೌಪ್ಯತಾ ನೀತಿ', 'தனியுரிமைக் கொள்கை'],
-    hero_eyebrow: ['Dottakamanahalli · Bangalore', 'ದೊಡ್ಡಕಮ್ಮನಹಳ್ಳಿ · ಬೆಂಗಳೂರು', 'தொட்டகம்மனஹள்ளி · பெங்களூரு'],
+    hero_eyebrow: ['Bangalore', 'ಬೆಂಗಳೂರು', 'பெங்களூரு'],
     hero_title: ['Fresh from the coast, delivered to you.', 'ಕರಾವಳಿಯಿಂದ ತಾಜಾ, ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ.', 'கடற்கரையிலிருந்து புதிதாக, உங்கள் வீட்டு வாசலுக்கு.'],
     hero_sub: [
       'Pre-book fish, prawns, crab and squid before 9 AM. We clean and cut it the way you cook, weigh it, and deliver it the same day.',
@@ -134,10 +134,10 @@
       '8903751421 ಗೆ WhatsApp ಅಥವಾ ಕರೆ ಮಾಡಿ, ಅಥವಾ coastalcompanyindia@gmail.com ಗೆ ಇಮೇಲ್ ಮಾಡಿ.',
       '8903751421 க்கு WhatsApp அல்லது அழைக்கவும், அல்லது coastalcompanyindia@gmail.com க்கு மின்னஞ்சல் செய்யவும்.'
     ],
-    a4: ['Anywhere within 25 km of Dottakamanahalli, Bangalore.', 'ದೊಡ್ಡಕಮ್ಮನಹಳ್ಳಿ, ಬೆಂಗಳೂರಿನಿಂದ 25 ಕಿ.ಮೀ ಒಳಗೆ ಎಲ್ಲಿಯಾದರೂ.', 'தொட்டகம்மனஹள்ளி, பெங்களூருவிலிருந்து 25 கி.மீ.க்குள் எங்கும்.'],
+    a4: ['Anywhere within 25 km of our shop in Bangalore.', 'ಬೆಂಗಳೂರಿನ ನಮ್ಮ ಅಂಗಡಿಯಿಂದ 25 ಕಿ.ಮೀ ಒಳಗೆ ಎಲ್ಲಿಯಾದರೂ.', 'பெங்களூருவில் உள்ள எங்கள் கடையிலிருந்து 25 கி.மீ.க்குள் எங்கும்.'],
     tagline: ['Fresh from the coast, delivered to you.', 'ಕರಾವಳಿಯಿಂದ ತಾಜಾ, ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ.', 'கடற்கரையிலிருந்து புதிதாக, உங்கள் வாசலுக்கு.'],
     foot_visit: ['Find us', 'ನಮ್ಮ ವಿಳಾಸ', 'எங்கள் முகவரி'],
-    foot_addr: ['Dottakamanahalli, Bangalore', 'ದೊಡ್ಡಕಮ್ಮನಹಳ್ಳಿ, ಬೆಂಗಳೂರು', 'தொட்டகம்மனஹள்ளி, பெங்களூரு'],
+    foot_addr: ['Bangalore', 'ಬೆಂಗಳೂರು', 'பெங்களூரு'],
     foot_hours_t: ['Bookings', 'ಬುಕಿಂಗ್', 'முன்பதிவு'],
     credits_t: ['Photo credits', 'ಫೋಟೋ ಕೃಪೆ', 'புகைப்பட நன்றி'],
     credits_d: [

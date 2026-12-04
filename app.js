@@ -20,13 +20,7 @@
     ],
     wa_btn: ['WhatsApp us', 'WhatsApp ಮಾಡಿ', 'WhatsApp செய்யுங்கள்'],
     privacy: ['Privacy policy', 'ಗೌಪ್ಯತಾ ನೀತಿ', 'தனியுரிமைக் கொள்கை'],
-    hero_eyebrow: ['Bangalore', 'ಬೆಂಗಳೂರು', 'பெங்களூரு'],
     hero_title: ['Fresh from the coast, delivered to you.', 'ಕರಾವಳಿಯಿಂದ ತಾಜಾ, ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ.', 'கடற்கரையிலிருந்து புதிதாக, உங்கள் வீட்டு வாசலுக்கு.'],
-    hero_sub: [
-      'Pre-book fish, prawns, crab and squid before 9 AM. We clean and cut it the way you cook, weigh it, and deliver it the same day.',
-      'ಬೆಳಿಗ್ಗೆ 9ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಏಡಿ, ಬೊಂಡಾಸ್ ಮುಂಗಡ ಬುಕ್ ಮಾಡಿ. ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಕತ್ತರಿಸಿ, ತೂಕ ಮಾಡಿ, ಅದೇ ದಿನ ತಲುಪಿಸುತ್ತೇವೆ.',
-      'காலை 9 மணிக்குள் மீன், இறால், நண்டு, கணவாய் முன்பதிவு செய்யுங்கள். நீங்கள் சமைக்கும் விதத்தில் சுத்தம் செய்து வெட்டி, எடை போட்டு, அதே நாளில் கொண்டு வருகிறோம்.'
-    ],
     cta_app: ['Get the Android app', 'ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್ ಪಡೆಯಿರಿ', 'ஆண்ட்ராய்டு ஆப் பெறுங்கள்'],
     cta_catch: ["See today's catch", 'ಇಂದಿನ ಮೀನು ನೋಡಿ', 'இன்றைய மீன்களைப் பாருங்கள்'],
     clock_open: ["Today's booking closes in", 'ಇಂದಿನ ಬುಕಿಂಗ್ ಮುಚ್ಚಲು ಉಳಿದಿದೆ', 'இன்றைய முன்பதிவு முடிய'],
@@ -41,11 +35,6 @@
     badge3: ['Within 25 km', '25 ಕಿ.ಮೀ ಒಳಗೆ', '25 கி.மீ.க்குள்'],
     catch_eyebrow: ['Priced fresh every morning', 'ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ ಹೊಸ ಬೆಲೆ', 'தினமும் காலை புதிய விலை'],
     catch_title: ["Today's catch", 'ಇಂದಿನ ಮೀನು', 'இன்றைய மீன்கள்'],
-    catch_sub: [
-      'Prices are per kg before cleaning. Your final bill is made after weighing.',
-      'ಬೆಲೆ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲಿನ ಪ್ರತಿ ಕೆ.ಜಿಗೆ. ತೂಕದ ನಂತರ ಅಂತಿಮ ಬಿಲ್.',
-      'விலை சுத்தம் செய்வதற்கு முன் ஒரு கிலோவுக்கு. எடைக்குப் பின் இறுதி பில்.'
-    ],
     all: ['All', 'ಎಲ್ಲಾ', 'அனைத்தும்'],
     per_kg: ['/ kg', '/ ಕೆ.ಜಿ', '/ கிலோ'],
     sold_out: ['Not today', 'ಇಂದು ಇಲ್ಲ', 'இன்று இல்லை'],
@@ -58,10 +47,6 @@
     how_title: ['How pre-booking works', 'ಮುಂಗಡ ಬುಕಿಂಗ್ ಹೇಗೆ', 'முன்பதிவு எப்படி'],
     s1_t: ['Book before 9 AM', 'ಬೆಳಿಗ್ಗೆ 9ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ', 'காலை 9க்குள் முன்பதிவு'],
     s1_d: ['Choose your seafood, how it is cut, and a delivery slot in the app.', 'ಆ್ಯಪ್‌ನಲ್ಲಿ ಮೀನು, ಕತ್ತರಿಸುವ ರೀತಿ ಮತ್ತು ಸಮಯ ಆಯ್ಕೆ ಮಾಡಿ.', 'ஆப்பில் கடல் உணவு, வெட்டும் முறை, நேரத்தைத் தேர்வு செய்யுங்கள்.'],
-    s2_t: ['We clean and cut', 'ನಾವು ಸ್ವಚ್ಛಗೊಳಿಸಿ ಕತ್ತರಿಸುತ್ತೇವೆ', 'சுத்தம் செய்து வெட்டுகிறோம்'],
-    s2_d: ['Done fresh at our shop, exactly the way you asked.', 'ನಮ್ಮ ಅಂಗಡಿಯಲ್ಲಿ, ನೀವು ಕೇಳಿದಂತೆಯೇ.', 'எங்கள் கடையில், நீங்கள் கேட்டபடியே.'],
-    s3_t: ['Weighed, final bill', 'ತೂಕ, ಅಂತಿಮ ಬಿಲ್', 'எடை, இறுதி பில்'],
-    s3_d: ['You pay only for the real weight. No guesswork.', 'ನಿಜವಾದ ತೂಕಕ್ಕೆ ಮಾತ್ರ ಪಾವತಿ.', 'உண்மையான எடைக்கு மட்டுமே கட்டணம்.'],
     s4_t: ['At your door', 'ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ', 'உங்கள் வாசலில்'],
     s4_d: ['Pay by UPI or cash when it arrives.', 'ಬಂದಾಗ UPI ಅಥವಾ ನಗದಿನಲ್ಲಿ ಪಾವತಿಸಿ.', 'வந்ததும் UPI அல்லது பணமாகச் செலுத்துங்கள்.'],
     cuts_title: ['Cut the way you cook', 'ನಿಮ್ಮ ಅಡುಗೆಗೆ ತಕ್ಕ ಕಟ್', 'உங்கள் சமையலுக்கு ஏற்ற வெட்டு'],
@@ -111,9 +96,9 @@
     ],
     q2: ['Why can the final bill differ from the estimate?', 'ಅಂತಿಮ ಬಿಲ್ ಅಂದಾಜಿಗಿಂತ ಏಕೆ ಬೇರೆ ಆಗಬಹುದು?', 'இறுதி பில் மதிப்பீட்டிலிருந்து ஏன் மாறலாம்?'],
     a2: [
-      'Seafood is priced per kg before cleaning. We weigh your order at the shop and you pay for the real weight.',
-      'ಬೆಲೆ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲಿನ ಪ್ರತಿ ಕೆ.ಜಿಗೆ. ಅಂಗಡಿಯಲ್ಲಿ ತೂಕ ಮಾಡಿ, ನಿಜವಾದ ತೂಕಕ್ಕೆ ಪಾವತಿಸುತ್ತೀರಿ.',
-      'விலை சுத்தம் செய்வதற்கு முன் ஒரு கிலோவுக்கு. கடையில் எடை போட்டு, உண்மையான எடைக்கு செலுத்துகிறீர்கள்.'
+      'Seafood is priced per kg. We weigh your order at the shop before cleaning it, and you pay for that real weight.',
+      'ಬೆಲೆ ಪ್ರತಿ ಕೆ.ಜಿಗೆ. ಅಂಗಡಿಯಲ್ಲಿ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ಆ ನಿಜವಾದ ತೂಕಕ್ಕೆ ಪಾವತಿಸುತ್ತೀರಿ.',
+      'விலை ஒரு கிலோவுக்கு. கடையில் சுத்தம் செய்வதற்கு முன் எடை போட்டு, அந்த உண்மையான எடைக்கு செலுத்துகிறீர்கள்.'
     ],
     q3: ['Do you sell other groceries?', 'ಬೇರೆ ದಿನಸಿ ಮಾರುತ್ತೀರಾ?', 'மற்ற மளிகைப் பொருட்கள் விற்கிறீர்களா?'],
     a3: [
@@ -130,9 +115,9 @@
     ],
     q6: ['How do I contact you?', 'ನಿಮ್ಮನ್ನು ಹೇಗೆ ಸಂಪರ್ಕಿಸುವುದು?', 'உங்களை எப்படி தொடர்பு கொள்வது?'],
     a6: [
-      'WhatsApp or call us on 8903751421, or email coastalcompanyindia@gmail.com.',
-      '8903751421 ಗೆ WhatsApp ಅಥವಾ ಕರೆ ಮಾಡಿ, ಅಥವಾ coastalcompanyindia@gmail.com ಗೆ ಇಮೇಲ್ ಮಾಡಿ.',
-      '8903751421 க்கு WhatsApp அல்லது அழைக்கவும், அல்லது coastalcompanyindia@gmail.com க்கு மின்னஞ்சல் செய்யவும்.'
+      'WhatsApp or call our {town} shop on {phone}, or email coastalcompanyindia@gmail.com.',
+      'ನಮ್ಮ {town} ಅಂಗಡಿಗೆ {phone} ಗೆ WhatsApp ಅಥವಾ ಕರೆ ಮಾಡಿ, ಅಥವಾ coastalcompanyindia@gmail.com ಗೆ ಇಮೇಲ್ ಮಾಡಿ.',
+      'எங்கள் {town} கடைக்கு {phone} க்கு WhatsApp அல்லது அழைக்கவும், அல்லது coastalcompanyindia@gmail.com க்கு மின்னஞ்சல் செய்யவும்.'
     ],
     a4: [
       'Anywhere within 25 km of our shop in Bangalore. Further away? Put your pin on the map and tap "Notify me when you come". We will tell you when we start delivering there.',
@@ -147,7 +132,7 @@
     ],
     tagline: ['Fresh from the coast, delivered to you.', 'ಕರಾವಳಿಯಿಂದ ತಾಜಾ, ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ.', 'கடற்கரையிலிருந்து புதிதாக, உங்கள் வாசலுக்கு.'],
     foot_visit: ['Find us', 'ನಮ್ಮ ವಿಳಾಸ', 'எங்கள் முகவரி'],
-    foot_addr: ['Bangalore', 'ಬೆಂಗಳೂರು', 'பெங்களூரு'],
+    foot_addr: ['{addr}', '{addr}', '{addr}'],
     foot_hours_t: ['Bookings', 'ಬುಕಿಂಗ್', 'முன்பதிவு'],
     credits_t: ['Photo credits', 'ಫೋಟೋ ಕೃಪೆ', 'புகைப்பட நன்றி'],
     credits_d: [
@@ -159,7 +144,44 @@
       'Daily until 9 AM · Delivery 11 AM – 1 PM and 4 PM – 7 PM',
       'ಪ್ರತಿದಿನ ಬೆಳಿಗ್ಗೆ 9ರವರೆಗೆ · ಡೆಲಿವರಿ 11 – 1 ಮತ್ತು ಸಂಜೆ 4 – 7',
       'தினமும் காலை 9 வரை · டெலிவரி 11 – 1, மாலை 4 – 7'
-    ]
+    ],
+    hero_eyebrow: ['{town}', '{town}', '{town}'],
+    hero_sub: ['Pre-book fish, prawns, crab and squid before 9 AM. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the same day.', 'ಬೆಳಿಗ್ಗೆ 9ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಏಡಿ, ಬೊಂಡಾಸ್ ಮುಂಗಡ ಬುಕ್ ಮಾಡಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಅದೇ ದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'காலை 9 மணிக்குள் மீன், இறால், நண்டு, கணவாய் முன்பதிவு செய்யுங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அதே நாளில் கொண்டு வருகிறோம்.'],
+    hero_sub_pre: ['Pre-book fish, prawns, crab and squid by 11:59 PM and pay online. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the next day.', 'ರಾತ್ರಿ 11:59ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಏಡಿ, ಬೊಂಡಾಸ್ ಬುಕ್ ಮಾಡಿ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'இரவு 11:59க்குள் மீன், இறால், நண்டு, கணவாய் முன்பதிவு செய்து ஆன்லைனில் பணம் செலுத்துங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அடுத்த நாள் கொண்டு வருகிறோம்.'],
+    soon_note: ['Our {town} shop opens soon. WhatsApp us on {phone} to hear first.', 'ನಮ್ಮ {town} ಅಂಗಡಿ ಶೀಘ್ರದಲ್ಲೇ ಆರಂಭ. ಮೊದಲು ತಿಳಿಯಲು {phone} ಗೆ WhatsApp ಮಾಡಿ.', 'எங்கள் {town} கடை விரைவில் தொடங்குகிறது. முதலில் தெரிந்துகொள்ள {phone} க்கு WhatsApp செய்யுங்கள்.'],
+    badge2_pre: ['Pay online when you book', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ ಆನ್‌ಲೈನ್ ಪಾವತಿ', 'முன்பதிவின்போதே ஆன்லைன் கட்டணம்'],
+    badge3_pre: ['Within 15 km', '15 ಕಿ.ಮೀ ಒಳಗೆ', '15 கி.மீ.க்குள்'],
+    clock_open_pre: ['Tomorrow\'s booking closes in', 'ನಾಳೆಯ ಬುಕಿಂಗ್ ಮುಚ್ಚಲು ಉಳಿದಿದೆ', 'நாளைய முன்பதிவு முடிய'],
+    catch_sub: ['Prices are per kg, weighed before cleaning. Your final bill is made after weighing.', 'ಬೆಲೆ ಪ್ರತಿ ಕೆ.ಜಿಗೆ, ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲಿನ ತೂಕ. ತೂಕದ ನಂತರ ಅಂತಿಮ ಬಿಲ್.', 'விலை ஒரு கிலோவுக்கு, சுத்தம் செய்வதற்கு முன் எடை. எடைக்குப் பின் இறுதி பில்.'],
+    catch_sub_pre: ['Prices are per kg, weighed before cleaning. You pay for the exact weight you book.', 'ಬೆಲೆ ಪ್ರತಿ ಕೆ.ಜಿಗೆ, ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲಿನ ತೂಕ. ನೀವು ಬುಕ್ ಮಾಡಿದ ತೂಕಕ್ಕೆ ಮಾತ್ರ ಪಾವತಿ.', 'விலை ஒரு கிலோவுக்கு, சுத்தம் செய்வதற்கு முன் எடை. நீங்கள் முன்பதிவு செய்த எடைக்கு மட்டுமே கட்டணம்.'],
+    price_app: ['Price in the app', 'ಬೆಲೆ ಆ್ಯಪ್‌ನಲ್ಲಿ', 'விலை ஆப்பில்'],
+    sample_note_pre: ['{town} prices are set every day in the app. Tap Order online to see today\'s prices.', '{town} ಬೆಲೆಗಳನ್ನು ಪ್ರತಿದಿನ ಆ್ಯಪ್‌ನಲ್ಲಿ ನಿಗದಿ ಮಾಡಲಾಗುತ್ತದೆ. ಇಂದಿನ ಬೆಲೆ ನೋಡಲು ಆನ್‌ಲೈನ್ ಆರ್ಡರ್ ಒತ್ತಿ.', '{town} விலைகள் தினமும் ஆப்பில் நிர்ணயிக்கப்படும். இன்றைய விலையைப் பார்க்க ஆன்லைனில் ஆர்டர் அழுத்துங்கள்.'],
+    s1_t_pre: ['Book by 11:59 PM', 'ರಾತ್ರಿ 11:59ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ', 'இரவு 11:59க்குள் முன்பதிவு'],
+    s1_d_pre: ['Choose your seafood, how it is cut, and a delivery slot for tomorrow in the app.', 'ಆ್ಯಪ್‌ನಲ್ಲಿ ಮೀನು, ಕತ್ತರಿಸುವ ರೀತಿ ಮತ್ತು ನಾಳೆಯ ಸಮಯ ಆಯ್ಕೆ ಮಾಡಿ.', 'ஆப்பில் கடல் உணவு, வெட்டும் முறை, நாளைய நேரத்தைத் தேர்வு செய்யுங்கள்.'],
+    s2_t: ['Weighed, then cleaned', 'ತೂಕ, ನಂತರ ಸ್ವಚ್ಛ', 'எடை, பிறகு சுத்தம்'],
+    s2_d: ['We weigh it before cleaning, then clean and cut it exactly the way you asked.', 'ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನಂತರ ನೀವು ಕೇಳಿದಂತೆಯೇ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಕತ್ತರಿಸುತ್ತೇವೆ.', 'சுத்தம் செய்வதற்கு முன் எடை போட்டு, பிறகு நீங்கள் கேட்டபடியே சுத்தம் செய்து வெட்டுகிறோம்.'],
+    s2_t_pre: ['Pay online', 'ಆನ್‌ಲೈನ್ ಪಾವತಿ', 'ஆன்லைனில் கட்டணம்'],
+    s2_d_pre: ['Pay when you book, by UPI, card or net banking. The price is fixed.', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ UPI, ಕಾರ್ಡ್ ಅಥವಾ ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಮೂಲಕ ಪಾವತಿಸಿ. ಬೆಲೆ ನಿಗದಿ.', 'முன்பதிவின்போதே UPI, கார்டு அல்லது நெட் பேங்கிங் மூலம் செலுத்துங்கள். விலை நிலையானது.'],
+    s3_t: ['Final bill', 'ಅಂತಿಮ ಬಿಲ್', 'இறுதி பில்'],
+    s3_d: ['You pay for the weight before cleaning. No guesswork.', 'ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲಿನ ತೂಕಕ್ಕೆ ಮಾತ್ರ ಪಾವತಿ.', 'சுத்தம் செய்வதற்கு முன் உள்ள எடைக்கு மட்டுமே கட்டணம்.'],
+    s3_t_pre: ['Weighed, then cleaned', 'ತೂಕ, ನಂತರ ಸ್ವಚ್ಛ', 'எடை, பிறகு சுத்தம்'],
+    s3_d_pre: ['The exact weight you booked, weighed before cleaning, then cut the way you asked.', 'ನೀವು ಬುಕ್ ಮಾಡಿದ ನಿಖರ ತೂಕ, ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನಂತರ ನೀವು ಕೇಳಿದಂತೆ ಕತ್ತರಿಸುತ್ತೇವೆ.', 'நீங்கள் முன்பதிவு செய்த சரியான எடை, சுத்தம் செய்வதற்கு முன் எடை போட்டு, பிறகு நீங்கள் கேட்டபடி வெட்டுகிறோம்.'],
+    s4_d_pre: ['Delivered the next day in the slot you chose. Nothing to pay at the door.', 'ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಸಮಯದಲ್ಲಿ ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ. ಬಾಗಿಲಲ್ಲಿ ಪಾವತಿ ಇಲ್ಲ.', 'நீங்கள் தேர்வு செய்த நேரத்தில் அடுத்த நாள் கொண்டு வருகிறோம். வாசலில் கட்டணம் இல்லை.'],
+    del_eyebrow_pre: ['Up to 15 km from our shop', 'ನಮ್ಮ ಅಂಗಡಿಯಿಂದ 15 ಕಿ.ಮೀ ವರೆಗೆ', 'எங்கள் கடையிலிருந்து 15 கி.மீ வரை'],
+    del_sub_pre: ['₹15 per km by road from our shop, up to 15 km. You see the exact charge in the app before you pay.', 'ನಮ್ಮ ಅಂಗಡಿಯಿಂದ ರಸ್ತೆ ದೂರಕ್ಕೆ ಪ್ರತಿ ಕಿ.ಮೀಗೆ ₹15, 15 ಕಿ.ಮೀ ವರೆಗೆ. ಪಾವತಿಸುವ ಮೊದಲು ಆ್ಯಪ್‌ನಲ್ಲಿ ನಿಖರ ಶುಲ್ಕ ಕಾಣುತ್ತದೆ.', 'எங்கள் கடையிலிருந்து சாலை தூரத்திற்கு ஒரு கி.மீ.க்கு ₹15, 15 கி.மீ வரை. பணம் செலுத்தும் முன் ஆப்பில் சரியான கட்டணம் தெரியும்.'],
+    per_km_t: ['By distance', 'ದೂರದ ಪ್ರಕಾರ', 'தூரத்தின்படி'],
+    per_km: ['per km', 'ಪ್ರತಿ ಕಿ.ಮೀ', 'ஒரு கி.மீ.க்கு'],
+    p2_t_pre: ['Fixed price, paid online', 'ನಿಗದಿ ಬೆಲೆ, ಆನ್‌ಲೈನ್ ಪಾವತಿ', 'நிலையான விலை, ஆன்லைன் கட்டணம்'],
+    p2_d_pre: ['You pay for the exact weight you book. No surprises at the door.', 'ನೀವು ಬುಕ್ ಮಾಡಿದ ನಿಖರ ತೂಕಕ್ಕೆ ಪಾವತಿ. ಬಾಗಿಲಲ್ಲಿ ಯಾವುದೇ ಅಚ್ಚರಿ ಇಲ್ಲ.', 'நீங்கள் முன்பதிவு செய்த சரியான எடைக்கு கட்டணம். வாசலில் எந்த ஆச்சரியமும் இல்லை.'],
+    a1_pre: ['Book by 11:59 PM and we deliver the next day. Choose 11 AM – 1 PM or 4 PM – 7 PM.', 'ರಾತ್ರಿ 11:59ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ, ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ. 11 – 1 ಅಥವಾ 4 – 7 ಆಯ್ಕೆ ಮಾಡಿ.', 'இரவு 11:59க்குள் முன்பதிவு செய்யுங்கள், அடுத்த நாள் கொண்டு வருகிறோம். 11 – 1 அல்லது 4 – 7 தேர்வு செய்யுங்கள்.'],
+    q2_pre: ['How do I pay?', 'ಹೇಗೆ ಪಾವತಿಸುವುದು?', 'எப்படி பணம் செலுத்துவது?'],
+    a2_pre: ['Online when you book, through Razorpay: UPI, card or net banking. You pay for the exact weight you book (weighed before cleaning) plus delivery. Nothing to pay at the door.', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ Razorpay ಮೂಲಕ ಆನ್‌ಲೈನ್: UPI, ಕಾರ್ಡ್ ಅಥವಾ ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್. ನೀವು ಬುಕ್ ಮಾಡಿದ ನಿಖರ ತೂಕಕ್ಕೆ (ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು) ಮತ್ತು ಡೆಲಿವರಿಗೆ ಪಾವತಿ. ಬಾಗಿಲಲ್ಲಿ ಏನೂ ಪಾವತಿಸಬೇಕಿಲ್ಲ.', 'முன்பதிவின்போதே Razorpay மூலம் ஆன்லைனில்: UPI, கார்டு அல்லது நெட் பேங்கிங். நீங்கள் முன்பதிவு செய்த சரியான எடைக்கும் (சுத்தம் செய்வதற்கு முன்) டெலிவரிக்கும் கட்டணம். வாசலில் எதுவும் செலுத்த வேண்டாம்.'],
+    q8: ['Can I cancel my order?', 'ಆರ್ಡರ್ ರದ್ದು ಮಾಡಬಹುದೇ?', 'ஆர்டரை ரத்து செய்யலாமா?'],
+    a8: ['Yes, free, until 9 AM on the delivery day, before we start cleaning. Open the Orders tab in the app and tap Cancel.', 'ಹೌದು, ಡೆಲಿವರಿ ದಿನ ಬೆಳಿಗ್ಗೆ 9ರವರೆಗೆ ಉಚಿತವಾಗಿ, ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು. ಆ್ಯಪ್‌ನ ಆರ್ಡರ್‌ಗಳ ಟ್ಯಾಬ್ ತೆರೆದು ರದ್ದು ಒತ್ತಿ.', 'ஆம், டெலிவரி நாள் காலை 9 வரை இலவசமாக, சுத்தம் செய்யத் தொடங்கும் முன். ஆப்பில் ஆர்டர்கள் பகுதியைத் திறந்து ரத்து அழுத்துங்கள்.'],
+    a8_pre: ['No. Once an order is booked and paid, it cannot be cancelled, because we buy and prepare the fish for you. Please check the items, weight and day before you pay.', 'ಇಲ್ಲ. ಬುಕ್ ಮಾಡಿ ಪಾವತಿಸಿದ ನಂತರ ಆರ್ಡರ್ ರದ್ದು ಮಾಡಲು ಆಗುವುದಿಲ್ಲ, ಏಕೆಂದರೆ ನಿಮಗಾಗಿ ಮೀನು ತಂದು ಸಿದ್ಧಪಡಿಸುತ್ತೇವೆ. ಪಾವತಿಸುವ ಮೊದಲು ಐಟಂ, ತೂಕ ಮತ್ತು ದಿನವನ್ನು ಪರಿಶೀಲಿಸಿ.', 'இல்லை. முன்பதிவு செய்து பணம் செலுத்திய பிறகு ஆர்டரை ரத்து செய்ய முடியாது, ஏனெனில் உங்களுக்காக மீன் வாங்கித் தயார் செய்கிறோம். பணம் செலுத்தும் முன் பொருட்கள், எடை, நாளைச் சரிபார்க்கவும்.'],
+    a4_pre: ['Within 15 km of our {town} shop ({addr}). Further away? Put your pin on the map and tap "Notify me when you come". We will tell you when we start delivering there.', 'ನಮ್ಮ {town} ಅಂಗಡಿಯಿಂದ ({addr}) 15 ಕಿ.ಮೀ ಒಳಗೆ. ಅದಕ್ಕಿಂತ ದೂರವೇ? ನಕ್ಷೆಯಲ್ಲಿ ಪಿನ್ ಇಟ್ಟು "ನೀವು ಬಂದಾಗ ನನಗೆ ತಿಳಿಸಿ" ಒತ್ತಿ. ಅಲ್ಲಿ ಡೆಲಿವರಿ ಶುರುವಾದಾಗ ತಿಳಿಸುತ್ತೇವೆ.', 'எங்கள் {town} கடையிலிருந்து ({addr}) 15 கி.மீ.க்குள். அதற்கு மேல் தூரமா? வரைபடத்தில் பின் வைத்து "நீங்கள் வரும்போது எனக்குத் தெரிவியுங்கள்" அழுத்துங்கள். அங்கு டெலிவரி தொடங்கும்போது சொல்கிறோம்.'],
+    a7_pre: ['Yes. In the app, open Account and tap "Apply as a restaurant". Once approved, you get restaurant prices, a GST bill and frozen fish. In {town}, frozen fish is only for restaurants.', 'ಹೌದು. ಆ್ಯಪ್‌ನಲ್ಲಿ ಖಾತೆ ತೆರೆದು "ರೆಸ್ಟೋರೆಂಟ್ ಆಗಿ ಅರ್ಜಿ ಹಾಕಿ" ಒತ್ತಿ. ಒಪ್ಪಿಗೆಯಾದ ನಂತರ ರೆಸ್ಟೋರೆಂಟ್ ಬೆಲೆ, GST ಬಿಲ್ ಮತ್ತು ಫ್ರೋಜನ್ ಮೀನು ಸಿಗುತ್ತದೆ. {town} ಅಂಗಡಿಯಲ್ಲಿ ಫ್ರೋಜನ್ ಮೀನು ರೆಸ್ಟೋರೆಂಟ್‌ಗಳಿಗೆ ಮಾತ್ರ.', 'ஆம். ஆப்பில் கணக்கு திறந்து "உணவகமாக விண்ணப்பிக்கவும்" அழுத்துங்கள். ஒப்புதல் கிடைத்ததும் உணவக விலை, GST பில், ஃப்ரோசன் மீன் கிடைக்கும். {town} கடையில் ஃப்ரோசன் மீன் உணவகங்களுக்கு மட்டுமே.'],
+    foot_hours_pre: ['Daily until 11:59 PM for next-day delivery · 11 AM – 1 PM and 4 PM – 7 PM', 'ಪ್ರತಿದಿನ ರಾತ್ರಿ 11:59ರವರೆಗೆ, ಮರುದಿನ ಡೆಲಿವರಿ · 11 – 1 ಮತ್ತು ಸಂಜೆ 4 – 7', 'தினமும் இரவு 11:59 வரை, அடுத்த நாள் டெலிவரி · 11 – 1, மாலை 4 – 7']
   };
 
   var CATS = {
@@ -288,12 +310,40 @@
     return '<svg viewBox="0 0 62 62" xmlns="http://www.w3.org/2000/svg">' + svgs[kind] + '</svg>';
   }
 
+  // ---------- Towns ----------
+  // 'door': book before 9 AM, pay at the door after weighing, zones, cancel until 9 AM.
+  // 'pre': book by 11:59 PM for the next day, pay online (Razorpay), fixed weight,
+  //        Rs 15 per km up to 15 km, no cancelling. soon: shows "opening soon".
+  var TOWNS = {
+    blr: { slug: 'bangalore', mode: 'door', soon: false, phone: '8903751421',
+      name: ['Bangalore', 'ಬೆಂಗಳೂರು', 'பெங்களூரு'],
+      addr: ['Bangalore', 'ಬೆಂಗಳೂರು', 'பெங்களூரு'] },
+    cbe: { slug: 'coimbatore', mode: 'pre', soon: true, phone: '9080980785',
+      name: ['Coimbatore', 'ಕೊಯಮತ್ತೂರು', 'கோயம்புத்தூர்'],
+      addr: ['Near Ondipudur bus stand, Coimbatore', 'ಒಂಡಿಪುದೂರ್ ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿ, ಕೊಯಮತ್ತೂರು', 'ஒண்டிப்புதூர் பேருந்து நிலையம் அருகில், கோயம்புத்தூர்'] },
+    dpm: { slug: 'dharapuram', mode: 'pre', soon: true, phone: '9159889998',
+      name: ['Dharapuram', 'ಧಾರಾಪುರಂ', 'தாராபுரம்'],
+      addr: ['Near the bus stand, Dharapuram', 'ಬಸ್ ನಿಲ್ದಾಣದ ಬಳಿ, ಧಾರಾಪುರಂ', 'பேருந்து நிலையம் அருகில், தாராபுரம்'] }
+  };
+  var town = 'blr';
+  (function () {
+    var q = (location.search.match(/[?&]town=([a-z]+)/) || [])[1];
+    for (var k in TOWNS) if (TOWNS[k].slug === q || k === q) { town = k; return; }
+    try { var s = localStorage.getItem('coastal_town'); if (TOWNS[s]) town = s; } catch (e) {}
+  })();
+  function T0() { return TOWNS[town]; }
+  function pre() { return T0().mode === 'pre'; }
+
   // ---------- Language ----------
   var LANGS = ['en', 'kn', 'ta'];
   var lang = 'en';
   try { var saved = localStorage.getItem('coastal_lang'); if (LANGS.indexOf(saved) >= 0) lang = saved; } catch (e) {}
   function li() { return LANGS.indexOf(lang); }
-  function tr(key) { var v = T[key]; return v ? v[li()] : key; }
+  function tr(key) {
+    var v = (pre() && T[key + '_pre']) || T[key];
+    if (!v) return key;
+    return v[li()].replace(/\{town\}/g, T0().name[li()]).replace(/\{addr\}/g, T0().addr[li()]).replace(/\{phone\}/g, T0().phone);
+  }
   function pick(arr) { return arr[li()]; }
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
@@ -302,6 +352,21 @@
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { el.textContent = tr(el.getAttribute('data-i18n')); });
     document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    document.querySelectorAll('.town button').forEach(function (b) {
+      var k = b.getAttribute('data-town');
+      b.textContent = TOWNS[k].name[li()];
+      b.setAttribute('aria-pressed', String(k === town));
+    });
+    var t = T0();
+    document.querySelectorAll('[data-tel]').forEach(function (a) { a.href = 'tel:' + t.phone; a.textContent = t.phone; });
+    document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/91' + t.phone; });
+    var soon = document.getElementById('soon-note');
+    soon.hidden = !t.soon;
+    soon.textContent = t.soon ? tr('soon_note') : '';
+    document.getElementById('promise-cancel').hidden = pre();
+    document.getElementById('min-order').hidden = pre();
+    document.getElementById('zl-outer').textContent = (pre() ? 15 : 25) + ' km';
+    document.getElementById('zl-mid').textContent = (pre() ? 10 : 12) + ' km';
   }
 
   // ---------- Today's catch ----------
@@ -321,7 +386,8 @@
         '<div class="art' + (PHOTOS[i.id] ? ' photo' : '') + '">' + (PHOTOS[i.id] ? '<img src="' + PHOTOS[i.id].src + '" alt="' + esc(pick(i.name)) + '" loading="lazy" width="900" height="600">' : art(i.cat, '#06244A', '#FFFFFF', '#AE7E44', i.id)) + '</div>' +
         '<div class="cat">' + esc(pick(CATS[i.cat])) + '</div>' +
         '<h3>' + esc(pick(i.name)) + '</h3>' +
-        '<div class="price"><b>₹' + i.price + '</b><span>' + esc(tr('per_kg')) + '</span></div>' +
+        (pre() ? '<div class="price"><span>' + esc(tr('price_app')) + '</span></div>'
+          : '<div class="price"><b>₹' + i.price + '</b><span>' + esc(tr('per_kg')) + '</span></div>') +
         '<div class="cut-tags">' + i.cuts.slice(0, 3).map(function (c) { return '<span>' + esc(pick(CUTS[c])) + '</span>'; }).join('') + '</div>' +
         '</article>';
     }).join('');
@@ -334,6 +400,12 @@
   }
 
   function renderZones() {
+    if (pre()) {
+      document.getElementById('zones').innerHTML = '<div class="zone reveal in"><span class="zone-badge">₹</span>' +
+        '<div><h3>' + esc(tr('per_km_t')) + '</h3><p>0 ' + esc(tr('to')) + ' 15 ' + esc(tr('km')) + '</p></div>' +
+        '<div class="fee"><b>₹15</b><small>' + esc(tr('per_km')) + '</small></div></div>';
+      return;
+    }
     document.getElementById('zones').innerHTML = ZONES.map(function (z) {
       var range = z.from + ' ' + tr('to') + ' ' + z.to + ' ' + tr('km');
       var free = tr('free_from').replace('{n}', '₹' + z.free);
@@ -366,7 +438,7 @@
     var pick3 = ['seer', 'prawns', 'crab'].map(itemById);
     document.getElementById('ph-list').innerHTML = pick3.map(function (i) {
       return '<div class="ph-item"><span class="ph-ic">' + (PHOTOS[i.id] ? '<img src="' + PHOTOS[i.id].src + '" alt="">' : art(i.cat, '#06244A', '#fff', '#AE7E44', i.id)) + '</span>' +
-        '<div><b>' + esc(pick(i.name)) + '</b><small>₹' + i.price + ' ' + esc(tr('per_kg')) + '</small></div><i>+</i></div>';
+        '<div><b>' + esc(pick(i.name)) + '</b><small>' + (pre() ? esc(tr('price_app')) : '₹' + i.price + ' ' + esc(tr('per_kg'))) + '</small></div><i>+</i></div>';
     }).join('');
   }
 
@@ -389,7 +461,9 @@
   function pad(n) { return (n < 10 ? '0' : '') + n; }
   function tick() {
     var now = istNow();
-    var cutoff = new Date(now); cutoff.setHours(9, 0, 0, 0);
+    var cutoff = new Date(now);
+    // Bangalore: today's orders close at 9 AM. Other towns: tomorrow's close at midnight.
+    if (pre()) cutoff.setHours(24, 0, 0, 0); else cutoff.setHours(9, 0, 0, 0);
     var card = document.querySelector('.clock-card');
     var label = document.getElementById('clock-label');
     var time = document.getElementById('clock-time');
@@ -414,6 +488,13 @@
     var b = e.target.closest('button[data-lang]'); if (!b) return;
     lang = b.getAttribute('data-lang');
     try { localStorage.setItem('coastal_lang', lang); } catch (err) {}
+    renderAll();
+  });
+  document.getElementById('town-switch').addEventListener('click', function (e) {
+    var b = e.target.closest('button[data-town]'); if (!b) return;
+    town = b.getAttribute('data-town');
+    try { localStorage.setItem('coastal_town', town); } catch (err) {}
+    try { history.replaceState(null, '', '?town=' + TOWNS[town].slug + location.hash); } catch (err) {}
     renderAll();
   });
   document.getElementById('recipe-more').addEventListener('click', function () {

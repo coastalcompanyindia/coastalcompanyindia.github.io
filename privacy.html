@@ -27,7 +27,7 @@
     <div class="in">
       <a href="./">← COASTAL COMPANY</a>
       <h1>Privacy Policy</h1>
-      <p>Coastal Company app and website · Last updated 30 November 2026</p>
+      <p>Coastal Company app and website · Last updated 4 December 2026</p>
     </div>
   </header>
   <main>
@@ -41,6 +41,8 @@
       <li><b>Your mobile number for login.</b> You log in with your mobile number and a one-time password (OTP) sent by SMS, so only you can see your own orders.</li>
       <li><b>Places you search for</b> on the map (for example an area or landmark), to show matching places. The search text and the map point are sent to the search service, not your name or number.</li>
       <li><b>"Notify me" requests.</b> If you are outside our delivery area and tap "Notify me", we keep your mobile number and map point so we can tell you when we start delivering there.</li>
+      <li><b>A notification code for your phone.</b> If you allow notifications, the app saves a code from Google that lets us send your phone order updates (for example "out for delivery"), together with your chosen language. It is removed when you log out or delete your account. You can turn notifications off any time in your phone's settings.</li>
+      <li><b>Restaurant details.</b> If you apply as a restaurant, we keep the restaurant name, address, phone number and GSTIN (if given) to approve the account and make GST bills.</li>
     </ul>
     <p>We do not show ads, we do not track you across other apps or websites, and we do not sell your information.</p>
 
@@ -48,7 +50,7 @@
     <ul>
       <li><b>Our shop staff</b> see the orders to weigh, clean, pack and deliver them.</li>
       <li><b>Supabase</b> stores your login, orders and details on its servers in Mumbai, India, for us.</li>
-      <li><b>Google Firebase</b> sends the OTP SMS and checks it, so it receives your mobile number. Google may use device checks (Play Integrity) to stop fake logins.</li>
+      <li><b>Google Firebase</b> sends the OTP SMS and checks it, so it receives your mobile number. Google may use device checks (Play Integrity) to stop fake logins. <b>Firebase Cloud Messaging</b> delivers the order notifications to your phone; it gets the notification code and the message text, not your address.</li>
       <li><b>OpenFreeMap and OpenStreetMap</b> provide the map pictures, and the OpenStreetMap route service (OSRM) is given your map pin to measure the distance by road. <b>Photon</b> (komoot) answers map searches. Your name and number are not sent to them.</li>
       <li><b>Google Play</b> delivers the app to your phone.</li>
     </ul>
@@ -59,7 +61,7 @@
 
     <h2 id="delete">Deleting your information</h2>
     <div class="box">
-      <p style="margin-top:0"><b>In the app:</b> open <b>Account</b> and tap <b>Delete my account</b>. Your login, saved details, restaurant details and "Notify me" request are deleted at once. Past orders stay in our sales records without your name, numbers, address or map point. If an order is still to be delivered, cancel it or wait until it is delivered first.</p>
+      <p style="margin-top:0"><b>In the app:</b> open <b>Account</b> and tap <b>Delete my account</b>. Your login, saved details, restaurant details, notification code and "Notify me" request are deleted at once. Past orders stay in our sales records without your name, numbers, address or map point. If an order is still to be delivered, cancel it or wait until it is delivered first.</p>
       <p>Or email <a href="mailto:coastalcompanyindia@gmail.com">coastalcompanyindia@gmail.com</a> or call <b>8903751421</b> from the mobile number you ordered with, and say "delete my data". We delete your details within 7 days, except bills we must keep by law, which we keep only as long as required.</p>
       <p style="margin-bottom:0">You can also cancel an order in the app before the shop starts cleaning it.</p>
     </div>

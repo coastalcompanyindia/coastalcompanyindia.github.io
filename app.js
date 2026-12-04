@@ -20,6 +20,7 @@
     ],
     wa_btn: ['WhatsApp us', 'WhatsApp ಮಾಡಿ', 'WhatsApp செய்யுங்கள்'],
     privacy: ['Privacy policy', 'ಗೌಪ್ಯತಾ ನೀತಿ', 'தனியுரிமைக் கொள்கை'],
+    terms: ['Terms, refunds & delivery', 'ನಿಯಮಗಳು, ಮರುಪಾವತಿ ಮತ್ತು ಡೆಲಿವರಿ', 'விதிமுறைகள், பணம் திருப்பித் தருதல், டெலிவரி'],
     hero_title: ['Fresh from the coast, delivered to you.', 'ಕರಾವಳಿಯಿಂದ ತಾಜಾ, ನಿಮ್ಮ ಮನೆಬಾಗಿಲಿಗೆ.', 'கடற்கரையிலிருந்து புதிதாக, உங்கள் வீட்டு வாசலுக்கு.'],
     cta_app: ['Get the Android app', 'ಆಂಡ್ರಾಯ್ಡ್ ಆ್ಯಪ್ ಪಡೆಯಿರಿ', 'ஆண்ட்ராய்டு ஆப் பெறுங்கள்'],
     cta_catch: ["See today's catch", 'ಇಂದಿನ ಮೀನು ನೋಡಿ', 'இன்றைய மீன்களைப் பாருங்கள்'],

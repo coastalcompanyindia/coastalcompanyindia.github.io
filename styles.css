@@ -480,3 +480,19 @@ html[lang="kn"] .eyebrow, html[lang="ta"] .eyebrow, html[lang="kn"] .btn, html[l
 @media (max-width: 440px) { .town button { font-size: 12px; padding: 8px 10px; letter-spacing: 0; } }
 .soon-note { margin: -6px 0 16px; padding: 10px 14px; border-radius: 12px; background: var(--gold-soft); color: var(--navy); font-size: 14px; }
 [hidden] { display: none !important; }
+
+/* Login: always in the header, phones included */
+.login-btn { display: inline-flex; align-items: center; gap: 6px; padding: 0 14px; white-space: nowrap; }
+.login-btn svg { flex: none; }
+@media (max-width: 440px) {
+  .login-btn { padding: 0 10px; min-height: 38px; }
+  .header-tools { gap: 6px; }
+  .header-row { gap: 8px; }
+  .brand { gap: 6px; min-width: 0; }
+  .brand img { width: 34px; }
+  .lockup-main { font-size: 15px; letter-spacing: .12em; padding-left: .12em; }
+  .lockup-sub { font-size: 7.5px; letter-spacing: .3em; gap: 4px; }
+  .lockup-sub::before, .lockup-sub::after { width: 8px; }
+  .lang button { min-width: 34px; padding-left: 7px; padding-right: 7px; }
+}
+@media (max-width: 359px) { .brand .lockup { display: none; } }

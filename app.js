@@ -13,6 +13,7 @@
     nav_recipes: ['Recipes', 'ಅಡುಗೆಗಳು', 'சமையல்'],
     nav_app: ['Get the app', 'ಆ್ಯಪ್ ಪಡೆಯಿರಿ', 'ஆப் பெறுங்கள்'],
     order_btn: ['Order online', 'ಆನ್‌ಲೈನ್ ಆರ್ಡರ್', 'ஆன்லைனில் ஆர்டர்'],
+    login_btn: ['Login', 'ಲಾಗಿನ್', 'உள்நுழைய'],
     order_note: [
       'iPhone or any phone: tap Order online. It works in the browser, no app needed.',
       'ಐಫೋನ್ ಅಥವಾ ಯಾವುದೇ ಫೋನ್: ಆನ್‌ಲೈನ್ ಆರ್ಡರ್ ಒತ್ತಿ. ಬ್ರೌಸರ್‌ನಲ್ಲೇ ಕೆಲಸ ಮಾಡುತ್ತದೆ, ಆ್ಯಪ್ ಬೇಕಿಲ್ಲ.',
@@ -336,26 +337,43 @@
   function pre() { return T0().mode === 'pre'; }
 
   // ---------- Language ----------
-  var LANGS = ['en', 'kn', 'ta'];
+  // Each array is [English, Kannada, Tamil, Hindi]; Hindi comes from hi.js.
+  // Bangalore: English, Kannada, Tamil. Coimbatore, Dharapuram: English, Tamil, Hindi.
+  var LANGS = ['en', 'kn', 'ta', 'hi'];
+  var TOWN_LANGS = { blr: ['en', 'kn', 'ta'], cbe: ['en', 'ta', 'hi'], dpm: ['en', 'ta', 'hi'] };
+  var HI = window.COASTAL_HI || {};
+  HI.login_btn = HI.login_btn || 'लॉगिन';
+  for (var hk in HI) if (T[hk]) T[hk][3] = HI[hk];
+  TOWNS.blr.name[3] = 'बेंगलुरु'; TOWNS.blr.addr[3] = 'बेंगलुरु';
+  TOWNS.cbe.name[3] = 'कोयंबटूर'; TOWNS.cbe.addr[3] = 'ओंडिपुदूर बस स्टैंड के पास, कोयंबटूर';
+  TOWNS.dpm.name[3] = 'धारापुरम'; TOWNS.dpm.addr[3] = 'बस स्टैंड के पास, धारापुरम';
   var lang = 'en';
   try { var saved = localStorage.getItem('coastal_lang'); if (LANGS.indexOf(saved) >= 0) lang = saved; } catch (e) {}
+  function fitLang() { if (TOWN_LANGS[town].indexOf(lang) < 0) lang = 'en'; }
+  fitLang();
   function li() { return LANGS.indexOf(lang); }
+  // This language's text, or English if it has none.
+  function L(arr) { var v = arr[li()]; return v == null ? arr[0] : v; }
   function tr(key) {
     var v = (pre() && T[key + '_pre']) || T[key];
     if (!v) return key;
-    return v[li()].replace(/\{town\}/g, T0().name[li()]).replace(/\{addr\}/g, T0().addr[li()]).replace(/\{phone\}/g, T0().phone);
+    return L(v).replace(/\{town\}/g, L(T0().name)).replace(/\{addr\}/g, L(T0().addr)).replace(/\{phone\}/g, T0().phone);
   }
-  function pick(arr) { return arr[li()]; }
+  function pick(arr) { return L(arr); }
 
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   function applyText() {
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { el.textContent = tr(el.getAttribute('data-i18n')); });
-    document.querySelectorAll('.lang button').forEach(function (b) { b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang)); });
+    document.querySelectorAll('.lang button').forEach(function (b) {
+      var l = b.getAttribute('data-lang');
+      b.hidden = TOWN_LANGS[town].indexOf(l) < 0;
+      b.setAttribute('aria-pressed', String(l === lang));
+    });
     document.querySelectorAll('.town button').forEach(function (b) {
       var k = b.getAttribute('data-town');
-      b.textContent = TOWNS[k].name[li()];
+      b.textContent = L(TOWNS[k].name);
       b.setAttribute('aria-pressed', String(k === town));
     });
     var t = T0();
@@ -494,6 +512,7 @@
   document.getElementById('town-switch').addEventListener('click', function (e) {
     var b = e.target.closest('button[data-town]'); if (!b) return;
     town = b.getAttribute('data-town');
+    fitLang();
     try { localStorage.setItem('coastal_town', town); } catch (err) {}
     try { history.replaceState(null, '', '?town=' + TOWNS[town].slug + location.hash); } catch (err) {}
     renderAll();

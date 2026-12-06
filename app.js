@@ -148,8 +148,8 @@
       'தினமும் காலை 9 வரை · டெலிவரி 11 – 1, மாலை 4 – 7'
     ],
     hero_eyebrow: ['{town}', '{town}', '{town}'],
-    hero_sub: ['Pre-book fish, prawns, crab and squid before 9 AM. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the same day.', 'ಬೆಳಿಗ್ಗೆ 9ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಏಡಿ, ಬೊಂಡಾಸ್ ಮುಂಗಡ ಬುಕ್ ಮಾಡಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಅದೇ ದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'காலை 9 மணிக்குள் மீன், இறால், நண்டு, கணவாய் முன்பதிவு செய்யுங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அதே நாளில் கொண்டு வருகிறோம்.'],
-    hero_sub_pre: ['Pre-book fish, prawns, crab and squid by 11:59 PM and pay online. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the next day.', 'ರಾತ್ರಿ 11:59ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಏಡಿ, ಬೊಂಡಾಸ್ ಬುಕ್ ಮಾಡಿ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'இரவு 11:59க்குள் மீன், இறால், நண்டு, கணவாய் முன்பதிவு செய்து ஆன்லைனில் பணம் செலுத்துங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அடுத்த நாள் கொண்டு வருகிறோம்.'],
+    hero_sub: ['Pre-book fish, prawns and squid before 9 AM. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the same day.', 'ಬೆಳಿಗ್ಗೆ 9ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಬೊಂಡಾಸ್ ಮುಂಗಡ ಬುಕ್ ಮಾಡಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಅದೇ ದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'காலை 9 மணிக்குள் மீன், இறால், கணவாய் முன்பதிவு செய்யுங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அதே நாளில் கொண்டு வருகிறோம்.'],
+    hero_sub_pre: ['Pre-book fish, prawns and squid by 11:59 PM and pay online. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the next day.', 'ರಾತ್ರಿ 11:59ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಬೊಂಡಾಸ್ ಬುಕ್ ಮಾಡಿ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'இரவு 11:59க்குள் மீன், இறால், கணவாய் முன்பதிவு செய்து ஆன்லைனில் பணம் செலுத்துங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அடுத்த நாள் கொண்டு வருகிறோம்.'],
     soon_note: ['Our {town} shop opens soon. WhatsApp us on {phone} to hear first.', 'ನಮ್ಮ {town} ಅಂಗಡಿ ಶೀಘ್ರದಲ್ಲೇ ಆರಂಭ. ಮೊದಲು ತಿಳಿಯಲು {phone} ಗೆ WhatsApp ಮಾಡಿ.', 'எங்கள் {town} கடை விரைவில் தொடங்குகிறது. முதலில் தெரிந்துகொள்ள {phone} க்கு WhatsApp செய்யுங்கள்.'],
     badge2_pre: ['Pay online when you book', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ ಆನ್‌ಲೈನ್ ಪಾವತಿ', 'முன்பதிவின்போதே ஆன்லைன் கட்டணம்'],
     badge3_pre: ['Within 15 km', '15 ಕಿ.ಮೀ ಒಳಗೆ', '15 கி.மீ.க்குள்'],
@@ -425,19 +425,21 @@
   // ---------- Today's catch ----------
   var filter = 'all';
   function renderFilters() {
-    var keys = ['all', 'fish', 'prawns', 'crab', 'squid'];
+    var keys = ['all', 'fish', 'prawns', 'crab', 'squid'].filter(function (k) {
+      return k === 'all' || townItems().some(function (i) { return i.cat === k; });
+    });
     document.getElementById('filters').innerHTML = keys.map(function (k) {
       var label = k === 'all' ? tr('all') : pick(CATS[k]);
       return '<button type="button" role="tab" data-filter="' + k + '" aria-selected="' + (filter === k) + '">' + esc(label) + '</button>';
     }).join('');
   }
-  // Bangalore sells the main list; Coimbatore and Dharapuram sell their own
-  // list (items with a tn price), at their own prices.
+  // Since 2026-12-06 every town sells the same list at the same price (the
+  // Tamil Nadu shops' paper list); tiger prawns and crab are not on it.
   function townItems() {
-    return ITEMS.filter(function (i) { return town === 'blr' ? i.only !== 'tn' : i.tn != null; });
+    return ITEMS.filter(function (i) { return i.tn != null; });
   }
-  function priceOf(i) { return town === 'blr' ? i.price : i.tn; }
-  function isOut(i) { return town === 'blr' && i.out; }
+  function priceOf(i) { return i.tn; }
+  function isOut(i) { return false; }
 
   function renderCatch() {
     var list = townItems().filter(function (i) { return filter === 'all' || i.cat === filter; });
@@ -480,10 +482,12 @@
   var showAllRecipes = false;
   function renderRecipes() {
     var wave = '<svg class="r-wave" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M0 22 C 80 6 160 34 240 20 C 310 8 360 16 400 12 L400 40 L0 40 Z" fill="#fff"/><path d="M0 22 C 80 6 160 34 240 20 C 310 8 360 16 400 12" fill="none" stroke="#AE7E44" stroke-width="2"/></svg>';
-    var list = showAllRecipes ? RECIPES : RECIPES.slice(0, 6);
+    // Only recipes for fish the shop sells.
+    var sold = RECIPES.filter(function (r) { return itemById(r.item).tn != null; });
+    var list = showAllRecipes ? sold : sold.slice(0, 6);
     var more = document.getElementById('recipe-more');
     more.hidden = showAllRecipes;
-    more.textContent = tr('rec_all').replace('{n}', RECIPES.length);
+    more.textContent = tr('rec_all').replace('{n}', sold.length);
     document.getElementById('recipe-grid').innerHTML = list.map(function (r) {
       var item = itemById(r.item);
       var pic = art(item.cat, '#FFFFFF', 'rgba(255,255,255,.06)', '#D8B47C', item.id).replace('<svg ', '<svg class="r-art" ');
@@ -495,7 +499,7 @@
   }
 
   function renderPhone() {
-    var pick3 = (town === 'blr' ? ['seer', 'prawns', 'crab'] : ['seer', 'prawns', 'karimeen']).map(itemById);
+    var pick3 = ['seer', 'prawns', 'karimeen'].map(itemById);
     document.getElementById('ph-list').innerHTML = pick3.map(function (i) {
       return '<div class="ph-item"><span class="ph-ic">' + (PHOTOS[i.id] ? '<img src="' + PHOTOS[i.id].src + '" alt="">' : art(i.cat, '#06244A', '#fff', '#AE7E44', i.id)) + '</span>' +
         '<div><b>' + esc(pick(i.name)) + '</b><small>' + '₹' + priceOf(i) + ' ' + esc(tr('per_kg')) + '</small></div><i>+</i></div>';

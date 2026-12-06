@@ -204,16 +204,35 @@
 
   // Same list and sample prices as lib/catalog.dart
   var ITEMS = [
-    { id: 'seer', cat: 'fish', price: 1100, cuts: ['fry', 'curry', 'fillet', 'cleaned', 'whole'], name: ['Seer fish (Vanjaram)', 'ಅಂಜಲ್ (ಸುರ್ಮೈ)', 'வஞ்சிரம்'] },
-    { id: 'pomfret', cat: 'fish', price: 900, cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Pomfret', 'ಮಾಂಜಿ (ಪಾಂಫ್ರೆಟ್)', 'வாவல்'] },
-    { id: 'mackerel', cat: 'fish', price: 280, cuts: ['cleaned', 'curry', 'fry', 'whole'], name: ['Mackerel (Bangude)', 'ಬಂಗುಡೆ', 'அயிலை (கானாங்கெளுத்தி)'] },
-    { id: 'sardine', cat: 'fish', price: 200, cuts: ['cleaned', 'whole'], name: ['Sardine (Mathi)', 'ಬೂತಾಯಿ', 'மத்தி'] },
-    { id: 'salmon', cat: 'fish', price: 750, cuts: ['fry', 'curry', 'fillet', 'cleaned'], name: ['Indian salmon (Rawas)', 'ರಾವಸ್', 'காலா'] },
-    { id: 'rohu', cat: 'fish', price: 260, cuts: ['curry', 'fry', 'cleaned', 'whole'], name: ['Rohu', 'ರೋಹು', 'ரோகு'], out: true },
-    { id: 'prawns', cat: 'prawns', price: 550, cuts: ['deveined', 'whole'], name: ['Prawns, medium', 'ಸಿಗಡಿ, ಮಧ್ಯಮ', 'இறால், நடுத்தரம்'] },
-    { id: 'tiger_prawns', cat: 'prawns', price: 950, cuts: ['deveined', 'whole'], name: ['Tiger prawns, large', 'ಟೈಗರ್ ಸಿಗಡಿ, ದೊಡ್ಡದು', 'புலி இறால், பெரியது'] },
-    { id: 'crab', cat: 'crab', price: 480, cuts: ['cleaned', 'whole'], name: ['Mud crab', 'ಏಡಿ', 'நண்டு'] },
-    { id: 'squid', cat: 'squid', price: 420, cuts: ['cleaned', 'whole'], name: ['Squid', 'ಬೊಂಡಾಸ್', 'கணவாய்'] }
+    { id: 'seer', cat: 'fish', price: 1100, tn: 1250, cuts: ['fry', 'curry', 'fillet', 'cleaned', 'whole'], name: ['Seer fish (Vanjaram)', 'ಅಂಜಲ್ (ಸುರ್ಮೈ)', 'வஞ்சிரம்', 'सुरमई'] },
+    { id: 'seer_big', cat: 'fish', price: 1400, tn: 1400, only: 'tn', cuts: ['fry', 'curry', 'fillet', 'cleaned'], name: ['Seer fish, big (4 kg+ fish)', 'ಅಂಜಲ್, ದೊಡ್ಡದು (4 ಕೆಜಿ+)', 'வஞ்சிரம், பெரியது (4 கிலோ+)', 'सुरमई, बड़ी (4 किलो+)'] },
+    { id: 'pomfret', cat: 'fish', price: 900, tn: 1150, cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Pomfret', 'ಮಾಂಜಿ (ಪಾಂಫ್ರೆಟ್)', 'வாவல்', 'पापलेट'] },
+    { id: 'pomfret_big', cat: 'fish', price: 1350, tn: 1350, only: 'tn', cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Pomfret, big (200 g+ each)', 'ಮಾಂಜಿ, ದೊಡ್ಡದು (200 ಗ್ರಾಂ+)', 'வாவல், பெரியது (200 கிராம்+)', 'पापलेट, बड़ा (200 ग्राम+)'] },
+    { id: 'black_pomfret', cat: 'fish', price: 950, tn: 950, only: 'tn', cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Black pomfret', 'ಕಪ್ಪು ಮಾಂಜಿ', 'கருப்பு வாவல்', 'काला पापलेट (हलवा)'] },
+    { id: 'mackerel', cat: 'fish', price: 280, tn: 400, cuts: ['cleaned', 'curry', 'fry', 'whole'], name: ['Mackerel (Bangude)', 'ಬಂಗುಡೆ', 'அயிலை (கானாங்கெளுத்தி)', 'बांगड़ा'] },
+    { id: 'mackerel_small', cat: 'fish', price: 360, tn: 360, only: 'tn', cuts: ['cleaned', 'curry', 'fry', 'whole'], name: ['Mackerel, small', 'ಬಂಗುಡೆ, ಸಣ್ಣದು', 'அயிலை, சிறியது', 'बांगड़ा, छोटा'] },
+    { id: 'sardine', cat: 'fish', price: 200, tn: 400, cuts: ['cleaned', 'whole'], name: ['Sardine (Mathi)', 'ಬೂತಾಯಿ', 'மத்தி', 'मत्ती (सार्डिन)'] },
+    { id: 'chaalai_mathi', cat: 'fish', price: 350, tn: 350, only: 'tn', cuts: ['cleaned', 'whole'], name: ['Chaalai mathi, medium', 'ಚಾಳೈ ಮತ್ತಿ, ಮಧ್ಯಮ', 'சாளை மத்தி, நடுத்தரம்', 'चालै मत्ती, मध्यम'] },
+    { id: 'netholi', cat: 'fish', price: 550, tn: 550, only: 'tn', cuts: ['cleaned', 'whole'], name: ['Netholi (Anchovy)', 'ನೆತ್ತೊಳಿ (ಆಂಚೊವಿ)', 'நெத்திலி', 'नेत्तोली (एंचोवी)'] },
+    { id: 'salmon', cat: 'fish', price: 750, tn: 1050, cuts: ['fry', 'curry', 'fillet', 'cleaned'], name: ['Indian salmon (Rawas)', 'ರಾವಸ್', 'காலா', 'रावस'] },
+    { id: 'lady_fish', cat: 'fish', price: 950, tn: 950, only: 'tn', cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Lady fish (Kilangan), medium', 'ಕಾಣೆ ಮೀನು, ಮಧ್ಯಮ', 'கிழங்கான், நடுத்தரம்', 'लेडी फ़िश (किलंगन), मध्यम'] },
+    { id: 'lady_fish_small', cat: 'fish', price: 750, tn: 750, only: 'tn', cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Lady fish (Kilangan), small', 'ಕಾಣೆ ಮೀನು, ಸಣ್ಣದು', 'கிழங்கான், சிறியது', 'लेडी फ़िश (किलंगन), छोटी'] },
+    { id: 'tuna_little', cat: 'fish', price: 390, tn: 390, only: 'tn', cuts: ['curry', 'cleaned', 'whole'], name: ['Little tuna (Choorai), small', 'ಸಣ್ಣ ಟ್ಯೂನಾ', 'சூரை, சிறியது', 'छोटी टूना'] },
+    { id: 'yellowfin_tuna', cat: 'fish', price: 460, tn: 460, only: 'tn', cuts: ['curry', 'fry', 'fillet', 'cleaned'], name: ['Yellowfin tuna', 'ಯೆಲ್ಲೋಫಿನ್ ಟ್ಯೂನಾ', 'மஞ்சள் துடுப்பு சூரை', 'येलोफ़िन टूना'] },
+    { id: 'rohu', cat: 'fish', price: 260, tn: 260, cuts: ['curry', 'fry', 'cleaned', 'whole'], name: ['Rohu', 'ರೋಹು', 'ரோகு'], out: true },
+    { id: 'katla_1', cat: 'fish', price: 280, tn: 280, only: 'tn', cuts: ['curry', 'fry', 'cleaned', 'whole'], name: ['Katla (1 kg+ fish)', 'ಕಾಟ್ಲಾ (1 ಕೆಜಿ+)', 'கட்லா (1 கிலோ+)', 'कतला (1 किलो+)'] },
+    { id: 'katla_2', cat: 'fish', price: 320, tn: 320, only: 'tn', cuts: ['curry', 'fry', 'cleaned', 'whole'], name: ['Katla (2 kg+ fish)', 'ಕಾಟ್ಲಾ (2 ಕೆಜಿ+)', 'கட்லா (2 கிலோ+)', 'कतला (2 किलो+)'] },
+    { id: 'katla_3', cat: 'fish', price: 480, tn: 480, only: 'tn', cuts: ['curry', 'fry', 'cleaned', 'whole'], name: ['Katla (3 kg+ fish)', 'ಕಾಟ್ಲಾ (3 ಕೆಜಿ+)', 'கட்லா (3 கிலோ+)', 'कतला (3 किलो+)'] },
+    { id: 'karimeen', cat: 'fish', price: 550, tn: 550, only: 'tn', cuts: ['cleaned', 'fry', 'whole'], name: ['Karimeen (Pearl spot), medium', 'ಕರಿಮೀನ್, ಮಧ್ಯಮ', 'கரிமீன், நடுத்தரம்', 'करिमीन (पर्ल स्पॉट), मध्यम'] },
+    { id: 'karimeen_big', cat: 'fish', price: 650, tn: 650, only: 'tn', cuts: ['cleaned', 'fry', 'whole'], name: ['Karimeen (Pearl spot), big', 'ಕರಿಮೀನ್, ದೊಡ್ಡದು', 'கரிமீன், பெரியது', 'करिमीन (पर्ल स्पॉट), बड़ी'] },
+    { id: 'roopchand', cat: 'fish', price: 250, tn: 250, only: 'tn', cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Roopchand', 'ರೂಪ್‌ಚಂದ್', 'ரூப்சந்த்', 'रूपचंद'] },
+    { id: 'tilapia', cat: 'fish', price: 220, tn: 220, only: 'tn', cuts: ['cleaned', 'fry', 'curry', 'whole'], name: ['Tilapia', 'ತಿಲಾಪಿಯಾ', 'திலேப்பியா', 'तिलापिया'] },
+    { id: 'prawns', cat: 'prawns', price: 550, tn: 550, cuts: ['deveined', 'whole'], name: ['Prawns, medium', 'ಸಿಗಡಿ, ಮಧ್ಯಮ', 'இறால், நடுத்தரம்', 'झींगा, मध्यम'] },
+    { id: 'tiger_prawns', cat: 'prawns', price: 950, noTn: true, cuts: ['deveined', 'whole'], name: ['Tiger prawns, large', 'ಟೈಗರ್ ಸಿಗಡಿ, ದೊಡ್ಡದು', 'புலி இறால், பெரியது', 'टाइगर झींगा, बड़ा'] },
+    { id: 'sea_prawns', cat: 'prawns', price: 860, tn: 860, only: 'tn', cuts: ['deveined', 'whole'], name: ['Sea prawns', 'ಸಮುದ್ರ ಸಿಗಡಿ', 'கடல் இறால்', 'समुद्री झींगा'] },
+    { id: 'crab', cat: 'crab', price: 480, noTn: true, cuts: ['cleaned', 'whole'], name: ['Mud crab', 'ಏಡಿ', 'நண்டு', 'केकड़ा'] },
+    { id: 'squid', cat: 'squid', price: 420, tn: 700, cuts: ['cleaned', 'whole'], name: ['Squid', 'ಬೊಂಡಾಸ್', 'கணவாய்', 'स्क्विड'] },
+    { id: 'squid_small', cat: 'squid', price: 600, tn: 600, only: 'tn', cuts: ['cleaned', 'whole'], name: ['Squid, small', 'ಬೊಂಡಾಸ್, ಸಣ್ಣದು', 'கணவாய், சிறியது', 'स्क्विड, छोटा'] }
   ];
 
   // Real photos from Pexels and Wikimedia Commons (same as lib/photos.dart)
@@ -228,8 +247,23 @@
     prawns: { src: 'img/fish/prawns.jpg?v=2', by: 'Valeria Boltneva', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/shrimps-in-a-bowl-21771246/' },
     tiger_prawns: { src: 'img/fish/tiger_prawns.jpg?v=2', by: 'Engin Akyurt', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-raw-shrimp-on-ice-at-seafood-market-33653815/' },
     crab: { src: 'img/fish/crab.jpg?v=2', by: 'Susan Slater', lic: 'CC BY-SA 4.0', page: C + '200_-_puu_talay.jpg' },
-    squid: { src: 'img/fish/squid.jpg?v=2', by: 'FOX', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-squid-and-greens-on-outdoor-table-setting-41338926/' }
+    squid: { src: 'img/fish/squid.jpg?v=2', by: 'FOX', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-squid-and-greens-on-outdoor-table-setting-41338926/' },
+    katla: { src: 'img/fish/katla.jpg?v=2', by: 'Evgeniy Alekseyev', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/raw-fish-with-ingredients-on-black-surface-7330328/' },
+    tilapia: { src: 'img/fish/tilapia.jpg?v=2', by: 'Kindel Media', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/displayed-raw-tilapia-on-a-row-8352786/' },
+    roopchand: { src: 'img/fish/roopchand.jpg?v=2', by: 'Ivo Brasil', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fisherman-holding-fish-20051836/' },
+    netholi: { src: 'img/fish/netholi.jpg?v=2', by: 'Mahmoud Yahyaoui', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/close-up-of-a-stack-of-freshly-caught-fish-14930024/' },
+    lady_fish: { src: 'img/fish/lady_fish.jpg?v=2', by: 'Tanha Tamanna Syed', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-fish-displayed-on-banana-leaves-in-market-38022655/' },
+    tuna_little: { src: 'img/fish/tuna_little.jpg?v=2', by: 'ArtHouse Studio', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fishes-on-the-ground-4628207/' },
+    yellowfin_tuna: { src: 'img/fish/yellowfin_tuna.jpg?v=2', by: 'Deane Bayas', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/tuna-meat-in-close-up-shot-14062112/' },
+    chaalai_mathi: { src: 'img/fish/chaalai_mathi.jpg?v=2', by: 'Engin Akyurt', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/close-up-shot-of-raw-fish-10892488/' },
+    sea_prawns: { src: 'img/fish/sea_prawns.jpg?v=2', by: 'Valeria Boltneva', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/raw-shrimps-and-ice-fragments-with-lemon-slices-7474196/' },
+    karimeen: { src: 'img/fish/karimeen.jpg?v=2', by: 'Navaneeth Sini George', lic: 'CC BY 4.0', page: 'https://commons.wikimedia.org/wiki/File:Etroplus_suratensis_324429207.jpg' },
+    black_pomfret: { src: 'img/fish/black_pomfret.jpg?v=2', by: 'Vinoda mamatharai', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Black_pomfret_fish.jpg' }
   };
+
+  // Sizes of the same fish share one photo (same as kPhotoAlias in lib/photos.dart)
+  var ALIAS = {'seer_big': 'seer', 'pomfret_big': 'pomfret', 'mackerel_small': 'mackerel', 'squid_small': 'squid', 'karimeen_big': 'karimeen', 'lady_fish_small': 'lady_fish', 'katla_1': 'katla', 'katla_2': 'katla', 'katla_3': 'katla'};
+  for (var ak in ALIAS) PHOTOS[ak] = PHOTOS[ALIAS[ak]];
 
   // Same zones as lib/logic.dart
   var ZONES = [
@@ -397,16 +431,23 @@
       return '<button type="button" role="tab" data-filter="' + k + '" aria-selected="' + (filter === k) + '">' + esc(label) + '</button>';
     }).join('');
   }
+  // Bangalore sells the main list; Coimbatore and Dharapuram sell their own
+  // list (items with a tn price), at their own prices.
+  function townItems() {
+    return ITEMS.filter(function (i) { return town === 'blr' ? i.only !== 'tn' : i.tn != null; });
+  }
+  function priceOf(i) { return town === 'blr' ? i.price : i.tn; }
+  function isOut(i) { return town === 'blr' && i.out; }
+
   function renderCatch() {
-    var list = ITEMS.filter(function (i) { return filter === 'all' || i.cat === filter; });
+    var list = townItems().filter(function (i) { return filter === 'all' || i.cat === filter; });
     document.getElementById('catch-grid').innerHTML = list.map(function (i, n) {
-      return '<article class="fish-card' + (i.out ? ' out' : '') + '" style="animation-delay:' + (n * 50) + 'ms">' +
-        (i.out ? '<span class="sold">' + esc(tr('sold_out')) + '</span>' : '') +
+      return '<article class="fish-card' + (isOut(i) ? ' out' : '') + '" style="animation-delay:' + (n * 50) + 'ms">' +
+        (isOut(i) ? '<span class="sold">' + esc(tr('sold_out')) + '</span>' : '') +
         '<div class="art' + (PHOTOS[i.id] ? ' photo' : '') + '">' + (PHOTOS[i.id] ? '<img src="' + PHOTOS[i.id].src + '" alt="' + esc(pick(i.name)) + '" loading="lazy" width="900" height="600">' : art(i.cat, '#06244A', '#FFFFFF', '#AE7E44', i.id)) + '</div>' +
         '<div class="cat">' + esc(pick(CATS[i.cat])) + '</div>' +
         '<h3>' + esc(pick(i.name)) + '</h3>' +
-        (pre() ? '<div class="price"><span>' + esc(tr('price_app')) + '</span></div>'
-          : '<div class="price"><b>₹' + i.price + '</b><span>' + esc(tr('per_kg')) + '</span></div>') +
+        '<div class="price"><b>₹' + priceOf(i) + '</b><span>' + esc(tr('per_kg')) + '</span></div>' +
         '<div class="cut-tags">' + i.cuts.slice(0, 3).map(function (c) { return '<span>' + esc(pick(CUTS[c])) + '</span>'; }).join('') + '</div>' +
         '</article>';
     }).join('');
@@ -454,15 +495,18 @@
   }
 
   function renderPhone() {
-    var pick3 = ['seer', 'prawns', 'crab'].map(itemById);
+    var pick3 = (town === 'blr' ? ['seer', 'prawns', 'crab'] : ['seer', 'prawns', 'karimeen']).map(itemById);
     document.getElementById('ph-list').innerHTML = pick3.map(function (i) {
       return '<div class="ph-item"><span class="ph-ic">' + (PHOTOS[i.id] ? '<img src="' + PHOTOS[i.id].src + '" alt="">' : art(i.cat, '#06244A', '#fff', '#AE7E44', i.id)) + '</span>' +
-        '<div><b>' + esc(pick(i.name)) + '</b><small>' + (pre() ? esc(tr('price_app')) : '₹' + i.price + ' ' + esc(tr('per_kg'))) + '</small></div><i>+</i></div>';
+        '<div><b>' + esc(pick(i.name)) + '</b><small>' + '₹' + priceOf(i) + ' ' + esc(tr('per_kg')) + '</small></div><i>+</i></div>';
     }).join('');
   }
 
   function renderCredits() {
-    document.getElementById('credits-list').innerHTML = ITEMS.filter(function (i) { return PHOTOS[i.id]; }).map(function (i) {
+    var seen = {};
+    document.getElementById('credits-list').innerHTML = ITEMS.filter(function (i) {
+      var p = PHOTOS[i.id]; if (!p || seen[p.src]) return false; seen[p.src] = 1; return true;
+    }).map(function (i) {
       var p = PHOTOS[i.id];
       return '<li>' + esc(pick(i.name)) + ': <a href="' + p.page + '" target="_blank" rel="noopener">' + esc(p.by) + '</a>, ' + esc(p.lic) + '</li>';
     }).join('');

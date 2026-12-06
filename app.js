@@ -138,9 +138,9 @@
     foot_hours_t: ['Bookings', 'ಬುಕಿಂಗ್', 'முன்பதிவு'],
     credits_t: ['Photo credits', 'ಫೋಟೋ ಕೃಪೆ', 'புகைப்பட நன்றி'],
     credits_d: [
-      'Fish photos from Wikimedia Commons, cropped and resized by us and shared under the same licence as each original.',
-      'ಮೀನಿನ ಫೋಟೋಗಳು Wikimedia Commons ನಿಂದ; ನಾವು ಕತ್ತರಿಸಿ ಗಾತ್ರ ಬದಲಿಸಿದ್ದೇವೆ, ಮೂಲದ ಅದೇ ಪರವಾನಗಿಯಲ್ಲಿ.',
-      'மீன் புகைப்படங்கள் Wikimedia Commons இலிருந்து; நாங்கள் வெட்டி அளவு மாற்றியுள்ளோம், மூலத்தின் அதே உரிமத்தில்.'
+      'Fish photos from Pexels and Wikimedia Commons, cropped and resized by us. Commons photos are shared under the same licence as each original.',
+      'ಮೀನಿನ ಫೋಟೋಗಳು Pexels ಮತ್ತು Wikimedia Commons ನಿಂದ; ನಾವು ಕತ್ತರಿಸಿ ಗಾತ್ರ ಬದಲಿಸಿದ್ದೇವೆ. Commons ಫೋಟೋಗಳು ಮೂಲದ ಅದೇ ಪರವಾನಗಿಯಲ್ಲಿವೆ.',
+      'மீன் புகைப்படங்கள் Pexels, Wikimedia Commons இலிருந்து; நாங்கள் வெட்டி அளவு மாற்றியுள்ளோம். Commons புகைப்படங்கள் மூலத்தின் அதே உரிமத்தில் உள்ளன.'
     ],
     foot_hours: [
       'Daily until 9 AM · Delivery 11 AM – 1 PM and 4 PM – 7 PM',
@@ -216,19 +216,19 @@
     { id: 'squid', cat: 'squid', price: 420, cuts: ['cleaned', 'whole'], name: ['Squid', 'ಬೊಂಡಾಸ್', 'கணவாய்'] }
   ];
 
-  // Real photos from Wikimedia Commons (same as lib/photos.dart)
+  // Real photos from Pexels and Wikimedia Commons (same as lib/photos.dart)
   var C = 'https://commons.wikimedia.org/wiki/File:';
   var PHOTOS = {
-    seer: { src: 'img/fish/seer.jpg', by: 'Tristan Wang570', lic: 'CC BY-SA 4.0', page: C + 'A_catch_of_Narrow-banded_Spanish_Mackerel.jpg' },
-    pomfret: { src: 'img/fish/pomfret.jpg', by: 'Nithin bolar k', lic: 'CC BY-SA 4.0', page: C + 'White_Pomfret.JPG' },
-    mackerel: { src: 'img/fish/mackerel.jpg', by: 'Jean-Lou Justine', lic: 'CC BY-SA 4.0', page: C + 'Rastrelliger_kanagurta_JNC2855.JPG' },
-    sardine: { src: 'img/fish/sardine.jpg', by: 'Nithin bolar k', lic: 'CC BY-SA 3.0', page: C + 'Indian_Oil_Sardine.JPG' },
-    salmon: { src: 'img/fish/salmon.jpg', by: 'Salil Kumar Mukherjee', lic: 'CC BY-SA 4.0', page: C + 'Indian_Salmon_(Gurjali)_fish.jpg' },
-    rohu: { src: 'img/fish/rohu.jpg', by: 'Salil Kumar Mukherjee', lic: 'CC BY-SA 4.0', page: C + 'Rohu_(Labeo_rohita).jpg' },
-    prawns: { src: 'img/fish/prawns.jpg', by: 'BrokenSphere', lic: 'CC BY-SA 3.0', page: C + 'Detail_of_raw_shrimp.JPG' },
-    tiger_prawns: { src: 'img/fish/tiger_prawns.jpg', by: 'Almandine', lic: 'CC BY-SA 3.0', page: C + 'Penaeus_monodon.jpg' },
-    crab: { src: 'img/fish/crab.jpg', by: 'Susan Slater', lic: 'CC BY-SA 4.0', page: C + '200_-_puu_talay.jpg' },
-    squid: { src: 'img/fish/squid.jpg', by: 'Andrew Malone', lic: 'CC BY 2.0', page: C + 'Squid_(356294505).jpg' }
+    seer: { src: 'img/fish/seer.jpg?v=2', by: 'Change C.C', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/seafood-on-ice-20810995/' },
+    pomfret: { src: 'img/fish/pomfret.jpg?v=2', by: 'Change C.C', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fish-on-ice-20810997/' },
+    mackerel: { src: 'img/fish/mackerel.jpg?v=2', by: 'Masuma Rahaman', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-mackerel-with-tomatoes-and-spices-38986308/' },
+    sardine: { src: 'img/fish/sardine.jpg?v=2', by: 'Ilaria M', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fish-on-plate-8886399/' },
+    salmon: { src: 'img/fish/salmon.jpg?v=2', by: 'Salil Kumar Mukherjee', lic: 'CC BY-SA 4.0', page: C + 'Indian_Salmon_(Gurjali)_fish.jpg' },
+    rohu: { src: 'img/fish/rohu.jpg?v=2', by: 'Masuma Rahaman', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-fish-steaks-with-herbs-and-lime-38220999/' },
+    prawns: { src: 'img/fish/prawns.jpg?v=2', by: 'Valeria Boltneva', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/shrimps-in-a-bowl-21771246/' },
+    tiger_prawns: { src: 'img/fish/tiger_prawns.jpg?v=2', by: 'Engin Akyurt', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-raw-shrimp-on-ice-at-seafood-market-33653815/' },
+    crab: { src: 'img/fish/crab.jpg?v=2', by: 'Susan Slater', lic: 'CC BY-SA 4.0', page: C + '200_-_puu_talay.jpg' },
+    squid: { src: 'img/fish/squid.jpg?v=2', by: 'FOX', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-squid-and-greens-on-outdoor-table-setting-41338926/' }
   };
 
   // Same zones as lib/logic.dart

@@ -399,6 +399,8 @@
   function esc(s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); }
 
   function applyText() {
+    // Real prices on screen: no "sample prices" note.
+    document.querySelector('[data-i18n="sample_note"]').hidden = !!live[town];
     document.documentElement.lang = lang;
     document.querySelectorAll('[data-i18n]').forEach(function (el) { el.textContent = tr(el.getAttribute('data-i18n')); });
     document.querySelectorAll('.lang button').forEach(function (b) {
@@ -435,20 +437,56 @@
       return '<button type="button" role="tab" data-filter="' + k + '" aria-selected="' + (filter === k) + '">' + esc(label) + '</button>';
     }).join('');
   }
-  // Since 2026-12-06 every town sells the same list at the same price (the
-  // Tamil Nadu shops' paper list); tiger prawns and crab are not on it.
-  function townItems() {
-    return ITEMS.filter(function (i) { return i.tn != null; });
+  // The shops' own list and prices, from the same server as the app. Until it
+  // arrives (or if it cannot be reached) the list in this file shows.
+  var API = 'https://fofvlgbyzmxgkzrhwobg.supabase.co';
+  var API_KEY = 'sb_publishable_FfOM3AbKmgYfEyZeymgqYw_JdEy7y_7'; // public key, the same one the app uses
+  var live = {}; // town -> items
+  function loadLive(t) {
+    if (!window.fetch) return;
+    fetch(API + '/rest/v1/today_items?select=*&city=eq.' + t + '&listed=is.true&frozen=is.false', { headers: { apikey: API_KEY } })
+      .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+      .then(function (rows) {
+        var order = {};
+        ITEMS.forEach(function (i, n) { order[i.id] = n; });
+        var list = rows.map(function (row) {
+          var base = itemById(row.id);
+          var kind = (/^own_(fish|prawns|crab|squid)_/.exec(row.id) || [])[1];
+          if (!base && !(kind && row.name)) return null;
+          return {
+            id: row.id, cat: base ? base.cat : kind, live: row.price_per_kg,
+            out: !row.in_stock, photo: row.photo || null,
+            cuts: base ? base.cuts : (row.cuts || []).filter(function (c) { return CUTS[c]; }),
+            name: row.name ? [row.name, row.name, row.name, row.name] : base.name
+          };
+        }).filter(Boolean);
+        if (!list.length) return;
+        list.sort(function (x, y) {
+          var p = order[x.id] == null ? 999 : order[x.id], q = order[y.id] == null ? 999 : order[y.id];
+          return p - q;
+        });
+        live[t] = list;
+        if (t === town) { if (!list.some(function (i) { return i.cat === filter; })) filter = 'all'; renderAll(); }
+      })
+      .catch(function (e) { if (window.console) console.warn('Live prices not loaded', e); });
   }
-  function priceOf(i) { return i.tn; }
-  function isOut(i) { return false; }
+  function townItems() {
+    return live[town] || ITEMS.filter(function (i) { return i.tn != null; });
+  }
+  function priceOf(i) { return i.live != null ? i.live : i.tn; }
+  function isOut(i) { return !!live[town] && !!i.out; }
+  // The shop's own photo, the stock photo, or a drawing.
+  function photoOf(i) {
+    if (i.photo) return API + '/storage/v1/object/public/item-photos/' + encodeURI(i.photo);
+    return PHOTOS[i.id] ? PHOTOS[i.id].src : null;
+  }
 
   function renderCatch() {
     var list = townItems().filter(function (i) { return filter === 'all' || i.cat === filter; });
     document.getElementById('catch-grid').innerHTML = list.map(function (i, n) {
       return '<article class="fish-card' + (isOut(i) ? ' out' : '') + '" style="animation-delay:' + (n * 50) + 'ms">' +
         (isOut(i) ? '<span class="sold">' + esc(tr('sold_out')) + '</span>' : '') +
-        '<div class="art' + (PHOTOS[i.id] ? ' photo' : '') + '">' + (PHOTOS[i.id] ? '<img src="' + PHOTOS[i.id].src + '" alt="' + esc(pick(i.name)) + '" loading="lazy" width="900" height="600">' : art(i.cat, '#06244A', '#FFFFFF', '#AE7E44', i.id)) + '</div>' +
+        '<div class="art' + (photoOf(i) ? ' photo' : '') + '">' + (photoOf(i) ? '<img src="' + esc(photoOf(i)) + '" alt="' + esc(pick(i.name)) + '" loading="lazy" width="900" height="600">' : art(i.cat, '#06244A', '#FFFFFF', '#AE7E44', i.id)) + '</div>' +
         '<div class="cat">' + esc(pick(CATS[i.cat])) + '</div>' +
         '<h3>' + esc(pick(i.name)) + '</h3>' +
         '<div class="price"><b>₹' + priceOf(i) + '</b><span>' + esc(tr('per_kg')) + '</span></div>' +
@@ -485,7 +523,7 @@
   function renderRecipes() {
     var wave = '<svg class="r-wave" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M0 22 C 80 6 160 34 240 20 C 310 8 360 16 400 12 L400 40 L0 40 Z" fill="#fff"/><path d="M0 22 C 80 6 160 34 240 20 C 310 8 360 16 400 12" fill="none" stroke="#AE7E44" stroke-width="2"/></svg>';
     // Only recipes for fish the shop sells.
-    var sold = RECIPES.filter(function (r) { return itemById(r.item).tn != null; });
+    var sold = RECIPES.filter(function (r) { return townItems().some(function (i) { return i.id === r.item; }); });
     var list = showAllRecipes ? sold : sold.slice(0, 6);
     var more = document.getElementById('recipe-more');
     more.hidden = showAllRecipes;
@@ -501,9 +539,13 @@
   }
 
   function renderPhone() {
-    var pick3 = ['seer', 'prawns', 'karimeen'].map(itemById);
+    var all = townItems();
+    var pick3 = ['seer', 'prawns', 'karimeen'].map(function (id) {
+      return all.filter(function (i) { return i.id === id; })[0];
+    }).filter(Boolean);
+    if (pick3.length < 3) pick3 = all.slice(0, 3);
     document.getElementById('ph-list').innerHTML = pick3.map(function (i) {
-      return '<div class="ph-item"><span class="ph-ic">' + (PHOTOS[i.id] ? '<img src="' + PHOTOS[i.id].src + '" alt="">' : art(i.cat, '#06244A', '#fff', '#AE7E44', i.id)) + '</span>' +
+      return '<div class="ph-item"><span class="ph-ic">' + (photoOf(i) ? '<img src="' + esc(photoOf(i)) + '" alt="">' : art(i.cat, '#06244A', '#fff', '#AE7E44', i.id)) + '</span>' +
         '<div><b>' + esc(pick(i.name)) + '</b><small>' + '₹' + priceOf(i) + ' ' + esc(tr('per_kg')) + '</small></div><i>+</i></div>';
     }).join('');
   }
@@ -565,7 +607,9 @@
     fitLang();
     try { localStorage.setItem('coastal_town', town); } catch (err) {}
     try { history.replaceState(null, '', '?town=' + TOWNS[town].slug + location.hash); } catch (err) {}
+    filter = 'all';
     renderAll();
+    loadLive(town);
   });
   document.getElementById('recipe-more').addEventListener('click', function () {
     showAllRecipes = true; renderRecipes();
@@ -579,6 +623,9 @@
   window.addEventListener('scroll', function () { header.classList.toggle('scrolled', window.scrollY > 10); }, { passive: true });
 
   renderAll();
+  loadLive(town);
+  // Coming back to the page: today's prices again.
+  document.addEventListener('visibilitychange', function () { if (!document.hidden) loadLive(town); });
   setInterval(tick, 1000);
 
   if ('IntersectionObserver' in window) {

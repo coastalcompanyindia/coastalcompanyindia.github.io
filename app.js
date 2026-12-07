@@ -150,6 +150,7 @@
     hero_eyebrow: ['{town}', '{town}', '{town}'],
     hero_sub: ['Pre-book fish, prawns and squid before 9 AM. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the same day.', 'ಬೆಳಿಗ್ಗೆ 9ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಬೊಂಡಾಸ್ ಮುಂಗಡ ಬುಕ್ ಮಾಡಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಅದೇ ದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'காலை 9 மணிக்குள் மீன், இறால், கணவாய் முன்பதிவு செய்யுங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அதே நாளில் கொண்டு வருகிறோம்.'],
     hero_sub_pre: ['Pre-book fish, prawns and squid by 11:59 PM and pay online. We weigh it before cleaning, clean and cut it the way you cook, and deliver it the next day.', 'ರಾತ್ರಿ 11:59ರೊಳಗೆ ಮೀನು, ಸಿಗಡಿ, ಬೊಂಡಾಸ್ ಬುಕ್ ಮಾಡಿ ಆನ್‌ಲೈನ್‌ನಲ್ಲಿ ಪಾವತಿಸಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನೀವು ಅಡುಗೆ ಮಾಡುವಂತೆ ಕತ್ತರಿಸಿ, ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ.', 'இரவு 11:59க்குள் மீன், இறால், கணவாய் முன்பதிவு செய்து ஆன்லைனில் பணம் செலுத்துங்கள். சுத்தம் செய்வதற்கு முன் எடை போட்டு, நீங்கள் சமைக்கும் விதத்தில் வெட்டி, அடுத்த நாள் கொண்டு வருகிறோம்.'],
+    slick: ['In Dharapuram, Slick delivers your order.', 'ಧಾರಾಪುರಂನಲ್ಲಿ ನಿಮ್ಮ ಆರ್ಡರ್ ಅನ್ನು Slick ಡೆಲಿವರಿ ಮಾಡುತ್ತದೆ.', 'தாராபுரத்தில் உங்கள் ஆர்டரை Slick டெலிவரி செய்கிறது.', 'धारापुरम में आपका ऑर्डर Slick डिलीवर करता है।'],
     soon_note: ['Our {town} shop opens soon. WhatsApp us on {phone} to hear first.', 'ನಮ್ಮ {town} ಅಂಗಡಿ ಶೀಘ್ರದಲ್ಲೇ ಆರಂಭ. ಮೊದಲು ತಿಳಿಯಲು {phone} ಗೆ WhatsApp ಮಾಡಿ.', 'எங்கள் {town} கடை விரைவில் தொடங்குகிறது. முதலில் தெரிந்துகொள்ள {phone} க்கு WhatsApp செய்யுங்கள்.'],
     badge2_pre: ['Pay online when you book', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ ಆನ್‌ಲೈನ್ ಪಾವತಿ', 'முன்பதிவின்போதே ஆன்லைன் கட்டணம்'],
     badge3_pre: ['Within 15 km', '15 ಕಿ.ಮೀ ಒಳಗೆ', '15 கி.மீ.க்குள்'],
@@ -414,6 +415,7 @@
     document.querySelectorAll('[data-tel]').forEach(function (a) { a.href = 'tel:' + t.phone; a.textContent = t.phone; });
     document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/91' + t.phone; });
     var soon = document.getElementById('soon-note');
+    document.querySelectorAll('.slick').forEach(function (el) { el.hidden = town !== 'dpm'; });
     soon.hidden = !t.soon;
     soon.textContent = t.soon ? tr('soon_note') : '';
     document.getElementById('promise-cancel').hidden = pre();

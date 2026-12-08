@@ -74,7 +74,11 @@
     min: ['min', 'ನಿಮಿಷ', 'நிமிடம்'],
     rec_all: ['Show all {n} recipes', 'ಎಲ್ಲಾ {n} ಅಡುಗೆಗಳನ್ನು ನೋಡಿ', 'அனைத்து {n} சமையல் குறிப்புகளையும் பாருங்கள்'],
     rec_open: ['See the recipe', 'ಅಡುಗೆ ವಿಧಾನ ನೋಡಿ', 'செய்முறை பார்க்க', 'रेसिपी देखें'],
-    rec_for4: ['What you need (for 4 people)', 'ಬೇಕಾದ ಸಾಮಗ್ರಿಗಳು (4 ಜನರಿಗೆ)', 'தேவையான பொருட்கள் (4 பேருக்கு)', 'ज़रूरी सामान (4 लोगों के लिए)'],
+    rec_need: ['What you need', 'ಬೇಕಾದ ಸಾಮಗ್ರಿಗಳು', 'தேவையான பொருட்கள்', 'ज़रूरी सामान'],
+    people: ['people', 'ಜನ', 'பேர்', 'लोग'],
+    people_less: ['Fewer people', 'ಕಡಿಮೆ ಜನ', 'குறைவான பேர்', 'कम लोग'],
+    people_more: ['More people', 'ಹೆಚ್ಚು ಜನ', 'அதிக பேர்', 'ज़्यादा लोग'],
+    rec_kcal: ['About {n} kcal per person', 'ಪ್ರತಿ ವ್ಯಕ್ತಿಗೆ ಸುಮಾರು {n} kcal', 'ஒருவருக்கு சுமார் {n} kcal', 'प्रति व्यक्ति लगभग {n} kcal'],
     rec_how: ['How to cook', 'ಮಾಡುವ ವಿಧಾನ', 'செய்முறை', 'बनाने का तरीका'],
     rec_close: ['Close', 'ಮುಚ್ಚಿ', 'மூடு', 'बंद करें'],
     kg: ['kg', 'ಕೆಜಿ', 'கிலோ', 'किलो'],
@@ -498,6 +502,10 @@
 
   function itemById(id) { for (var i = 0; i < ITEMS.length; i++) if (ITEMS[i].id === id) return ITEMS[i]; return null; }
 
+  function kcalText(id) {
+    var full = (window.COASTAL_RECIPES || {})[id];
+    return full ? tr('rec_kcal').replace('{n}', full.kcal) : '';
+  }
   var showAllRecipes = false;
   function renderRecipes() {
     // Only recipes for fish the shop sells.
@@ -512,26 +520,80 @@
       return '<article class="recipe reveal in"><div class="recipe-top">' + pic +
         '<span class="time">' + r.min + ' ' + esc(tr('min')) + '</span></div>' +
         '<div class="recipe-body"><h3><button type="button" class="recipe-open" data-recipe="' + r.id + '" aria-haspopup="dialog">' + esc(pick(r.title)) + '</button></h3><p>' + esc(pick(r.blurb)) + '</p>' +
-        '<span class="uses">' + esc(tr('uses')) + ': ' + esc(pick(item.name)) + '</span><span class="see" aria-hidden="true">' + esc(tr('rec_open')) + ' →</span></div></article>';
+        '<span class="uses">' + esc(tr('uses')) + ': ' + esc(pick(item.name)) + '</span><span class="uses">' + esc(kcalText(r.id)) + '</span><span class="see" aria-hidden="true">' + esc(tr('rec_open')) + ' →</span></div></article>';
     }).join('');
   }
 
   // ---------- One recipe, opened (text from recipes.js) ----------
+  // Amounts are written for 4 people. Same rules as lib/recipe_scale.dart.
+  var people = 4, openId = null, goingBack = false;
+  var FRAC = { '¼': 0.25, '½': 0.5, '¾': 0.75 };
+  var PLURAL = { cup: 'cups', sprig: 'sprigs', piece: 'pieces', clove: 'cloves', handful: 'handfuls' };
+  function qty(v) {
+    var whole = Math.floor(v), f = '';
+    for (var k in FRAC) if (Math.abs(v - whole - FRAC[k]) < 0.01) f = k;
+    return whole === 0 ? (f || '0') : whole + f;
+  }
+  function scaled(num, fine) {
+    var m = /^(\d+)?([¼½¾])?/.exec(num);
+    var v = (Number(m[1] || 0) + (FRAC[m[2]] || 0)) * people / 4;
+    var step = fine ? 0.25 : (v < 2 ? 0.5 : 1);
+    return Math.max(step, Math.round(v / step) * step);
+  }
+  function plural(v, rest) {
+    return rest.replace(/^[a-z]+/, function (w) {
+      for (var k in PLURAL) if (w === k || w === PLURAL[k]) return v > 1 ? PLURAL[k] : k;
+      return w;
+    });
+  }
+  function amountFor(arr) {
+    var text = pick(arr), num = /^(\d+[¼½¾]?|[¼½¾])/;
+    if (people === 4 || !num.test(arr[0]) || !num.test(text)) return text;
+    var v = scaled(arr[0], /^[\d¼½¾]+ (tsp|tbsp|cups?|inch)\b/.test(arr[0]));
+    return text.replace(/^[\d¼½¾]+( ?)(.*)$/, function (_, sp, rest) { return qty(v) + sp + plural(v, rest); });
+  }
+  // Cups of water inside a step.
+  function stepFor(text) {
+    if (people === 4) return text;
+    return text.replace(/(\d+[¼½¾]?|[¼½¾]) (cups?\b|ಕಪ್|கப்|कप)/g, function (_, n, unit) {
+      var v = scaled(n, true);
+      return qty(v) + ' ' + plural(v, unit);
+    });
+  }
+  // Seafood, rounded up to what can be ordered, like the app.
+  function kgFor(kg) {
+    return Number(Math.max(kg[1], Math.ceil(kg[0] * people / kg[2] - 0.000001) * kg[2]).toFixed(2));
+  }
+  function fillRecipe() {
+    var full = window.COASTAL_RECIPES[openId];
+    var r = RECIPES.filter(function (x) { return x.id === openId; })[0];
+    var rows = [[pick(itemById(r.item).name), kgFor(full.kg) + ' ' + tr('kg')]].concat(full.ing.map(function (i) { return [pick(i[0]), amountFor(i[1])]; }));
+    document.getElementById('rb-people').textContent = people + ' ' + tr('people');
+    recipeBox.querySelector('[data-people="-1"]').disabled = people <= 1;
+    recipeBox.querySelector('[data-people="1"]').disabled = people >= 12;
+    recipeBox.querySelector('.rb-ing').innerHTML = rows.map(function (x) {
+      return '<li><span>' + esc(x[0]) + '</span><b>' + esc(x[1]) + '</b></li>';
+    }).join('');
+    recipeBox.querySelector('.rb-steps').innerHTML = full.steps.map(function (st) { return '<li>' + esc(stepFor(pick(st))) + '</li>'; }).join('');
+  }
+
   var recipeBox = document.getElementById('recipe-box');
   function openRecipe(id) {
     var full = (window.COASTAL_RECIPES || {})[id];
     var r = RECIPES.filter(function (x) { return x.id === id; })[0];
     if (!full || !r || recipeBox.open) return;
-    var rows = [[pick(itemById(r.item).name), full.kg + ' ' + tr('kg')]].concat(full.ing.map(function (i) { return [pick(i[0]), pick(i[1])]; }));
+    openId = id; people = 4;
     recipeBox.innerHTML = '<button type="button" class="rb-x" data-close aria-label="' + esc(tr('rec_close')) + '">✕</button><div class="rb-scroll">' +
       '<img src="img/dishes/' + r.id + '.jpg" alt="" width="1200" height="800">' +
       '<div class="rb-body"><h2 id="rb-title">' + esc(pick(full.title)) + '</h2>' +
-      '<p class="rb-min">' + r.min + ' ' + esc(tr('min')) + '</p><p>' + esc(pick(full.blurb)) + '</p>' +
-      '<h3>' + esc(tr('rec_for4')) + '</h3><ul class="rb-ing">' + rows.map(function (x) {
-        return '<li><span>' + esc(x[0]) + '</span><b>' + esc(x[1]) + '</b></li>';
-      }).join('') + '</ul><h3>' + esc(tr('rec_how')) + '</h3><ol class="rb-steps">' +
-      full.steps.map(function (st) { return '<li>' + esc(pick(st)) + '</li>'; }).join('') + '</ol>' +
+      '<p class="rb-min">' + r.min + ' ' + esc(tr('min')) + ' · ' + esc(kcalText(id)) + '</p><p>' + esc(pick(full.blurb)) + '</p>' +
+      '<h3>' + esc(tr('rec_need')) + '</h3><div class="rb-people">' +
+      '<button type="button" data-people="-1" aria-label="' + esc(tr('people_less')) + '">−</button>' +
+      '<b id="rb-people" aria-live="polite"></b>' +
+      '<button type="button" data-people="1" aria-label="' + esc(tr('people_more')) + '">+</button></div>' +
+      '<ul class="rb-ing"></ul><h3>' + esc(tr('rec_how')) + '</h3><ol class="rb-steps"></ol>' +
       '<a class="btn btn-navy" href="order/">' + esc(tr('order_btn')) + '</a></div></div>';
+    fillRecipe();
     recipeBox.showModal();
     document.documentElement.style.overflow = 'hidden';
     // The phone's Back button closes the recipe, not the website.
@@ -542,13 +604,19 @@
     openRecipe(card.querySelector('.recipe-open').getAttribute('data-recipe'));
   });
   recipeBox.addEventListener('click', function (e) {
+    var p = e.target.closest('[data-people]');
+    if (p) { people = Math.min(12, Math.max(1, people + Number(p.getAttribute('data-people')))); fillRecipe(); return; }
     if (e.target === recipeBox || e.target.closest('[data-close]')) recipeBox.close();
   });
   recipeBox.addEventListener('close', function () {
     document.documentElement.style.overflow = '';
-    if (history.state && history.state.recipe) history.back();
+    if (history.state && history.state.recipe) { goingBack = true; history.back(); }
   });
-  window.addEventListener('popstate', function () { if (recipeBox.open) recipeBox.close(); });
+  window.addEventListener('popstate', function () {
+    // Our own back() after the ✕: a recipe opened since then stays open.
+    if (goingBack) { goingBack = false; return; }
+    if (recipeBox.open) recipeBox.close();
+  });
 
   function renderPhone() {
     var all = townItems();

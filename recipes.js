@@ -6,6 +6,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "mackerel",
+  "cut": "curry",
+  "min": 40,
   "kcal": 390,
   "title": [
    "Mangalore fish curry",
@@ -172,6 +175,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "seer",
+  "cut": "fry",
+  "min": 30,
   "kcal": 270,
   "title": [
    "Seer fish fry",
@@ -312,6 +318,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "prawns",
+  "cut": "deveined",
+  "min": 35,
   "kcal": 200,
   "title": [
    "Prawn ghee roast",
@@ -486,6 +495,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.5
   ],
+  "item": "crab",
+  "cut": "cleaned",
+  "min": 45,
   "kcal": 210,
   "title": [
    "Crab masala",
@@ -632,6 +644,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "squid",
+  "cut": "cleaned",
+  "min": 25,
   "kcal": 190,
   "title": [
    "Squid pepper fry",
@@ -764,6 +779,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "sardine",
+  "cut": "cleaned",
+  "min": 40,
   "kcal": 360,
   "title": [
    "Sardine kuzhambu",
@@ -938,6 +956,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "pomfret",
+  "cut": "cleaned",
+  "min": 30,
   "kcal": 300,
   "title": [
    "Pomfret rava fry",
@@ -1084,6 +1105,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "seer",
+  "cut": "curry",
+  "min": 40,
   "kcal": 310,
   "title": [
    "Kerala fish curry",
@@ -1244,6 +1268,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "salmon",
+  "cut": "curry",
+  "min": 35,
   "kcal": 380,
   "title": [
    "Fish moilee",
@@ -1418,6 +1445,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "mackerel",
+  "cut": "cleaned",
+  "min": 30,
   "kcal": 280,
   "title": [
    "Mackerel masala fry",
@@ -1564,6 +1594,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "sardine",
+  "cut": "cleaned",
+  "min": 25,
   "kcal": 280,
   "title": [
    "Sardine pepper fry",
@@ -1718,6 +1751,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "salmon",
+  "cut": "fillet",
+  "min": 35,
   "kcal": 160,
   "title": [
    "Rawas tawa tikka",
@@ -1864,6 +1900,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "rohu",
+  "cut": "curry",
+  "min": 40,
   "kcal": 340,
   "title": [
    "Rohu macher jhol",
@@ -2038,6 +2077,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "prawns",
+  "cut": "deveined",
+  "min": 35,
   "kcal": 220,
   "title": [
    "Chettinad prawn masala",
@@ -2226,6 +2268,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "tiger_prawns",
+  "cut": "deveined",
+  "min": 20,
   "kcal": 160,
   "title": [
    "Butter garlic tiger prawns",
@@ -2372,6 +2417,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.5
   ],
+  "item": "crab",
+  "cut": "cleaned",
+  "min": 35,
   "kcal": 70,
   "title": [
    "Crab rasam",
@@ -2532,6 +2580,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "squid",
+  "cut": "cleaned",
+  "min": 30,
   "kcal": 230,
   "title": [
    "Squid sukka",
@@ -2692,6 +2743,9 @@ window.COASTAL_RECIPES = {
    0.5,
    0.25
   ],
+  "item": "prawns",
+  "cut": "deveined",
+  "min": 60,
   "kcal": 540,
   "title": [
    "Prawn biryani",
@@ -2861,3 +2915,4 @@ window.COASTAL_RECIPES = {
   ]
  }
 };
+window.COASTAL_STANDINS = {"seer":["seer_big"],"pomfret":["pomfret_big","black_pomfret"],"mackerel":["mackerel_small"],"sardine":["chaalai_mathi"],"salmon":["seer","seer_big"],"rohu":["katla_2","katla_1","katla_3"],"katla_2":["katla_1","katla_3","rohu"],"karimeen":["karimeen_big"],"lady_fish":["lady_fish_small"],"prawns":["sea_prawns","tiger_prawns"],"tiger_prawns":["sea_prawns","prawns"],"squid":["squid_small"]};

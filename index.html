@@ -20,7 +20,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <!-- Kannada and Tamil letters (Cinzel and Montserrat have Latin only) -->
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+Kannada:wght@400;600;700&family=Noto+Sans+Tamil:wght@400;600;700&family=Noto+Serif+Kannada:wght@600&family=Noto+Serif+Tamil:wght@600&display=swap">
-  <link rel="stylesheet" href="styles.css?v=14">
+  <link rel="stylesheet" href="styles.css?v=16">
 </head>
 <body>
   <a class="skip" href="#main" data-i18n="skip">Skip to content</a>
@@ -35,10 +35,11 @@
         </span>
       </a>
       <nav class="nav" aria-label="Main">
+        <a href="#recipes" data-i18n="nav_recipes">Recipes</a>
         <a href="#catch" data-i18n="nav_catch">Today's catch</a>
         <a href="#how" data-i18n="nav_how">How it works</a>
         <a href="#delivery" data-i18n="nav_delivery">Delivery</a>
-        <a href="#recipes" data-i18n="nav_recipes">Recipes</a>
+        <a href="#signature" data-i18n="sig_tab">Pickle &amp; masala</a>
       </nav>
       <div class="header-tools">
         <div class="lang" role="group" aria-label="Language">
@@ -47,6 +48,7 @@
           <button type="button" data-lang="ta" aria-pressed="false">த</button>
           <button type="button" data-lang="hi" aria-pressed="false" hidden>हि</button>
         </div>
+        <a class="btn btn-ghost btn-sm hide-sm login-btn" href="downloads/coastal-company.apk" download><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 3v11m-5-5 5 5 5-5M5 20h14" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg> <span data-i18n="dl_short">Download app</span></a>
         <a class="btn btn-gold btn-sm hide-sm" href="order/" data-i18n="order_btn">Order online</a>
         <a class="btn btn-navy btn-sm login-btn" href="order/" aria-label="Login (customers and shop admins)"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path d="M12 12a4.5 4.5 0 1 0 0-9 4.5 4.5 0 0 0 0 9Zm0 2c-4.4 0-8 2.2-8 5v2h16v-2c0-2.8-3.6-5-8-5Z" fill="currentColor"/></svg><span data-i18n="login_btn">Login</span></a>
       </div>
@@ -72,7 +74,7 @@
           <p class="lead" data-i18n="hero_sub">Pre-book fish, prawns and squid before 9 AM. We clean and cut it the way you cook, weigh it, and deliver it the same day.</p>
           <div class="cta-row">
             <a class="btn btn-navy" href="order/" data-i18n="order_btn">Order online</a>
-            <a class="btn btn-ghost" href="#app" data-i18n="cta_app">Get the Android app</a>
+            <a class="btn btn-ghost" href="downloads/coastal-company.apk" download data-i18n="cta_app">Get the Android app</a>
           </div>
 
           <div class="clock-card" aria-live="polite">
@@ -89,15 +91,32 @@
           </div>
         </div>
 
-        <div class="hero-art intro intro-2" aria-hidden="true">
-          <div class="medallion">
+        <div class="hero-art intro intro-2">
+          <div class="medallion" aria-hidden="true">
             <div class="ring ring-1"></div>
             <div class="ring ring-2"></div>
             <img src="img/emblem.png" alt="" width="420" height="437">
           </div>
-          <div class="float-badge fb-1"><span class="fb-icon">✂</span><span data-i18n="badge1">Cleaned &amp; cut to order</span></div>
-          <div class="float-badge fb-2"><span class="fb-icon">₹</span><span data-i18n="badge2">Pay at the door · UPI or cash</span></div>
-          <div class="float-badge fb-3"><span class="fb-icon">⚓</span><span data-i18n="badge3">Within 25 km</span></div>
+          <a class="hero-jar" href="#signature">
+            <svg class="jar" viewBox="0 0 120 150" aria-hidden="true">
+              <clipPath id="jar-in"><path d="M30 44h60c8 6 12 10 12 20v62c0 9-5 14-14 14H32c-9 0-14-5-14-14V64c0-10 4-14 12-20Z"/></clipPath>
+              <g class="jar-lid"><rect x="28" y="8" width="64" height="20" rx="6" fill="#D8B47C"/><path d="M40 9v18M52 9v18M64 9v18M76 9v18" stroke="#AE7E44" stroke-width="2"/></g>
+              <g clip-path="url(#jar-in)">
+                <rect x="10" y="40" width="100" height="104" fill="#fff" fill-opacity=".1"/>
+                <path class="jar-sauce" d="M-60 74q15-8 30 0t30 0 30 0 30 0 30 0 30 0 30 0 30 0v80H-60Z" fill="#C2452D"/>
+                <circle class="jar-b b1" cx="38" cy="132" r="4" fill="#F4B183"/><circle class="jar-b b2" cx="62" cy="134" r="3" fill="#F4B183"/><circle class="jar-b b3" cx="84" cy="132" r="5" fill="#F4B183"/>
+                <g class="jar-fish"><path d="M42 106c10-14 28-14 38 0l10-9v20l-10-9c-10 14-28 14-38 0Z" transform="matrix(-1 0 0 1 126 0)" fill="#FBF8F2"/><circle cx="76" cy="103" r="2.2" fill="#06244A"/></g>
+              </g>
+              <path d="M34 28h52c0 8 18 12 18 34v66c0 9-6 14-16 14H32c-10 0-16-5-16-14V62c0-22 18-26 18-34Z" fill="none" stroke="#D8B47C" stroke-width="3"/>
+              <path d="M27 70v46" stroke="#fff" stroke-opacity=".5" stroke-width="4" stroke-linecap="round"/>
+              <path class="jar-star" d="M104 14l2.500 7 7 2.500-7 2.500-2.500 7-2.500-7-7-2.500 7-2.500z" fill="#FFE3AE"/><path class="jar-star s2" d="M12 34l1.800 5 5 1.800-5 1.800-1.800 5-1.800-5-5-1.800 5-1.800z" fill="#FFE3AE"/>
+            </svg>
+            <strong data-i18n="sig_title">The taste of the coast, in a jar.</strong>
+            <span class="sig-soon" data-i18n="sig_soon">Coming soon</span>
+          </a>
+          <div aria-hidden="true" class="float-badge fb-1"><span class="fb-icon">✂</span><span data-i18n="badge1">Cleaned &amp; cut to order</span></div>
+          <div aria-hidden="true" class="float-badge fb-2"><span class="fb-icon">₹</span><span data-i18n="badge2">Pay at the door · UPI or cash</span></div>
+          <div aria-hidden="true" class="float-badge fb-3"><span class="fb-icon">⚓</span><span data-i18n="badge3">Within 25 km</span></div>
         </div>
       </div>
 
@@ -105,6 +124,19 @@
         <svg class="wave wave-back" viewBox="0 0 1440 160" preserveAspectRatio="none"><path d="M0 92 C 240 40 420 130 720 84 C 1000 40 1200 110 1440 70 L1440 160 L0 160 Z"/></svg>
         <svg class="wave wave-gold" viewBox="0 0 1440 160" preserveAspectRatio="none"><path d="M0 70 C 300 40 520 120 800 96 C 1080 72 1240 58 1440 96" fill="none"/></svg>
         <svg class="wave wave-front" viewBox="0 0 1440 160" preserveAspectRatio="none"><path d="M0 110 C 260 70 480 150 760 112 C 1040 74 1220 130 1440 100 L1440 160 L0 160 Z"/></svg>
+      </div>
+    </section>
+
+    <!-- RECIPES -->
+    <section class="section" id="recipes">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <p class="eyebrow" data-i18n="rec_eyebrow">Free recipes</p>
+          <h2 data-i18n="rec_title">Cook it like the coast</h2>
+          <p data-i18n="rec_sub">Every recipe is free. Only the seafood comes from us; the rest is from your kitchen.</p>
+        </div>
+        <div class="recipe-grid" id="recipe-grid"></div>
+        <div class="more-row"><button type="button" class="btn btn-ghost" id="recipe-more">Show all recipes</button></div>
       </div>
     </section>
 
@@ -122,8 +154,18 @@
       </div>
     </section>
 
+    <!-- CUTS -->
+    <section class="section" id="cuts">
+      <div class="wrap">
+        <div class="cuts reveal">
+          <h2 class="cuts-title" data-i18n="cuts_title">Cut the way you cook</h2>
+          <div class="cuts-grid" id="cuts-grid"></div>
+        </div>
+      </div>
+    </section>
+
     <!-- HOW IT WORKS -->
-    <section class="section" id="how">
+    <section class="section how" id="how">
       <div class="wrap">
         <div class="section-head reveal">
           <p class="eyebrow" data-i18n="how_eyebrow">Simple and fresh</p>
@@ -135,41 +177,16 @@
           <li class="step reveal"><span class="step-num">III</span><h3 data-i18n="s3_t">Weighed, final bill</h3><p data-i18n="s3_d">You pay only for the real weight. No guesswork.</p></li>
           <li class="step reveal"><span class="step-num">IV</span><h3 data-i18n="s4_t">At your door</h3><p data-i18n="s4_d">Pay by UPI or cash when it arrives.</p></li>
         </ol>
-
-        <div class="cuts reveal">
-          <h3 class="cuts-title" data-i18n="cuts_title">Cut the way you cook</h3>
-          <div class="cuts-grid" id="cuts-grid"></div>
-        </div>
       </div>
     </section>
 
     <!-- DELIVERY -->
     <section class="section paper" id="delivery">
-      <div class="wrap delivery-grid">
-        <div class="zone-map reveal" aria-hidden="true">
-          <svg viewBox="0 0 400 400">
-            <defs>
-              <radialGradient id="zg" cx="50%" cy="50%" r="50%">
-                <stop offset="0" stop-color="#EAF1F8"/>
-                <stop offset="1" stop-color="#FFFFFF"/>
-              </radialGradient>
-            </defs>
-            <circle cx="200" cy="200" r="190" fill="url(#zg)" stroke="#1A5A9A" stroke-opacity=".35" stroke-dasharray="4 6"/>
-            <circle cx="200" cy="200" r="122" fill="#D6E4F2" fill-opacity=".55" stroke="#1A5A9A" stroke-opacity=".45" stroke-dasharray="4 6"/>
-            <circle cx="200" cy="200" r="58" fill="#B8CFE6" fill-opacity=".7" stroke="#06244A" stroke-opacity=".5"/>
-            <text x="200" y="20" class="zl" id="zl-outer">25 km</text>
-            <text x="200" y="90" class="zl" id="zl-mid">12 km</text>
-            <text x="200" y="154" class="zl">5 km</text>
-            <circle cx="200" cy="200" r="9" fill="#AE7E44"/>
-            <circle cx="200" cy="200" r="18" fill="none" stroke="#AE7E44" class="ping"/>
-            <text x="200" y="236" class="zshop">Our shop</text>
-          </svg>
-        </div>
+      <div class="wrap narrow">
         <div>
-          <div class="section-head left reveal">
+          <div class="section-head reveal">
             <p class="eyebrow" data-i18n="del_eyebrow">Within 25 km of our shop</p>
             <h2 data-i18n="del_title">Delivery charges</h2>
-            <p data-i18n="del_sub">Three simple zones. The charge is fixed when you book and does not change after weighing.</p>
           </div>
           <div class="zones" id="zones"></div>
           <div class="slick" hidden><img src="img/slick.png" alt="" width="480" height="329"><span data-i18n="slick">In Dharapuram, Slick delivers your order.</span></div>
@@ -178,16 +195,26 @@
       </div>
     </section>
 
-    <!-- RECIPES -->
-    <section class="section" id="recipes">
-      <div class="wrap">
-        <div class="section-head reveal">
-          <p class="eyebrow" data-i18n="rec_eyebrow">Free recipes</p>
-          <h2 data-i18n="rec_title">Cook it like the coast</h2>
-          <p data-i18n="rec_sub">Every recipe is free. Only the seafood comes from us; the rest is from your kitchen.</p>
+    <!-- SIGNATURE: pickle and masala, coming soon -->
+    <section class="signature" id="signature">
+      <div class="wrap sig-grid">
+        <div class="reveal">
+          <span class="sig-soon" data-i18n="sig_soon">Coming soon</span>
+          <p class="eyebrow gold" data-i18n="sig_brand">Coastal Signature</p>
+          <h2 data-i18n="sig_title">The taste of the coast, in a jar.</h2>
+          <p class="sig-sub" data-i18n="sig_sub">Something special is on its way. Be the first to taste it.</p>
+          <a class="btn btn-gold" id="sig-wa" href="https://wa.me/918903751421" target="_blank" rel="noopener" data-i18n="sig_btn">Tell me first on WhatsApp</a>
         </div>
-        <div class="recipe-grid" id="recipe-grid"></div>
-        <div class="more-row"><button type="button" class="btn btn-ghost" id="recipe-more">Show all recipes</button></div>
+        <div class="sig-jars reveal">
+          <div class="sig-jar">
+            <svg viewBox="0 0 120 150" aria-hidden="true"><rect x="28" y="8" width="64" height="20" rx="5" fill="#AE7E44"/><path d="M34 28h52c0 8 18 12 18 30v68c0 10-6 16-16 16H32c-10 0-16-6-16-16V58c0-18 18-22 18-30Z" fill="#fff" fill-opacity=".12" stroke="#D8B47C" stroke-width="2"/><path d="M20 72h80v54c0 8-5 12-12 12H32c-7 0-12-4-12-12Z" fill="#B23A1E"/><rect x="26" y="84" width="68" height="38" rx="4" fill="#06244A"/><path d="M40 103c8-11 24-11 32 0-8 11-24 11-32 0Zm32 0 9-7v14Z" fill="#D8B47C"/></svg>
+            <h3 data-i18n="sig_p">Seafood pickle</h3><p data-i18n="sig_pd">Spicy, tangy, hard to share.</p>
+          </div>
+          <div class="sig-jar">
+            <svg viewBox="0 0 120 150" aria-hidden="true"><path d="M26 14h68l8 124H18Z" fill="#C8862F"/><path d="M26 14h68l1 14H25Z" fill="#AE7E44"/><rect x="32" y="50" width="56" height="62" rx="4" fill="#06244A"/><path d="M60 60c14 14 14 22 8 30 0-6-4-8-6-12-2 8-10 10-10 18-8-10-4-22 8-36Z" fill="#D8B47C"/></svg>
+            <h3 data-i18n="sig_m">Seafood masala</h3><p data-i18n="sig_md">A new taste for your fish curry.</p>
+          </div>
+        </div>
       </div>
     </section>
 
@@ -202,51 +229,23 @@
 
     <!-- APP -->
     <section class="section app-section" id="app">
-      <div class="wrap app-grid">
+      <div class="wrap app-grid narrow">
         <div class="reveal">
           <p class="eyebrow" data-i18n="app_eyebrow">Android app</p>
           <h2 data-i18n="app_title">Book in under a minute</h2>
           <p class="lead" data-i18n="app_sub">Live prices, cleaning options, order tracking with notifications at every step, and free recipes. In English, Tamil, Kannada, Hindi, Telugu and Malayalam.</p>
           <div class="cta-row">
-            <a class="btn btn-navy" href="downloads/coastal-company.apk" download data-i18n="dl_btn">Download for Android</a>
-            <a class="btn btn-ghost" href="order/" data-i18n="order_btn">Order online</a>
+            <a class="btn btn-navy" href="order/" data-i18n="order_btn">Order online</a>
           </div>
           <p class="muted" data-i18n="order_note">iPhone or any phone: tap Order online. It works in the browser, no app needed.</p>
         </div>
-        <div class="phone reveal" aria-hidden="true">
-          <div class="phone-screen">
-            <div class="ph-head">
-              <img src="img/emblem.png" alt="" width="34" height="35">
-              <div><div class="ph-brand">COASTAL</div><div class="ph-sub">COMPANY</div></div>
-            </div>
-            <div class="ph-clock"><span data-i18n="clock_open_short">Closes in</span> <b id="ph-clock">--</b></div>
-            <div id="ph-list"></div>
-            <div class="ph-nav"><span class="on"></span><span></span><span></span><span></span><span></span></div>
-          </div>
-        </div>
       </div>
     </section>
 
-    <!-- FAQ -->
-    <section class="section paper" id="faq">
-      <div class="wrap narrow">
-        <div class="section-head reveal">
-          <h2 data-i18n="faq_title">Good to know</h2>
-        </div>
-        <details class="faq reveal"><summary data-i18n="q1">When will my order arrive?</summary><p data-i18n="a1">Book before 9 AM for delivery the same day, or pick tomorrow if that suits you better. Choose 9 AM – 11 AM or 4 PM – 7 PM. After 9 AM, your order comes the next day.</p></details>
-        <details class="faq reveal"><summary data-i18n="q2">Why can the final bill differ from the estimate?</summary><p data-i18n="a2">Seafood is priced per kg before cleaning. We weigh your order at the shop and you pay for the real weight.</p></details>
-        <details class="faq reveal"><summary data-i18n="q8">Can I cancel my order?</summary><p data-i18n="a8">Yes, free, until 9 AM on the delivery day, before we start cleaning. Open the Orders tab in the app and tap Cancel.</p></details>
-        <details class="faq reveal"><summary data-i18n="q3">Do you sell other groceries?</summary><p data-i18n="a3">No. We sell only our own fresh seafood. Recipes list the other ingredients for you to use from your kitchen.</p></details>
-        <details class="faq reveal"><summary data-i18n="q4">Which areas do you deliver to?</summary><p data-i18n="a4">Anywhere within 25 km of our shop in Bangalore. Further away? Put your pin on the map and tap "Notify me when you come". We will tell you when we start delivering there.</p></details>
-        <details class="faq reveal"><summary data-i18n="q7">Do you supply restaurants and hotels?</summary><p data-i18n="a7">Yes. In the app, open Account and tap "Apply as a restaurant". Once the shop approves, you get restaurant prices and a GST bill.</p></details>
-        <details class="faq reveal"><summary data-i18n="q5">I have an iPhone. How do I order?</summary><p data-i18n="a5">Tap Order online. It opens in Safari or any browser, with the same live prices, map, order tracking and recipes as the Android app.</p></details>
-        <details class="faq reveal"><summary data-i18n="q6">How do I contact you?</summary><p><span data-i18n="a6">WhatsApp or call us on 8903751421, or email coastalcompanyindia@gmail.com.</span> <a href="https://wa.me/918903751421" data-wa target="_blank" rel="noopener" data-i18n="wa_btn">WhatsApp us</a></p></details>
-      </div>
-    </section>
   </main>
 
   <footer class="footer">
-    <svg class="footer-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C 300 10 560 90 860 50 C 1120 16 1280 40 1440 30 L1440 0 L0 0 Z" fill="#FBF8F2"/><path d="M0 60 C 300 10 560 90 860 50 C 1120 16 1280 40 1440 30" fill="none" stroke="#AE7E44" stroke-width="2"/></svg>
+    <svg class="footer-wave" viewBox="0 0 1440 90" preserveAspectRatio="none" aria-hidden="true"><path d="M0 60 C 300 10 560 90 860 50 C 1120 16 1280 40 1440 30 L1440 0 L0 0 Z" fill="#FFFFFF"/><path d="M0 60 C 300 10 560 90 860 50 C 1120 16 1280 40 1440 30" fill="none" stroke="#AE7E44" stroke-width="2"/></svg>
     <div class="wrap footer-grid">
       <div>
         <div class="lockup light">
@@ -276,14 +275,30 @@
     </div>
   </footer>
 
-  <a class="wa-float" href="https://wa.me/918903751421" data-wa target="_blank" rel="noopener" aria-label="WhatsApp us">
-    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 3C8.8 3 3 8.7 3 15.8c0 2.5.7 4.9 2.1 7L3 29l6.4-2c2 1.1 4.3 1.6 6.6 1.6 7.2 0 13-5.7 13-12.8S23.2 3 16 3zm0 23.3c-2.1 0-4.1-.6-5.9-1.6l-.4-.3-3.8 1.2 1.2-3.7-.3-.4c-1.2-1.8-1.8-3.8-1.8-5.9C5 9.9 9.9 5.2 16 5.2s11 4.7 11 10.6-4.9 10.5-11 10.5zm6-7.9c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.7-1.7-1-.9-1.7-2-1.9-2.3-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.5c-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.2 1.2-1.2 2.9s1.2 3.3 1.4 3.6c.2.2 2.4 3.6 5.8 5 .8.4 1.4.6 1.9.7.8.3 1.6.2 2.2.1.7-.1 2-.8 2.3-1.6.3-.8.3-1.5.2-1.6-.1-.2-.3-.3-.6-.4z"/></svg>
-  </a>
+  <!-- CHAT: the questions and answers -->
+  <button type="button" class="wa-float" id="chat-open" aria-haspopup="dialog" aria-controls="chat" aria-expanded="false" aria-label="Help chat">
+    <svg viewBox="0 0 32 32" width="28" height="28" aria-hidden="true"><path fill="#fff" d="M16 4C9 4 3.5 8.6 3.5 14.4c0 3.1 1.6 5.9 4.2 7.8L6.6 28l6-3.5c1.1.2 2.2.3 3.4.3 7 0 12.5-4.600 12.500-10.400S23 4 16 4Z"/><path fill="#1F7A4D" d="M9.500 13h2.800v2.800H9.500zm5.100 0h2.800v2.800h-2.800zm5.100 0h2.800v2.800h-2.800z"/></svg>
+  </button>
+  <div class="chat" id="chat" role="dialog" aria-labelledby="chat-title" hidden>
+    <div class="chat-head"><b id="chat-title">Coastal Company</b><button type="button" id="chat-close" aria-label="Close">✕</button></div>
+    <div class="chat-log" id="chat-log" aria-live="polite"></div>
+    <a class="chat-wa" href="https://wa.me/918903751421" data-wa target="_blank" rel="noopener" data-i18n="chat_wa">Chat with us on WhatsApp</a>
+  </div>
+  <div id="faq-src" hidden>
+    <details><summary data-i18n="q1">When will my order arrive?</summary><p data-i18n="a1">Book before 9 AM for delivery the same day, or pick tomorrow if that suits you better. Choose 9 AM – 11 AM or 4 PM – 7 PM. After 9 AM, your order comes the next day.</p></details>
+    <details><summary data-i18n="q2">Why can the final bill differ from the estimate?</summary><p data-i18n="a2">Seafood is priced per kg before cleaning. We weigh your order at the shop and you pay for the real weight.</p></details>
+    <details><summary data-i18n="q8">Can I cancel my order?</summary><p data-i18n="a8">Yes, free, until 9 AM on the delivery day, before we start cleaning. Open the Orders tab in the app and tap Cancel.</p></details>
+    <details><summary data-i18n="q3">Do you sell other groceries?</summary><p data-i18n="a3">No. We sell only our own fresh seafood. Recipes list the other ingredients for you to use from your kitchen.</p></details>
+    <details><summary data-i18n="q4">Which areas do you deliver to?</summary><p data-i18n="a4">Anywhere within 25 km of our shop in Bangalore. Further away? Put your pin on the map and tap "Notify me when you come". We will tell you when we start delivering there.</p></details>
+    <details><summary data-i18n="q7">Do you supply restaurants and hotels?</summary><p data-i18n="a7">Yes. In the app, open Account and tap "Apply as a restaurant". Once the shop approves, you get restaurant prices and a GST bill.</p></details>
+    <details><summary data-i18n="q5">I have an iPhone. How do I order?</summary><p data-i18n="a5">Tap Order online. It opens in Safari or any browser, with the same live prices, map, order tracking and recipes as the Android app.</p></details>
+    <details><summary data-i18n="q6">How do I contact you?</summary><p><span data-i18n="a6">WhatsApp or call us on 8903751421, or email coastalcompanyindia@gmail.com.</span> <a href="https://wa.me/918903751421" data-wa target="_blank" rel="noopener" data-i18n="wa_btn">WhatsApp us</a></p></details>
+  </div>
 
   <dialog class="recipe-box" id="recipe-box" aria-labelledby="rb-title"></dialog>
 
   <script src="hi.js?v=13"></script>
-  <script src="recipes.js?v=3"></script>
-  <script src="app.js?v=19"></script>
+  <script src="recipes.js?v=4"></script>
+  <script src="app.js?v=21"></script>
 </body>
 </html>

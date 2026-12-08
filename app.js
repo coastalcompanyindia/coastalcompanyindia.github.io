@@ -73,8 +73,24 @@
     ],
     min: ['min', 'ನಿಮಿಷ', 'நிமிடம்'],
     rec_all: ['Show all {n} recipes', 'ಎಲ್ಲಾ {n} ಅಡುಗೆಗಳನ್ನು ನೋಡಿ', 'அனைத்து {n} சமையல் குறிப்புகளையும் பாருங்கள்'],
+    add_cart: ['Add to cart', 'ಕಾರ್ಟ್‌ಗೆ ಸೇರಿಸಿ', 'கூடையில் சேர்', 'कार्ट में डालें'],
+    rec_out: ['Not available today.', 'ಇಂದು ಲಭ್ಯವಿಲ್ಲ.', 'இன்று கிடைக்காது.', 'आज उपलब्ध नहीं।'],
+    rec_fish: ['Seafood from Coastal', 'ಕೋಸ್ಟಲ್‌ನಿಂದ ಸಮುದ್ರಾಹಾರ', 'கோஸ்டலிலிருந்து கடல் உணவு', 'कोस्टल का सीफ़ूड'],
+    rec_kitchen: ['From your kitchen', 'ನಿಮ್ಮ ಅಡುಗೆಮನೆಯಿಂದ', 'உங்கள் சமையலறையிலிருந்து', 'आपकी रसोई से'],
+    sig_tab: ['Pickle & masala', 'ಉಪ್ಪಿನಕಾಯಿ & ಮಸಾಲ', 'ஊறுகாய் & மசாலா', 'अचार और मसाला'],
+    dl_short: ['Download app', 'ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್', 'ஆப் பதிவிறக்கு', 'ऐप डाउनलोड करें'],
+    chat_hi: ['Hi! What would you like to know?', 'ನಮಸ್ಕಾರ! ನಿಮಗೆ ಏನು ತಿಳಿಯಬೇಕು?', 'வணக்கம்! என்ன தெரிந்துகொள்ள வேண்டும்?', 'नमस्ते! आप क्या जानना चाहते हैं?'],
+    chat_wa: ['Chat with us on WhatsApp', 'WhatsApp ನಲ್ಲಿ ಮಾತನಾಡಿ', 'WhatsApp-இல் பேசுங்கள்', 'WhatsApp पर बात करें'],
+    sig_soon: ['Coming soon', 'ಶೀಘ್ರದಲ್ಲೇ', 'விரைவில்', 'जल्द आ रहा है'],
+    sig_brand: ['Coastal Signature', 'ಕೋಸ್ಟಲ್ ಸಿಗ್ನೇಚರ್', 'கோஸ்டல் சிக்னேச்சர்', 'कोस्टल सिग्नेचर'],
+    sig_title: ['The taste of the coast, in a jar.', 'ಕರಾವಳಿಯ ರುಚಿ, ಈಗ ಜಾಡಿಯಲ್ಲಿ.', 'கடற்கரையின் சுவை, இனி ஜாடியில்.', 'समुद्र किनारे का स्वाद, अब जार में।'],
+    sig_sub: ['Something special is on its way. Be the first to taste it.', 'ವಿಶೇಷವಾದದ್ದು ಬರುತ್ತಿದೆ. ಮೊದಲು ರುಚಿ ನೋಡುವವರು ನೀವಾಗಿ.', 'ஸ்பெஷலான ஒன்று வருகிறது. முதலில் ருசிப்பவர் நீங்களாக இருங்கள்.', 'कुछ ख़ास आ रहा है। सबसे पहले स्वाद आप लें।'],
+    sig_p: ['Seafood pickle', 'ಸಮುದ್ರಾಹಾರ ಉಪ್ಪಿನಕಾಯಿ', 'கடல் உணவு ஊறுகாய்', 'सीफ़ूड अचार'],
+    sig_pd: ['Spicy, tangy, hard to share.', 'ಖಾರ, ಹುಳಿ, ಹಂಚಲು ಮನಸ್ಸೇ ಬಾರದು.', 'காரம், புளிப்பு, பகிர மனசே வராது.', 'तीखा, खट्टा, बाँटने का मन न करे।'],
+    sig_m: ['Seafood masala', 'ಸಮುದ್ರಾಹಾರ ಮಸಾಲ', 'கடல் உணவு மசாலா', 'सीफ़ूड मसाला'],
+    sig_md: ['A new taste for your fish curry.', 'ನಿಮ್ಮ ಮೀನು ಸಾರಿಗೆ ಹೊಸ ರುಚಿ.', 'உங்கள் மீன் குழம்புக்கு புது சுவை.', 'आपकी मछली करी को नया स्वाद।'],
+    sig_btn: ['Tell me first on WhatsApp', 'WhatsApp ನಲ್ಲಿ ಮೊದಲು ತಿಳಿಸಿ', 'WhatsApp-இல் முதலில் சொல்லுங்கள்', 'WhatsApp पर मुझे पहले बताएँ'],
     rec_open: ['See the recipe', 'ಅಡುಗೆ ವಿಧಾನ ನೋಡಿ', 'செய்முறை பார்க்க', 'रेसिपी देखें'],
-    rec_need: ['What you need', 'ಬೇಕಾದ ಸಾಮಗ್ರಿಗಳು', 'தேவையான பொருட்கள்', 'ज़रूरी सामान'],
     people: ['people', 'ಜನ', 'பேர்', 'लोग'],
     people_less: ['Fewer people', 'ಕಡಿಮೆ ಜನ', 'குறைவான பேர்', 'कम लोग'],
     people_more: ['More people', 'ಹೆಚ್ಚು ಜನ', 'அதிக பேர்', 'ज़्यादा लोग'],
@@ -251,32 +267,16 @@
 
   // Same zones as lib/logic.dart
   var ZONES = [
-    { n: 1, from: 0, to: 5, fee: 30, free: 500 },
-    { n: 2, from: 5, to: 12, fee: 50, free: 800 },
-    { n: 3, from: 12, to: 25, fee: 80, free: 1200 }
+    { n: 1, from: 0, to: 5, fee: 15, free: 2000 },
+    { n: 2, from: 5, to: 12, fee: 15, free: 2000 },
+    { n: 3, from: 12, to: 25, fee: 15, free: 3000 }
   ];
 
-  // Same recipes as lib/recipes_data.dart
-  var RECIPES = [
-    { id: 'mangalore_fish_curry', item: 'mackerel', min: 40, title: ['Mangalore fish curry', 'ಮಂಗಳೂರು ಮೀನು ಸಾರು', 'மங்களூர் மீன் குழம்பு'], blurb: ['Coconut and red chilli curry with mackerel.', 'ತೆಂಗಿನಕಾಯಿ ಮತ್ತು ಕೆಂಪು ಮೆಣಸಿನ ಬಂಗುಡೆ ಸಾರು.', 'தேங்காய், சிவப்பு மிளகாய் சேர்த்த அயிலை குழம்பு.'] },
-    { id: 'seer_fry', item: 'seer', min: 30, title: ['Seer fish fry', 'ಅಂಜಲ್ ಫ್ರೈ', 'வஞ்சிரம் மீன் வறுவல்'], blurb: ['Spicy pan-fried seer slices.', 'ಖಾರದ ತವಾ ಅಂಜಲ್ ಫ್ರೈ.', 'காரமான தவா வஞ்சிரம் வறுவல்.'] },
-    { id: 'prawn_ghee_roast', item: 'prawns', min: 35, title: ['Prawn ghee roast', 'ಸಿಗಡಿ ತುಪ್ಪ ರೋಸ್ಟ್', 'இறால் நெய் ரோஸ்ட்'], blurb: ['Prawns roasted in ghee with a tangy red masala.', 'ಹುಳಿ ಖಾರದ ಕೆಂಪು ಮಸಾಲೆಯಲ್ಲಿ ತುಪ್ಪದ ಸಿಗಡಿ.', 'புளிப்பு கார சிவப்பு மசாலாவில் நெய் இறால்.'] },
-    { id: 'crab_masala', item: 'crab', min: 45, title: ['Crab masala', 'ಏಡಿ ಮಸಾಲ', 'நண்டு மசாலா'], blurb: ['Thick pepper and onion masala with mud crab.', 'ಕಾಳುಮೆಣಸು ಈರುಳ್ಳಿಯ ಗಟ್ಟಿ ಏಡಿ ಮಸಾಲ.', 'மிளகு, வெங்காயம் சேர்த்த கெட்டியான நண்டு மசாலா.'] },
-    { id: 'squid_pepper_fry', item: 'squid', min: 25, title: ['Squid pepper fry', 'ಬೊಂಡಾಸ್ ಪೆಪ್ಪರ್ ಫ್ರೈ', 'கணவாய் மிளகு வறுவல்'], blurb: ['Quick dry fry with black pepper and curry leaves.', 'ಕಾಳುಮೆಣಸು ಕರಿಬೇವಿನ ಬೇಗ ಆಗುವ ಡ್ರೈ ಫ್ರೈ.', 'மிளகு, கறிவேப்பிலை சேர்த்த விரைவான வறுவல்.'] },
-    { id: 'meen_kuzhambu', item: 'sardine', min: 40, title: ['Sardine kuzhambu', 'ಬೂತಾಯಿ ಹುಳಿ ಸಾರು', 'மத்தி மீன் குழம்பு'], blurb: ['Tangy tamarind gravy, Tamil home style.', 'ತಮಿಳು ಮನೆ ಶೈಲಿಯ ಹುಣಸೆಹುಳಿ ಸಾರು.', 'வீட்டு முறை புளிக்குழம்பு.'] },
-    { id: 'pomfret_rava_fry', item: 'pomfret', min: 30, title: ['Pomfret rava fry', 'ಮಾಂಜಿ ರವಾ ಫ್ರೈ', 'வாவல் ரவா வறுவல்'], blurb: ['Crisp semolina-coated pomfret, Mangalore style.', 'ಮಂಗಳೂರು ಶೈಲಿಯ ಗರಿಗರಿ ರವಾ ಮಾಂಜಿ.', 'மங்களூர் முறையில் மொறுமொறுப்பான ரவா வாவல்.'] },
-    { id: 'kerala_meen_curry', item: 'seer', min: 40, title: ['Kerala fish curry', 'ಕೇರಳ ಮೀನು ಸಾರು', 'கேரள மீன் கறி'], blurb: ['Red, sour curry with kudampuli and coconut oil.', 'ಕುಡಂಪುಳಿ, ತೆಂಗಿನ ಎಣ್ಣೆಯ ಕೆಂಪು ಹುಳಿ ಸಾರು.', 'குடம்புளி, தேங்காய் எண்ணெய் சேர்த்த சிவப்பு புளிக் கறி.'] },
-    { id: 'fish_moilee', item: 'salmon', min: 35, title: ['Fish moilee', 'ಮೀನು ಮೊಯ್ಲಿ', 'மீன் மொய்லி'], blurb: ['Mild coconut milk stew with ginger and green chilli.', 'ಶುಂಠಿ, ಹಸಿಮೆಣಸಿನ ಸೌಮ್ಯ ತೆಂಗಿನ ಹಾಲಿನ ಸಾರು.', 'இஞ்சி, பச்சை மிளகாய் சேர்த்த மென்மையான தேங்காய்ப் பால் குழம்பு.'] },
-    { id: 'bangude_masala_fry', item: 'mackerel', min: 30, title: ['Mackerel masala fry', 'ಬಂಗುಡೆ ಮಸಾಲ ಫ್ರೈ', 'அயிலை மசாலா வறுவல்'], blurb: ['Whole mackerel stuffed with a red masala and pan fried.', 'ಕೆಂಪು ಮಸಾಲೆ ತುಂಬಿದ ಪೂರ್ತಿ ಬಂಗುಡೆ ತವಾ ಫ್ರೈ.', 'சிவப்பு மசாலா நிரப்பிய முழு அயிலை தவா வறுவல்.'] },
-    { id: 'mathi_varuval', item: 'sardine', min: 25, title: ['Sardine pepper fry', 'ಬೂತಾಯಿ ಪೆಪ್ಪರ್ ಫ್ರೈ', 'மத்தி மிளகு வறுவல்'], blurb: ['Small sardines fried with pepper and curry leaves.', 'ಕಾಳುಮೆಣಸು, ಕರಿಬೇವಿನೊಂದಿಗೆ ಹುರಿದ ಬೂತಾಯಿ.', 'மிளகு, கறிவேப்பிலையுடன் வறுத்த மத்தி.'] },
-    { id: 'rawas_tikka', item: 'salmon', min: 35, title: ['Rawas tawa tikka', 'ರಾವಸ್ ತವಾ ಟಿಕ್ಕಾ', 'காலா தவா டிக்கா'], blurb: ['Boneless Indian salmon in a spiced curd marinade.', 'ಮಸಾಲೆ ಮೊಸರಿನಲ್ಲಿ ನೆನೆಸಿದ ಮುಳ್ಳಿಲ್ಲದ ರಾವಸ್.', 'மசாலா தயிரில் ஊறிய முள் இல்லாத காலா மீன்.'] },
-    { id: 'macher_jhol', item: 'rohu', min: 40, title: ['Rohu macher jhol', 'ರೋಹು ಮಾಚೇರ್ ಝೋಲ್', 'ரோகு மாச்சேர் ஜோல்'], blurb: ['Light Bengali curry with potato and mustard oil.', 'ಆಲೂಗಡ್ಡೆ, ಸಾಸಿವೆ ಎಣ್ಣೆಯ ಹಗುರ ಬಂಗಾಳಿ ಸಾರು.', 'உருளைக்கிழங்கு, கடுகு எண்ணெய் சேர்த்த லேசான வங்காளக் குழம்பு.'] },
-    { id: 'chettinad_prawn_masala', item: 'prawns', min: 35, title: ['Chettinad prawn masala', 'ಚೆಟ್ಟಿನಾಡ್ ಸಿಗಡಿ ಮಸಾಲ', 'செட்டிநாடு இறால் மசாலா'], blurb: ['Fennel, pepper and roasted coconut masala.', 'ಸೋಂಪು, ಕಾಳುಮೆಣಸು, ಹುರಿದ ತೆಂಗಿನ ಮಸಾಲೆ.', 'சோம்பு, மிளகு, வறுத்த தேங்காய் மசாலா.'] },
-    { id: 'butter_garlic_tiger_prawns', item: 'tiger_prawns', min: 20, title: ['Butter garlic tiger prawns', 'ಬಟರ್ ಗಾರ್ಲಿಕ್ ಟೈಗರ್ ಸಿಗಡಿ', 'பட்டர் கார்லிக் புலி இறால்'], blurb: ['Big prawns tossed in butter, garlic and pepper.', 'ಬೆಣ್ಣೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಕಾಳುಮೆಣಸಿನಲ್ಲಿ ಹುರಿದ ದೊಡ್ಡ ಸಿಗಡಿ.', 'வெண்ணெய், பூண்டு, மிளகில் வதக்கிய பெரிய இறால்.'] },
-    { id: 'nandu_rasam', item: 'crab', min: 35, title: ['Crab rasam', 'ಏಡಿ ರಸಂ', 'நண்டு ரசம்'], blurb: ['Peppery crab soup, good for a cold.', 'ಶೀತಕ್ಕೆ ಒಳ್ಳೆಯ ಕಾಳುಮೆಣಸಿನ ಏಡಿ ರಸಂ.', 'சளிக்கு நல்ல மிளகு நண்டு ரசம்.'] },
-    { id: 'squid_sukka', item: 'squid', min: 30, title: ['Squid sukka', 'ಬೊಂಡಾಸ್ ಸುಕ್ಕ', 'கணவாய் சுக்கா'], blurb: ['Dry Mangalore-style squid with roasted coconut.', 'ಹುರಿದ ತೆಂಗಿನಕಾಯಿಯ ಮಂಗಳೂರು ಶೈಲಿಯ ಒಣ ಬೊಂಡಾಸ್.', 'வறுத்த தேங்காயுடன் மங்களூர் முறை உலர் கணவாய்.'] },
-    { id: 'prawn_biryani', item: 'prawns', min: 60, title: ['Prawn biryani', 'ಸಿಗಡಿ ಬಿರಿಯಾನಿ', 'இறால் பிரியாணி'], blurb: ['One-pot biryani with mint, curd and ghee.', 'ಪುದೀನ, ಮೊಸರು, ತುಪ್ಪದ ಒಂದೇ ಪಾತ್ರೆಯ ಬಿರಿಯಾನಿ.', 'புதினா, தயிர், நெய் சேர்த்த ஒரே பாத்திர பிரியாணி.'] }
-  ];
+  // Made from the app's recipes: recipes.js, by tool/export_recipes_test.dart.
+  var RECIPES = Object.keys(window.COASTAL_RECIPES || {}).map(function (id) {
+    var r = window.COASTAL_RECIPES[id];
+    return { id: id, item: r.item, cut: r.cut, min: r.min, title: r.title, blurb: r.blurb };
+  });
 
   // ---------- Line drawings (no photos) ----------
   function art(kind, stroke, fill, accent, shape) {
@@ -398,6 +398,7 @@
     });
     var t = T0();
     document.querySelectorAll('[data-tel]').forEach(function (a) { a.href = 'tel:' + t.phone; a.textContent = t.phone; });
+    document.getElementById('sig-wa').href = 'https://wa.me/91' + t.phone + '?text=' + encodeURIComponent('Hi Coastal Company, tell me when the seafood pickle and masala are ready.');
     document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = 'https://wa.me/91' + t.phone; });
     var soon = document.getElementById('soon-note');
     document.querySelectorAll('.slick').forEach(function (el) { el.hidden = town !== 'dpm'; });
@@ -405,8 +406,6 @@
     soon.textContent = t.soon ? tr('soon_note') : '';
     document.getElementById('promise-cancel').hidden = pre();
     document.getElementById('min-order').hidden = pre();
-    document.getElementById('zl-outer').textContent = (pre() ? 15 : 25) + ' km';
-    document.getElementById('zl-mid').textContent = (pre() ? 10 : 12) + ' km';
   }
 
   // ---------- Today's catch ----------
@@ -418,7 +417,7 @@
     document.getElementById('filters').innerHTML = keys.map(function (k) {
       var label = k === 'all' ? tr('all') : pick(CATS[k]);
       return '<button type="button" role="tab" data-filter="' + k + '" aria-selected="' + (filter === k) + '">' + esc(label) + '</button>';
-    }).join('');
+    }).join('') + '<a href="#signature">✦ ' + esc(tr('sig_tab')) + '<small>' + esc(tr('sig_soon')) + '</small></a>';
   }
   // The shops' own list and prices, from the same server as the app. Until it
   // arrives (or if it cannot be reached) the list in this file shows.
@@ -496,7 +495,7 @@
       var free = tr('free_from').replace('{n}', '₹' + z.free);
       return '<div class="zone reveal in"><span class="zone-badge">' + z.n + '</span>' +
         '<div><h3>' + esc(tr('zone')) + ' ' + z.n + '</h3><p>' + esc(range) + '</p></div>' +
-        '<div class="fee"><b>₹' + z.fee + '</b><small>' + esc(free) + '</small></div></div>';
+        '<div class="fee"><b>₹' + z.fee + ' <span class="per">' + esc(tr('per_km')) + '</span></b><small>' + esc(free) + '</small></div></div>';
     }).join('');
   }
 
@@ -506,16 +505,28 @@
     var full = (window.COASTAL_RECIPES || {})[id];
     return full ? tr('rec_kcal').replace('{n}', full.kcal) : '';
   }
+  // The seafood this town sells for a recipe: its own, or the nearest one in
+  // stock that is cut the same way (lib/recipes_data.dart recipeItem).
+  function recipeItem(r) {
+    var sold = townItems(), own = null, found = null;
+    [r.item].concat((window.COASTAL_STANDINS || {})[r.item] || []).forEach(function (id) {
+      var i = sold.filter(function (x) { return x.id === id; })[0];
+      if (!i || i.cuts.indexOf(r.cut) < 0) return;
+      own = own || i;
+      if (!found && !isOut(i)) found = i;
+    });
+    return found || own;
+  }
   var showAllRecipes = false;
   function renderRecipes() {
     // Only recipes for fish the shop sells.
-    var sold = RECIPES.filter(function (r) { return townItems().some(function (i) { return i.id === r.item; }); });
+    var sold = RECIPES.filter(recipeItem);
     var list = showAllRecipes ? sold : sold.slice(0, 6);
     var more = document.getElementById('recipe-more');
     more.hidden = showAllRecipes;
     more.textContent = tr('rec_all').replace('{n}', sold.length);
     document.getElementById('recipe-grid').innerHTML = list.map(function (r) {
-      var item = itemById(r.item);
+      var item = recipeItem(r);
       var pic = '<img src="img/dishes/' + r.id + '.jpg" alt="' + esc(pick(r.title)) + '" loading="lazy" width="1200" height="800">';
       return '<article class="recipe reveal in"><div class="recipe-top">' + pic +
         '<span class="time">' + r.min + ' ' + esc(tr('min')) + '</span></div>' +
@@ -567,7 +578,13 @@
   function fillRecipe() {
     var full = window.COASTAL_RECIPES[openId];
     var r = RECIPES.filter(function (x) { return x.id === openId; })[0];
-    var rows = [[pick(itemById(r.item).name), kgFor(full.kg) + ' ' + tr('kg')]].concat(full.ing.map(function (i) { return [pick(i[0]), amountFor(i[1])]; }));
+    var rows = full.ing.map(function (i) { return [pick(i[0]), amountFor(i[1])]; });
+    var item = recipeItem(r) || itemById(r.item), kg = kgFor(full.kg), out = !recipeItem(r) || isOut(item);
+    recipeBox.querySelector('.rb-fish').innerHTML =
+      (photoOf(item) ? '<img src="' + esc(photoOf(item)) + '" alt="" width="90" height="60">' : '') +
+      '<div><b>' + esc(pick(item.name)) + '</b><small>' + kg + ' ' + esc(tr('kg')) + ' · ' + esc(pick(CUTS[r.cut])) +
+      (out || priceOf(item) == null ? '' : ' · ' + (pre() ? '' : '≈ ') + '₹' + Math.round(priceOf(item) * kg)) + '</small></div>' +
+      (out ? '<p>' + esc(tr('rec_out')) + '</p>' : '<a class="btn btn-gold" data-add href="order/?recipe=' + r.id + '&amp;people=' + people + '">' + esc(tr('add_cart')) + '</a>');
     document.getElementById('rb-people').textContent = people + ' ' + tr('people');
     recipeBox.querySelector('[data-people="-1"]').disabled = people <= 1;
     recipeBox.querySelector('[data-people="1"]').disabled = people >= 12;
@@ -587,12 +604,12 @@
       '<img src="img/dishes/' + r.id + '.jpg" alt="" width="1200" height="800">' +
       '<div class="rb-body"><h2 id="rb-title">' + esc(pick(full.title)) + '</h2>' +
       '<p class="rb-min">' + r.min + ' ' + esc(tr('min')) + ' · ' + esc(kcalText(id)) + '</p><p>' + esc(pick(full.blurb)) + '</p>' +
-      '<h3>' + esc(tr('rec_need')) + '</h3><div class="rb-people">' +
+      '<h3>' + esc(tr('rec_fish')) + '</h3><div class="rb-people">' +
       '<button type="button" data-people="-1" aria-label="' + esc(tr('people_less')) + '">−</button>' +
       '<b id="rb-people" aria-live="polite"></b>' +
       '<button type="button" data-people="1" aria-label="' + esc(tr('people_more')) + '">+</button></div>' +
-      '<ul class="rb-ing"></ul><h3>' + esc(tr('rec_how')) + '</h3><ol class="rb-steps"></ol>' +
-      '<a class="btn btn-navy" href="order/">' + esc(tr('order_btn')) + '</a></div></div>';
+      '<div class="rb-fish"></div><h3>' + esc(tr('rec_kitchen')) + '</h3>' +
+      '<ul class="rb-ing"></ul><h3>' + esc(tr('rec_how')) + '</h3><ol class="rb-steps"></ol></div></div>';
     fillRecipe();
     recipeBox.showModal();
     document.documentElement.style.overflow = 'hidden';
@@ -604,6 +621,9 @@
     openRecipe(card.querySelector('.recipe-open').getAttribute('data-recipe'));
   });
   recipeBox.addEventListener('click', function (e) {
+    // The time of the tap: the order page adds it once, even when reloaded.
+    var add = e.target.closest('[data-add]');
+    if (add) { add.href = add.href.replace(/&add=.*|$/, '&add=' + Date.now()); return; }
     var p = e.target.closest('[data-people]');
     if (p) { people = Math.min(12, Math.max(1, people + Number(p.getAttribute('data-people')))); fillRecipe(); return; }
     if (e.target === recipeBox || e.target.closest('[data-close]')) recipeBox.close();
@@ -618,20 +638,56 @@
     if (recipeBox.open) recipeBox.close();
   });
 
-  function renderPhone() {
-    var all = townItems();
-    var pick3 = ['seer', 'prawns', 'karimeen'].map(function (id) {
-      return all.filter(function (i) { return i.id === id; })[0];
-    }).filter(Boolean);
-    if (pick3.length < 3) pick3 = all.slice(0, 3);
-    document.getElementById('ph-list').innerHTML = pick3.map(function (i) {
-      return '<div class="ph-item"><span class="ph-ic">' + (photoOf(i) ? '<img src="' + esc(photoOf(i)) + '" alt="">' : art(i.cat, '#06244A', '#fff', '#AE7E44', i.id)) + '</span>' +
-        '<div><b>' + esc(pick(i.name)) + '</b><small>' + '₹' + priceOf(i) + ' ' + esc(tr('per_kg')) + '</small></div><i>+</i></div>';
-    }).join('');
+  // ---------- Help chat: tap a question, get its answer ----------
+  function chatQuestions() {
+    return Array.prototype.slice.call(document.querySelectorAll('#faq-src details:not([hidden])'));
   }
+  function chatButtons(log) {
+    var box = document.createElement('div');
+    box.className = 'chat-qs';
+    chatQuestions().forEach(function (d) {
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.textContent = d.querySelector('summary').textContent;
+      b.addEventListener('click', function () {
+        box.remove();
+        chatSay(log, 'me', b.textContent);
+        var said = chatSay(log, 'bot', '');
+        Array.prototype.forEach.call(d.querySelector('p').childNodes, function (n) { said.appendChild(n.cloneNode(true)); });
+        chatButtons(log);
+        log.scrollTop = log.children[log.children.length - 3].offsetTop - log.offsetTop - 12;
+      });
+      box.appendChild(b);
+    });
+    log.appendChild(box);
+  }
+  function chatSay(log, who, text) {
+    var p = document.createElement('p');
+    p.className = 'chat-' + who;
+    p.textContent = text;
+    log.appendChild(p);
+    return p;
+  }
+  function resetChat() {
+    var log = document.getElementById('chat-log');
+    log.innerHTML = '';
+    chatSay(log, 'bot', tr('chat_hi'));
+    chatButtons(log);
+  }
+  function showChat(open) {
+    document.getElementById('chat').hidden = !open;
+    var b = document.getElementById('chat-open');
+    b.setAttribute('aria-expanded', open ? 'true' : 'false');
+    (open ? document.getElementById('chat-close') : b).focus();
+  }
+  document.getElementById('chat-open').addEventListener('click', function () { showChat(document.getElementById('chat').hidden); });
+  document.getElementById('chat-close').addEventListener('click', function () { showChat(false); });
+  document.addEventListener('keydown', function (e) {
+    if (e.key === 'Escape' && !document.getElementById('chat').hidden) showChat(false);
+  });
 
   function renderAll() {
-    applyText(); renderFilters(); renderCatch(); renderCuts(); renderZones(); renderRecipes(); renderPhone(); tick();
+    applyText(); renderFilters(); renderCatch(); renderCuts(); renderZones(); renderRecipes(); resetChat(); tick();
   }
 
   // ---------- 9 AM countdown, Bangalore time ----------
@@ -648,19 +704,16 @@
     var card = document.querySelector('.clock-card');
     var label = document.getElementById('clock-label');
     var time = document.getElementById('clock-time');
-    var ph = document.getElementById('ph-clock');
     var left = cutoff - now;
     if (left > 0) {
       var h = Math.floor(left / 3600000), m = Math.floor(left / 60000) % 60, s = Math.floor(left / 1000) % 60;
       card.classList.remove('closed');
       label.textContent = tr('clock_open');
       time.textContent = pad(h) + ':' + pad(m) + ':' + pad(s);
-      ph.textContent = h + 'h ' + pad(m) + 'm';
     } else {
       card.classList.add('closed');
       label.textContent = tr('clock_closed');
       time.textContent = tr('tomorrow');
-      ph.textContent = tr('tomorrow');
     }
   }
 

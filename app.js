@@ -73,6 +73,11 @@
     ],
     min: ['min', 'ನಿಮಿಷ', 'நிமிடம்'],
     rec_all: ['Show all {n} recipes', 'ಎಲ್ಲಾ {n} ಅಡುಗೆಗಳನ್ನು ನೋಡಿ', 'அனைத்து {n} சமையல் குறிப்புகளையும் பாருங்கள்'],
+    rec_open: ['See the recipe', 'ಅಡುಗೆ ವಿಧಾನ ನೋಡಿ', 'செய்முறை பார்க்க', 'रेसिपी देखें'],
+    rec_for4: ['What you need (for 4 people)', 'ಬೇಕಾದ ಸಾಮಗ್ರಿಗಳು (4 ಜನರಿಗೆ)', 'தேவையான பொருட்கள் (4 பேருக்கு)', 'ज़रूरी सामान (4 लोगों के लिए)'],
+    rec_how: ['How to cook', 'ಮಾಡುವ ವಿಧಾನ', 'செய்முறை', 'बनाने का तरीका'],
+    rec_close: ['Close', 'ಮುಚ್ಚಿ', 'மூடு', 'बंद करें'],
+    kg: ['kg', 'ಕೆಜಿ', 'கிலோ', 'किलो'],
     uses: ['Uses', 'ಬಳಸುವುದು', 'தேவை'],
     p1_t: ['Not available? We call you.', 'ಸಿಗದಿದ್ದರೆ? ನಾವು ಕರೆ ಮಾಡುತ್ತೇವೆ.', 'கிடைக்கவில்லையா? அழைக்கிறோம்.'],
     p1_d: ['If a fish runs out, our team phones you and you decide together.', 'ಮೀನು ಮುಗಿದರೆ ನಮ್ಮ ತಂಡ ಕರೆ ಮಾಡಿ ನಿಮ್ಮೊಂದಿಗೆ ತೀರ್ಮಾನಿಸುತ್ತದೆ.', 'மீன் தீர்ந்தால் எங்கள் குழு அழைத்து உங்களுடன் முடிவு செய்யும்.'],
@@ -506,10 +511,44 @@
       var pic = '<img src="img/dishes/' + r.id + '.jpg" alt="' + esc(pick(r.title)) + '" loading="lazy" width="1200" height="800">';
       return '<article class="recipe reveal in"><div class="recipe-top">' + pic +
         '<span class="time">' + r.min + ' ' + esc(tr('min')) + '</span></div>' +
-        '<div class="recipe-body"><h3>' + esc(pick(r.title)) + '</h3><p>' + esc(pick(r.blurb)) + '</p>' +
-        '<span class="uses">' + esc(tr('uses')) + ': ' + esc(pick(item.name)) + '</span></div></article>';
+        '<div class="recipe-body"><h3><button type="button" class="recipe-open" data-recipe="' + r.id + '" aria-haspopup="dialog">' + esc(pick(r.title)) + '</button></h3><p>' + esc(pick(r.blurb)) + '</p>' +
+        '<span class="uses">' + esc(tr('uses')) + ': ' + esc(pick(item.name)) + '</span><span class="see" aria-hidden="true">' + esc(tr('rec_open')) + ' →</span></div></article>';
     }).join('');
   }
+
+  // ---------- One recipe, opened (text from recipes.js) ----------
+  var recipeBox = document.getElementById('recipe-box');
+  function openRecipe(id) {
+    var full = (window.COASTAL_RECIPES || {})[id];
+    var r = RECIPES.filter(function (x) { return x.id === id; })[0];
+    if (!full || !r || recipeBox.open) return;
+    var rows = [[pick(itemById(r.item).name), full.kg + ' ' + tr('kg')]].concat(full.ing.map(function (i) { return [pick(i[0]), pick(i[1])]; }));
+    recipeBox.innerHTML = '<button type="button" class="rb-x" data-close aria-label="' + esc(tr('rec_close')) + '">✕</button><div class="rb-scroll">' +
+      '<img src="img/dishes/' + r.id + '.jpg" alt="" width="1200" height="800">' +
+      '<div class="rb-body"><h2 id="rb-title">' + esc(pick(full.title)) + '</h2>' +
+      '<p class="rb-min">' + r.min + ' ' + esc(tr('min')) + '</p><p>' + esc(pick(full.blurb)) + '</p>' +
+      '<h3>' + esc(tr('rec_for4')) + '</h3><ul class="rb-ing">' + rows.map(function (x) {
+        return '<li><span>' + esc(x[0]) + '</span><b>' + esc(x[1]) + '</b></li>';
+      }).join('') + '</ul><h3>' + esc(tr('rec_how')) + '</h3><ol class="rb-steps">' +
+      full.steps.map(function (st) { return '<li>' + esc(pick(st)) + '</li>'; }).join('') + '</ol>' +
+      '<a class="btn btn-navy" href="order/">' + esc(tr('order_btn')) + '</a></div></div>';
+    recipeBox.showModal();
+    document.documentElement.style.overflow = 'hidden';
+    // The phone's Back button closes the recipe, not the website.
+    try { history.pushState({ recipe: id }, ''); } catch (e) {}
+  }
+  document.getElementById('recipe-grid').addEventListener('click', function (e) {
+    var card = e.target.closest('.recipe'); if (!card) return;
+    openRecipe(card.querySelector('.recipe-open').getAttribute('data-recipe'));
+  });
+  recipeBox.addEventListener('click', function (e) {
+    if (e.target === recipeBox || e.target.closest('[data-close]')) recipeBox.close();
+  });
+  recipeBox.addEventListener('close', function () {
+    document.documentElement.style.overflow = '';
+    if (history.state && history.state.recipe) history.back();
+  });
+  window.addEventListener('popstate', function () { if (recipeBox.open) recipeBox.close(); });
 
   function renderPhone() {
     var all = townItems();

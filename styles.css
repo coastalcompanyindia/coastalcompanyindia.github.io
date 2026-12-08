@@ -602,3 +602,14 @@ button.wa-float { border: 0; cursor: pointer; }
 #delivery .min-order { justify-content: center; text-align: center; font-size: 15px; }
 #delivery .min-order strong { font-weight: 500; color: var(--muted); }
 #delivery .min-order::before { content: none; }
+
+/* Centred hero and app text */
+.town-row { text-align: center; }
+.app-section .lead { margin-left: auto; margin-right: auto; }
+@media (max-width: 1020px) {
+  .hero-copy { text-align: center; }
+  .hero-copy .lead, .hero-copy .clock-card { margin-left: auto; margin-right: auto; }
+  .hero-copy .lead { text-wrap: balance; }
+  .hero-copy .cta-row, .hero-copy .clock-top, .hero-copy .clock-slots { justify-content: center; }
+  .hero-copy .clock-card::before { inset: 0 0 auto 0; width: auto; height: 4px; }
+}

@@ -249,24 +249,24 @@
 
   // Same recipes as lib/recipes_data.dart
   var RECIPES = [
-    { item: 'mackerel', min: 40, title: ['Mangalore fish curry', 'ಮಂಗಳೂರು ಮೀನು ಸಾರು', 'மங்களூர் மீன் குழம்பு'], blurb: ['Coconut and red chilli curry with mackerel.', 'ತೆಂಗಿನಕಾಯಿ ಮತ್ತು ಕೆಂಪು ಮೆಣಸಿನ ಬಂಗುಡೆ ಸಾರು.', 'தேங்காய், சிவப்பு மிளகாய் சேர்த்த அயிலை குழம்பு.'] },
-    { item: 'seer', min: 30, title: ['Seer fish fry', 'ಅಂಜಲ್ ಫ್ರೈ', 'வஞ்சிரம் மீன் வறுவல்'], blurb: ['Spicy pan-fried seer slices.', 'ಖಾರದ ತವಾ ಅಂಜಲ್ ಫ್ರೈ.', 'காரமான தவா வஞ்சிரம் வறுவல்.'] },
-    { item: 'prawns', min: 35, title: ['Prawn ghee roast', 'ಸಿಗಡಿ ತುಪ್ಪ ರೋಸ್ಟ್', 'இறால் நெய் ரோஸ்ட்'], blurb: ['Prawns roasted in ghee with a tangy red masala.', 'ಹುಳಿ ಖಾರದ ಕೆಂಪು ಮಸಾಲೆಯಲ್ಲಿ ತುಪ್ಪದ ಸಿಗಡಿ.', 'புளிப்பு கார சிவப்பு மசாலாவில் நெய் இறால்.'] },
-    { item: 'crab', min: 45, title: ['Crab masala', 'ಏಡಿ ಮಸಾಲ', 'நண்டு மசாலா'], blurb: ['Thick pepper and onion masala with mud crab.', 'ಕಾಳುಮೆಣಸು ಈರುಳ್ಳಿಯ ಗಟ್ಟಿ ಏಡಿ ಮಸಾಲ.', 'மிளகு, வெங்காயம் சேர்த்த கெட்டியான நண்டு மசாலா.'] },
-    { item: 'squid', min: 25, title: ['Squid pepper fry', 'ಬೊಂಡಾಸ್ ಪೆಪ್ಪರ್ ಫ್ರೈ', 'கணவாய் மிளகு வறுவல்'], blurb: ['Quick dry fry with black pepper and curry leaves.', 'ಕಾಳುಮೆಣಸು ಕರಿಬೇವಿನ ಬೇಗ ಆಗುವ ಡ್ರೈ ಫ್ರೈ.', 'மிளகு, கறிவேப்பிலை சேர்த்த விரைவான வறுவல்.'] },
-    { item: 'sardine', min: 40, title: ['Sardine kuzhambu', 'ಬೂತಾಯಿ ಹುಳಿ ಸಾರು', 'மத்தி மீன் குழம்பு'], blurb: ['Tangy tamarind gravy, Tamil home style.', 'ತಮಿಳು ಮನೆ ಶೈಲಿಯ ಹುಣಸೆಹುಳಿ ಸಾರು.', 'வீட்டு முறை புளிக்குழம்பு.'] },
-    { item: 'pomfret', min: 30, title: ['Pomfret rava fry', 'ಮಾಂಜಿ ರವಾ ಫ್ರೈ', 'வாவல் ரவா வறுவல்'], blurb: ['Crisp semolina-coated pomfret, Mangalore style.', 'ಮಂಗಳೂರು ಶೈಲಿಯ ಗರಿಗರಿ ರವಾ ಮಾಂಜಿ.', 'மங்களூர் முறையில் மொறுமொறுப்பான ரவா வாவல்.'] },
-    { item: 'seer', min: 40, title: ['Kerala fish curry', 'ಕೇರಳ ಮೀನು ಸಾರು', 'கேரள மீன் கறி'], blurb: ['Red, sour curry with kudampuli and coconut oil.', 'ಕುಡಂಪುಳಿ, ತೆಂಗಿನ ಎಣ್ಣೆಯ ಕೆಂಪು ಹುಳಿ ಸಾರು.', 'குடம்புளி, தேங்காய் எண்ணெய் சேர்த்த சிவப்பு புளிக் கறி.'] },
-    { item: 'salmon', min: 35, title: ['Fish moilee', 'ಮೀನು ಮೊಯ್ಲಿ', 'மீன் மொய்லி'], blurb: ['Mild coconut milk stew with ginger and green chilli.', 'ಶುಂಠಿ, ಹಸಿಮೆಣಸಿನ ಸೌಮ್ಯ ತೆಂಗಿನ ಹಾಲಿನ ಸಾರು.', 'இஞ்சி, பச்சை மிளகாய் சேர்த்த மென்மையான தேங்காய்ப் பால் குழம்பு.'] },
-    { item: 'mackerel', min: 30, title: ['Mackerel masala fry', 'ಬಂಗುಡೆ ಮಸಾಲ ಫ್ರೈ', 'அயிலை மசாலா வறுவல்'], blurb: ['Whole mackerel stuffed with a red masala and pan fried.', 'ಕೆಂಪು ಮಸಾಲೆ ತುಂಬಿದ ಪೂರ್ತಿ ಬಂಗುಡೆ ತವಾ ಫ್ರೈ.', 'சிவப்பு மசாலா நிரப்பிய முழு அயிலை தவா வறுவல்.'] },
-    { item: 'sardine', min: 25, title: ['Sardine pepper fry', 'ಬೂತಾಯಿ ಪೆಪ್ಪರ್ ಫ್ರೈ', 'மத்தி மிளகு வறுவல்'], blurb: ['Small sardines fried with pepper and curry leaves.', 'ಕಾಳುಮೆಣಸು, ಕರಿಬೇವಿನೊಂದಿಗೆ ಹುರಿದ ಬೂತಾಯಿ.', 'மிளகு, கறிவேப்பிலையுடன் வறுத்த மத்தி.'] },
-    { item: 'salmon', min: 35, title: ['Rawas tawa tikka', 'ರಾವಸ್ ತವಾ ಟಿಕ್ಕಾ', 'காலா தவா டிக்கா'], blurb: ['Boneless Indian salmon in a spiced curd marinade.', 'ಮಸಾಲೆ ಮೊಸರಿನಲ್ಲಿ ನೆನೆಸಿದ ಮುಳ್ಳಿಲ್ಲದ ರಾವಸ್.', 'மசாலா தயிரில் ஊறிய முள் இல்லாத காலா மீன்.'] },
-    { item: 'rohu', min: 40, title: ['Rohu macher jhol', 'ರೋಹು ಮಾಚೇರ್ ಝೋಲ್', 'ரோகு மாச்சேர் ஜோல்'], blurb: ['Light Bengali curry with potato and mustard oil.', 'ಆಲೂಗಡ್ಡೆ, ಸಾಸಿವೆ ಎಣ್ಣೆಯ ಹಗುರ ಬಂಗಾಳಿ ಸಾರು.', 'உருளைக்கிழங்கு, கடுகு எண்ணெய் சேர்த்த லேசான வங்காளக் குழம்பு.'] },
-    { item: 'prawns', min: 35, title: ['Chettinad prawn masala', 'ಚೆಟ್ಟಿನಾಡ್ ಸಿಗಡಿ ಮಸಾಲ', 'செட்டிநாடு இறால் மசாலா'], blurb: ['Fennel, pepper and roasted coconut masala.', 'ಸೋಂಪು, ಕಾಳುಮೆಣಸು, ಹುರಿದ ತೆಂಗಿನ ಮಸಾಲೆ.', 'சோம்பு, மிளகு, வறுத்த தேங்காய் மசாலா.'] },
-    { item: 'tiger_prawns', min: 20, title: ['Butter garlic tiger prawns', 'ಬಟರ್ ಗಾರ್ಲಿಕ್ ಟೈಗರ್ ಸಿಗಡಿ', 'பட்டர் கார்லிக் புலி இறால்'], blurb: ['Big prawns tossed in butter, garlic and pepper.', 'ಬೆಣ್ಣೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಕಾಳುಮೆಣಸಿನಲ್ಲಿ ಹುರಿದ ದೊಡ್ಡ ಸಿಗಡಿ.', 'வெண்ணெய், பூண்டு, மிளகில் வதக்கிய பெரிய இறால்.'] },
-    { item: 'crab', min: 35, title: ['Crab rasam', 'ಏಡಿ ರಸಂ', 'நண்டு ரசம்'], blurb: ['Peppery crab soup, good for a cold.', 'ಶೀತಕ್ಕೆ ಒಳ್ಳೆಯ ಕಾಳುಮೆಣಸಿನ ಏಡಿ ರಸಂ.', 'சளிக்கு நல்ல மிளகு நண்டு ரசம்.'] },
-    { item: 'squid', min: 30, title: ['Squid sukka', 'ಬೊಂಡಾಸ್ ಸುಕ್ಕ', 'கணவாய் சுக்கா'], blurb: ['Dry Mangalore-style squid with roasted coconut.', 'ಹುರಿದ ತೆಂಗಿನಕಾಯಿಯ ಮಂಗಳೂರು ಶೈಲಿಯ ಒಣ ಬೊಂಡಾಸ್.', 'வறுத்த தேங்காயுடன் மங்களூர் முறை உலர் கணவாய்.'] },
-    { item: 'prawns', min: 60, title: ['Prawn biryani', 'ಸಿಗಡಿ ಬಿರಿಯಾನಿ', 'இறால் பிரியாணி'], blurb: ['One-pot biryani with mint, curd and ghee.', 'ಪುದೀನ, ಮೊಸರು, ತುಪ್ಪದ ಒಂದೇ ಪಾತ್ರೆಯ ಬಿರಿಯಾನಿ.', 'புதினா, தயிர், நெய் சேர்த்த ஒரே பாத்திர பிரியாணி.'] }
+    { id: 'mangalore_fish_curry', item: 'mackerel', min: 40, title: ['Mangalore fish curry', 'ಮಂಗಳೂರು ಮೀನು ಸಾರು', 'மங்களூர் மீன் குழம்பு'], blurb: ['Coconut and red chilli curry with mackerel.', 'ತೆಂಗಿನಕಾಯಿ ಮತ್ತು ಕೆಂಪು ಮೆಣಸಿನ ಬಂಗುಡೆ ಸಾರು.', 'தேங்காய், சிவப்பு மிளகாய் சேர்த்த அயிலை குழம்பு.'] },
+    { id: 'seer_fry', item: 'seer', min: 30, title: ['Seer fish fry', 'ಅಂಜಲ್ ಫ್ರೈ', 'வஞ்சிரம் மீன் வறுவல்'], blurb: ['Spicy pan-fried seer slices.', 'ಖಾರದ ತವಾ ಅಂಜಲ್ ಫ್ರೈ.', 'காரமான தவா வஞ்சிரம் வறுவல்.'] },
+    { id: 'prawn_ghee_roast', item: 'prawns', min: 35, title: ['Prawn ghee roast', 'ಸಿಗಡಿ ತುಪ್ಪ ರೋಸ್ಟ್', 'இறால் நெய் ரோஸ்ட்'], blurb: ['Prawns roasted in ghee with a tangy red masala.', 'ಹುಳಿ ಖಾರದ ಕೆಂಪು ಮಸಾಲೆಯಲ್ಲಿ ತುಪ್ಪದ ಸಿಗಡಿ.', 'புளிப்பு கார சிவப்பு மசாலாவில் நெய் இறால்.'] },
+    { id: 'crab_masala', item: 'crab', min: 45, title: ['Crab masala', 'ಏಡಿ ಮಸಾಲ', 'நண்டு மசாலா'], blurb: ['Thick pepper and onion masala with mud crab.', 'ಕಾಳುಮೆಣಸು ಈರುಳ್ಳಿಯ ಗಟ್ಟಿ ಏಡಿ ಮಸಾಲ.', 'மிளகு, வெங்காயம் சேர்த்த கெட்டியான நண்டு மசாலா.'] },
+    { id: 'squid_pepper_fry', item: 'squid', min: 25, title: ['Squid pepper fry', 'ಬೊಂಡಾಸ್ ಪೆಪ್ಪರ್ ಫ್ರೈ', 'கணவாய் மிளகு வறுவல்'], blurb: ['Quick dry fry with black pepper and curry leaves.', 'ಕಾಳುಮೆಣಸು ಕರಿಬೇವಿನ ಬೇಗ ಆಗುವ ಡ್ರೈ ಫ್ರೈ.', 'மிளகு, கறிவேப்பிலை சேர்த்த விரைவான வறுவல்.'] },
+    { id: 'meen_kuzhambu', item: 'sardine', min: 40, title: ['Sardine kuzhambu', 'ಬೂತಾಯಿ ಹುಳಿ ಸಾರು', 'மத்தி மீன் குழம்பு'], blurb: ['Tangy tamarind gravy, Tamil home style.', 'ತಮಿಳು ಮನೆ ಶೈಲಿಯ ಹುಣಸೆಹುಳಿ ಸಾರು.', 'வீட்டு முறை புளிக்குழம்பு.'] },
+    { id: 'pomfret_rava_fry', item: 'pomfret', min: 30, title: ['Pomfret rava fry', 'ಮಾಂಜಿ ರವಾ ಫ್ರೈ', 'வாவல் ரவா வறுவல்'], blurb: ['Crisp semolina-coated pomfret, Mangalore style.', 'ಮಂಗಳೂರು ಶೈಲಿಯ ಗರಿಗರಿ ರವಾ ಮಾಂಜಿ.', 'மங்களூர் முறையில் மொறுமொறுப்பான ரவா வாவல்.'] },
+    { id: 'kerala_meen_curry', item: 'seer', min: 40, title: ['Kerala fish curry', 'ಕೇರಳ ಮೀನು ಸಾರು', 'கேரள மீன் கறி'], blurb: ['Red, sour curry with kudampuli and coconut oil.', 'ಕುಡಂಪುಳಿ, ತೆಂಗಿನ ಎಣ್ಣೆಯ ಕೆಂಪು ಹುಳಿ ಸಾರು.', 'குடம்புளி, தேங்காய் எண்ணெய் சேர்த்த சிவப்பு புளிக் கறி.'] },
+    { id: 'fish_moilee', item: 'salmon', min: 35, title: ['Fish moilee', 'ಮೀನು ಮೊಯ್ಲಿ', 'மீன் மொய்லி'], blurb: ['Mild coconut milk stew with ginger and green chilli.', 'ಶುಂಠಿ, ಹಸಿಮೆಣಸಿನ ಸೌಮ್ಯ ತೆಂಗಿನ ಹಾಲಿನ ಸಾರು.', 'இஞ்சி, பச்சை மிளகாய் சேர்த்த மென்மையான தேங்காய்ப் பால் குழம்பு.'] },
+    { id: 'bangude_masala_fry', item: 'mackerel', min: 30, title: ['Mackerel masala fry', 'ಬಂಗುಡೆ ಮಸಾಲ ಫ್ರೈ', 'அயிலை மசாலா வறுவல்'], blurb: ['Whole mackerel stuffed with a red masala and pan fried.', 'ಕೆಂಪು ಮಸಾಲೆ ತುಂಬಿದ ಪೂರ್ತಿ ಬಂಗುಡೆ ತವಾ ಫ್ರೈ.', 'சிவப்பு மசாலா நிரப்பிய முழு அயிலை தவா வறுவல்.'] },
+    { id: 'mathi_varuval', item: 'sardine', min: 25, title: ['Sardine pepper fry', 'ಬೂತಾಯಿ ಪೆಪ್ಪರ್ ಫ್ರೈ', 'மத்தி மிளகு வறுவல்'], blurb: ['Small sardines fried with pepper and curry leaves.', 'ಕಾಳುಮೆಣಸು, ಕರಿಬೇವಿನೊಂದಿಗೆ ಹುರಿದ ಬೂತಾಯಿ.', 'மிளகு, கறிவேப்பிலையுடன் வறுத்த மத்தி.'] },
+    { id: 'rawas_tikka', item: 'salmon', min: 35, title: ['Rawas tawa tikka', 'ರಾವಸ್ ತವಾ ಟಿಕ್ಕಾ', 'காலா தவா டிக்கா'], blurb: ['Boneless Indian salmon in a spiced curd marinade.', 'ಮಸಾಲೆ ಮೊಸರಿನಲ್ಲಿ ನೆನೆಸಿದ ಮುಳ್ಳಿಲ್ಲದ ರಾವಸ್.', 'மசாலா தயிரில் ஊறிய முள் இல்லாத காலா மீன்.'] },
+    { id: 'macher_jhol', item: 'rohu', min: 40, title: ['Rohu macher jhol', 'ರೋಹು ಮಾಚೇರ್ ಝೋಲ್', 'ரோகு மாச்சேர் ஜோல்'], blurb: ['Light Bengali curry with potato and mustard oil.', 'ಆಲೂಗಡ್ಡೆ, ಸಾಸಿವೆ ಎಣ್ಣೆಯ ಹಗುರ ಬಂಗಾಳಿ ಸಾರು.', 'உருளைக்கிழங்கு, கடுகு எண்ணெய் சேர்த்த லேசான வங்காளக் குழம்பு.'] },
+    { id: 'chettinad_prawn_masala', item: 'prawns', min: 35, title: ['Chettinad prawn masala', 'ಚೆಟ್ಟಿನಾಡ್ ಸಿಗಡಿ ಮಸಾಲ', 'செட்டிநாடு இறால் மசாலா'], blurb: ['Fennel, pepper and roasted coconut masala.', 'ಸೋಂಪು, ಕಾಳುಮೆಣಸು, ಹುರಿದ ತೆಂಗಿನ ಮಸಾಲೆ.', 'சோம்பு, மிளகு, வறுத்த தேங்காய் மசாலா.'] },
+    { id: 'butter_garlic_tiger_prawns', item: 'tiger_prawns', min: 20, title: ['Butter garlic tiger prawns', 'ಬಟರ್ ಗಾರ್ಲಿಕ್ ಟೈಗರ್ ಸಿಗಡಿ', 'பட்டர் கார்லிக் புலி இறால்'], blurb: ['Big prawns tossed in butter, garlic and pepper.', 'ಬೆಣ್ಣೆ, ಬೆಳ್ಳುಳ್ಳಿ, ಕಾಳುಮೆಣಸಿನಲ್ಲಿ ಹುರಿದ ದೊಡ್ಡ ಸಿಗಡಿ.', 'வெண்ணெய், பூண்டு, மிளகில் வதக்கிய பெரிய இறால்.'] },
+    { id: 'nandu_rasam', item: 'crab', min: 35, title: ['Crab rasam', 'ಏಡಿ ರಸಂ', 'நண்டு ரசம்'], blurb: ['Peppery crab soup, good for a cold.', 'ಶೀತಕ್ಕೆ ಒಳ್ಳೆಯ ಕಾಳುಮೆಣಸಿನ ಏಡಿ ರಸಂ.', 'சளிக்கு நல்ல மிளகு நண்டு ரசம்.'] },
+    { id: 'squid_sukka', item: 'squid', min: 30, title: ['Squid sukka', 'ಬೊಂಡಾಸ್ ಸುಕ್ಕ', 'கணவாய் சுக்கா'], blurb: ['Dry Mangalore-style squid with roasted coconut.', 'ಹುರಿದ ತೆಂಗಿನಕಾಯಿಯ ಮಂಗಳೂರು ಶೈಲಿಯ ಒಣ ಬೊಂಡಾಸ್.', 'வறுத்த தேங்காயுடன் மங்களூர் முறை உலர் கணவாய்.'] },
+    { id: 'prawn_biryani', item: 'prawns', min: 60, title: ['Prawn biryani', 'ಸಿಗಡಿ ಬಿರಿಯಾನಿ', 'இறால் பிரியாணி'], blurb: ['One-pot biryani with mint, curd and ghee.', 'ಪುದೀನ, ಮೊಸರು, ತುಪ್ಪದ ಒಂದೇ ಪಾತ್ರೆಯ ಬಿರಿಯಾನಿ.', 'புதினா, தயிர், நெய் சேர்த்த ஒரே பாத்திர பிரியாணி.'] }
   ];
 
   // ---------- Line drawings (no photos) ----------
@@ -495,7 +495,6 @@
 
   var showAllRecipes = false;
   function renderRecipes() {
-    var wave = '<svg class="r-wave" viewBox="0 0 400 40" preserveAspectRatio="none"><path d="M0 22 C 80 6 160 34 240 20 C 310 8 360 16 400 12 L400 40 L0 40 Z" fill="#fff"/><path d="M0 22 C 80 6 160 34 240 20 C 310 8 360 16 400 12" fill="none" stroke="#AE7E44" stroke-width="2"/></svg>';
     // Only recipes for fish the shop sells.
     var sold = RECIPES.filter(function (r) { return townItems().some(function (i) { return i.id === r.item; }); });
     var list = showAllRecipes ? sold : sold.slice(0, 6);
@@ -504,9 +503,9 @@
     more.textContent = tr('rec_all').replace('{n}', sold.length);
     document.getElementById('recipe-grid').innerHTML = list.map(function (r) {
       var item = itemById(r.item);
-      var pic = art(item.cat, '#FFFFFF', 'rgba(255,255,255,.06)', '#D8B47C', item.id).replace('<svg ', '<svg class="r-art" ');
+      var pic = '<img src="img/dishes/' + r.id + '.jpg" alt="' + esc(pick(r.title)) + '" loading="lazy" width="1200" height="800">';
       return '<article class="recipe reveal in"><div class="recipe-top">' + pic +
-        '<span class="time">' + r.min + ' ' + esc(tr('min')) + '</span>' + wave + '</div>' +
+        '<span class="time">' + r.min + ' ' + esc(tr('min')) + '</span></div>' +
         '<div class="recipe-body"><h3>' + esc(pick(r.title)) + '</h3><p>' + esc(pick(r.blurb)) + '</p>' +
         '<span class="uses">' + esc(tr('uses')) + ': ' + esc(pick(item.name)) + '</span></div></article>';
     }).join('');

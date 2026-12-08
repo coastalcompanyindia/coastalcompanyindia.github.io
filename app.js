@@ -79,6 +79,7 @@
     rec_kitchen: ['From your kitchen', 'ನಿಮ್ಮ ಅಡುಗೆಮನೆಯಿಂದ', 'உங்கள் சமையலறையிலிருந்து', 'आपकी रसोई से'],
     sig_tab: ['Pickle & masala', 'ಉಪ್ಪಿನಕಾಯಿ & ಮಸಾಲ', 'ஊறுகாய் & மசாலா', 'अचार और मसाला'],
     dl_short: ['Download app', 'ಆ್ಯಪ್ ಡೌನ್‌ಲೋಡ್', 'ஆப் பதிவிறக்கு', 'ऐप डाउनलोड करें'],
+    up_to_km: ['Up to {n} km', '{n} ಕಿ.ಮೀ ವರೆಗೆ', '{n} கி.மீ வரை', '{n} km तक'],
     chat_hi: ['Hi! What would you like to know?', 'ನಮಸ್ಕಾರ! ನಿಮಗೆ ಏನು ತಿಳಿಯಬೇಕು?', 'வணக்கம்! என்ன தெரிந்துகொள்ள வேண்டும்?', 'नमस्ते! आप क्या जानना चाहते हैं?'],
     chat_wa: ['Chat with us on WhatsApp', 'WhatsApp ನಲ್ಲಿ ಮಾತನಾಡಿ', 'WhatsApp-இல் பேசுங்கள்', 'WhatsApp पर बात करें'],
     sig_soon: ['Coming soon', 'ಶೀಘ್ರದಲ್ಲೇ', 'விரைவில்', 'जल्द आ रहा है'],
@@ -264,13 +265,6 @@
   // Our own pictures, with the logo (same as lib/photos.dart)
   var PHOTOS = {};
   ITEMS.forEach(function (i) { PHOTOS[i.id] = 'img/fish/' + i.id + '.jpg?v=3'; });
-
-  // Same zones as lib/logic.dart
-  var ZONES = [
-    { n: 1, from: 0, to: 5, fee: 15, free: 2000 },
-    { n: 2, from: 5, to: 12, fee: 15, free: 2000 },
-    { n: 3, from: 12, to: 25, fee: 15, free: 3000 }
-  ];
 
   // Made from the app's recipes: recipes.js, by tool/export_recipes_test.dart.
   var RECIPES = Object.keys(window.COASTAL_RECIPES || {}).map(function (id) {
@@ -484,19 +478,12 @@
   }
 
   function renderZones() {
-    if (pre()) {
-      document.getElementById('zones').innerHTML = '<div class="zone reveal in"><span class="zone-badge">₹</span>' +
-        '<div><h3>' + esc(tr('per_km_t')) + '</h3><p>0 ' + esc(tr('to')) + ' 15 ' + esc(tr('km')) + '</p></div>' +
-        '<div class="fee"><b>₹15</b><small>' + esc(tr('per_km')) + '</small></div></div>';
-      return;
-    }
-    document.getElementById('zones').innerHTML = ZONES.map(function (z) {
-      var range = z.from + ' ' + tr('to') + ' ' + z.to + ' ' + tr('km');
-      var free = tr('free_from').replace('{n}', '₹' + z.free);
-      return '<div class="zone reveal in"><span class="zone-badge">' + z.n + '</span>' +
-        '<div><h3>' + esc(tr('zone')) + ' ' + z.n + '</h3><p>' + esc(range) + '</p></div>' +
-        '<div class="fee"><b>₹' + z.fee + ' <span class="per">' + esc(tr('per_km')) + '</span></b><small>' + esc(free) + '</small></div></div>';
-    }).join('');
+    var rate = '<b>₹15 <small>' + esc(tr('per_km')) + '</small></b>';
+    // Bangalore: free delivery from an amount, by distance.
+    var free = pre() ? '' : '<ul>' + [[12, 2000], [25, 3000]].map(function (f) {
+      return '<li><span>' + esc(tr('up_to_km').replace('{n}', f[0])) + '</span><span>' + esc(tr('free_from').replace('{n}', '₹' + f[1])) + '</span></li>';
+    }).join('') + '</ul>';
+    document.getElementById('zones').innerHTML = '<div class="rate reveal in">' + rate + free + '</div>';
   }
 
   function itemById(id) { for (var i = 0; i < ITEMS.length; i++) if (ITEMS[i].id === id) return ITEMS[i]; return null; }

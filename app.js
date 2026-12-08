@@ -138,9 +138,9 @@
     foot_hours_t: ['Bookings', 'ಬುಕಿಂಗ್', 'முன்பதிவு'],
     credits_t: ['Photo credits', 'ಫೋಟೋ ಕೃಪೆ', 'புகைப்பட நன்றி'],
     credits_d: [
-      'Fish photos from Pexels and Wikimedia Commons, cropped and resized by us. Commons photos are shared under the same licence as each original.',
-      'ಮೀನಿನ ಫೋಟೋಗಳು Pexels ಮತ್ತು Wikimedia Commons ನಿಂದ; ನಾವು ಕತ್ತರಿಸಿ ಗಾತ್ರ ಬದಲಿಸಿದ್ದೇವೆ. Commons ಫೋಟೋಗಳು ಮೂಲದ ಅದೇ ಪರವಾನಗಿಯಲ್ಲಿವೆ.',
-      'மீன் புகைப்படங்கள் Pexels, Wikimedia Commons இலிருந்து; நாங்கள் வெட்டி அளவு மாற்றியுள்ளோம். Commons புகைப்படங்கள் மூலத்தின் அதே உரிமத்தில் உள்ளன.'
+      'Our product pictures are made with AI. The fish you get may look a little different.',
+      'ನಮ್ಮ ಉತ್ಪನ್ನಗಳ ಚಿತ್ರಗಳನ್ನು AI ಬಳಸಿ ಮಾಡಲಾಗಿದೆ. ನಿಮಗೆ ಸಿಗುವ ಮೀನು ಸ್ವಲ್ಪ ಬೇರೆಯಾಗಿ ಕಾಣಬಹುದು.',
+      'எங்கள் பொருட்களின் படங்கள் AI மூலம் உருவாக்கப்பட்டவை. உங்களுக்குக் கிடைக்கும் மீன் சற்று வேறுபட்டுத் தெரியலாம்.'
     ],
     foot_hours: [
       'Daily until 9 AM · Delivery 9 AM – 11 AM and 4 PM – 7 PM',
@@ -236,35 +236,9 @@
     { id: 'squid_small', cat: 'squid', price: 600, tn: 600, only: 'tn', cuts: ['cleaned', 'whole'], name: ['Squid, small', 'ಬೊಂಡಾಸ್, ಸಣ್ಣದು', 'கணவாய், சிறியது', 'स्क्विड, छोटा'] }
   ];
 
-  // Real photos from Pexels and Wikimedia Commons (same as lib/photos.dart)
-  var C = 'https://commons.wikimedia.org/wiki/File:';
-  var PHOTOS = {
-    seer: { src: 'img/fish/seer.jpg?v=2', by: 'Change C.C', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/seafood-on-ice-20810995/' },
-    pomfret: { src: 'img/fish/pomfret.jpg?v=2', by: 'Change C.C', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fish-on-ice-20810997/' },
-    mackerel: { src: 'img/fish/mackerel.jpg?v=2', by: 'Masuma Rahaman', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-mackerel-with-tomatoes-and-spices-38986308/' },
-    sardine: { src: 'img/fish/sardine.jpg?v=2', by: 'Ilaria M', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fish-on-plate-8886399/' },
-    salmon: { src: 'img/fish/salmon.jpg?v=2', by: 'Salil Kumar Mukherjee', lic: 'CC BY-SA 4.0', page: C + 'Indian_Salmon_(Gurjali)_fish.jpg' },
-    rohu: { src: 'img/fish/rohu.jpg?v=2', by: 'Masuma Rahaman', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-fish-steaks-with-herbs-and-lime-38220999/' },
-    prawns: { src: 'img/fish/prawns.jpg?v=2', by: 'Valeria Boltneva', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/shrimps-in-a-bowl-21771246/' },
-    tiger_prawns: { src: 'img/fish/tiger_prawns.jpg?v=2', by: 'Engin Akyurt', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-raw-shrimp-on-ice-at-seafood-market-33653815/' },
-    crab: { src: 'img/fish/crab.jpg?v=2', by: 'Susan Slater', lic: 'CC BY-SA 4.0', page: C + '200_-_puu_talay.jpg' },
-    squid: { src: 'img/fish/squid.jpg?v=2', by: 'FOX', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-squid-and-greens-on-outdoor-table-setting-41338926/' },
-    katla: { src: 'img/fish/katla.jpg?v=2', by: 'Evgeniy Alekseyev', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/raw-fish-with-ingredients-on-black-surface-7330328/' },
-    tilapia: { src: 'img/fish/tilapia.jpg?v=2', by: 'Kindel Media', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/displayed-raw-tilapia-on-a-row-8352786/' },
-    roopchand: { src: 'img/fish/roopchand.jpg?v=2', by: 'Ivo Brasil', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fisherman-holding-fish-20051836/' },
-    netholi: { src: 'img/fish/netholi.jpg?v=2', by: 'Mahmoud Yahyaoui', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/close-up-of-a-stack-of-freshly-caught-fish-14930024/' },
-    lady_fish: { src: 'img/fish/lady_fish.jpg?v=2', by: 'Tanha Tamanna Syed', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fresh-fish-displayed-on-banana-leaves-in-market-38022655/' },
-    tuna_little: { src: 'img/fish/tuna_little.jpg?v=2', by: 'ArtHouse Studio', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/fishes-on-the-ground-4628207/' },
-    yellowfin_tuna: { src: 'img/fish/yellowfin_tuna.jpg?v=2', by: 'Deane Bayas', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/tuna-meat-in-close-up-shot-14062112/' },
-    chaalai_mathi: { src: 'img/fish/chaalai_mathi.jpg?v=2', by: 'Engin Akyurt', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/close-up-shot-of-raw-fish-10892488/' },
-    sea_prawns: { src: 'img/fish/sea_prawns.jpg?v=2', by: 'Valeria Boltneva', lic: 'Pexels licence', page: 'https://www.pexels.com/photo/raw-shrimps-and-ice-fragments-with-lemon-slices-7474196/' },
-    karimeen: { src: 'img/fish/karimeen.jpg?v=2', by: 'Navaneeth Sini George', lic: 'CC BY 4.0', page: 'https://commons.wikimedia.org/wiki/File:Etroplus_suratensis_324429207.jpg' },
-    black_pomfret: { src: 'img/fish/black_pomfret.jpg?v=2', by: 'Vinoda mamatharai', lic: 'CC BY-SA 4.0', page: 'https://commons.wikimedia.org/wiki/File:Black_pomfret_fish.jpg' }
-  };
-
-  // Sizes of the same fish share one photo (same as kPhotoAlias in lib/photos.dart)
-  var ALIAS = {'seer_big': 'seer', 'pomfret_big': 'pomfret', 'mackerel_small': 'mackerel', 'squid_small': 'squid', 'karimeen_big': 'karimeen', 'lady_fish_small': 'lady_fish', 'katla_1': 'katla', 'katla_2': 'katla', 'katla_3': 'katla'};
-  for (var ak in ALIAS) PHOTOS[ak] = PHOTOS[ALIAS[ak]];
+  // Our own pictures, with the logo (same as lib/photos.dart)
+  var PHOTOS = {};
+  ITEMS.forEach(function (i) { PHOTOS[i.id] = 'img/fish/' + i.id + '.jpg?v=3'; });
 
   // Same zones as lib/logic.dart
   var ZONES = [
@@ -478,7 +452,7 @@
   // The shop's own photo, the stock photo, or a drawing.
   function photoOf(i) {
     if (i.photo) return API + '/storage/v1/object/public/item-photos/' + encodeURI(i.photo);
-    return PHOTOS[i.id] ? PHOTOS[i.id].src : null;
+    return PHOTOS[i.id] || null;
   }
 
   function renderCatch() {
@@ -550,18 +524,8 @@
     }).join('');
   }
 
-  function renderCredits() {
-    var seen = {};
-    document.getElementById('credits-list').innerHTML = ITEMS.filter(function (i) {
-      var p = PHOTOS[i.id]; if (!p || seen[p.src]) return false; seen[p.src] = 1; return true;
-    }).map(function (i) {
-      var p = PHOTOS[i.id];
-      return '<li>' + esc(pick(i.name)) + ': <a href="' + p.page + '" target="_blank" rel="noopener">' + esc(p.by) + '</a>, ' + esc(p.lic) + '</li>';
-    }).join('');
-  }
-
   function renderAll() {
-    applyText(); renderFilters(); renderCatch(); renderCuts(); renderZones(); renderRecipes(); renderPhone(); renderCredits(); tick();
+    applyText(); renderFilters(); renderCatch(); renderCuts(); renderZones(); renderRecipes(); renderPhone(); tick();
   }
 
   // ---------- 9 AM countdown, Bangalore time ----------

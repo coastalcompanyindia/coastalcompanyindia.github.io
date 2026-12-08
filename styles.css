@@ -260,7 +260,7 @@ html[lang="kn"] .eyebrow, html[lang="ta"] .eyebrow, html[lang="kn"] .btn, html[l
 .note { text-align: center; margin-top: 30px; font-size: 13px; color: var(--muted); }
 .note.light { color: #8FA4BD; }
 
-.fish-card .art.photo { height: 170px; background: var(--mist); }
+.fish-card .art.photo { height: auto; aspect-ratio: 3 / 2; background: var(--mist); }
 .fish-card .art.photo::after { display: none; }
 .fish-card .art.photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
 .fish-card:hover .art.photo img { transform: scale(1.05); }

@@ -122,12 +122,8 @@
       'ಅದೇ ದಿನದ ಡೆಲಿವರಿಗೆ ಬೆಳಿಗ್ಗೆ 9ರೊಳಗೆ ಬುಕ್ ಮಾಡಿ, ಅಥವಾ ಬೇಕಿದ್ದರೆ ನಾಳೆಯನ್ನು ಆಯ್ಕೆ ಮಾಡಿ. 9 – 11 ಅಥವಾ 4 – 8 ಆಯ್ಕೆ ಮಾಡಿ. 9ರ ನಂತರ ಮಾಡಿದರೆ ಮರುದಿನ ಬರುತ್ತದೆ.',
       'அதே நாள் டெலிவரிக்கு காலை 9க்குள் முன்பதிவு செய்யுங்கள், வேண்டுமானால் நாளையைத் தேர்வு செய்யலாம். 9 – 11 அல்லது 4 – 8 தேர்வு செய்யுங்கள். 9க்குப் பிறகு செய்தால் அடுத்த நாள் வரும்.'
     ],
-    q2: ['Why can the final bill differ from the estimate?', 'ಅಂತಿಮ ಬಿಲ್ ಅಂದಾಜಿಗಿಂತ ಏಕೆ ಬೇರೆ ಆಗಬಹುದು?', 'இறுதி பில் மதிப்பீட்டிலிருந்து ஏன் மாறலாம்?'],
-    a2: [
-      'Seafood is priced per kg. We weigh your order at the shop before cleaning it, and you pay for that weight. After cleaning, it weighs less.',
-      'ಬೆಲೆ ಪ್ರತಿ ಕೆ.ಜಿಗೆ. ಅಂಗಡಿಯಲ್ಲಿ ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ಆ ತೂಕಕ್ಕೆ ಪಾವತಿಸುತ್ತೀರಿ. ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.',
-      'விலை ஒரு கிலோவுக்கு. கடையில் சுத்தம் செய்வதற்கு முன் எடை போட்டு, அந்த எடைக்கு செலுத்துகிறீர்கள். சுத்தம் செய்த பின் எடை குறையும்.'
-    ],
+    q2: ['How is the weight billed?', 'ತೂಕಕ್ಕೆ ಬಿಲ್ ಹೇಗೆ?', 'எடைக்கு பில் எப்படி?'],
+    a2: ['Seafood is priced per kg. You pay for exactly the weight you book, plus delivery. We weigh it before cleaning. After cleaning, it weighs less.', 'ಬೆಲೆ ಪ್ರತಿ ಕೆ.ಜಿಗೆ. ನೀವು ಬುಕ್ ಮಾಡಿದ ತೂಕಕ್ಕೆ ಮಾತ್ರ ಪಾವತಿ, ಜೊತೆಗೆ ಡೆಲಿವರಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡುತ್ತೇವೆ. ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.', 'விலை ஒரு கிலோவுக்கு. நீங்கள் முன்பதிவு செய்த எடைக்கு மட்டுமே கட்டணம், கூடவே டெலிவரி. சுத்தம் செய்வதற்கு முன் எடை போடுவோம். சுத்தம் செய்த பின் எடை குறையும்.'],
     q3: ['Do you sell other groceries?', 'ಬೇರೆ ದಿನಸಿ ಮಾರುತ್ತೀರಾ?', 'மற்ற மளிகைப் பொருட்கள் விற்கிறீர்களா?'],
     a3: [
       'No. We sell only our own fresh seafood. Recipes list the other ingredients for you to use from your kitchen.',
@@ -190,8 +186,8 @@
     s2_d: ['We weigh it before cleaning, then clean and cut it exactly the way you asked.', 'ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನಂತರ ನೀವು ಕೇಳಿದಂತೆಯೇ ಸ್ವಚ್ಛಗೊಳಿಸಿ ಕತ್ತರಿಸುತ್ತೇವೆ.', 'சுத்தம் செய்வதற்கு முன் எடை போட்டு, பிறகு நீங்கள் கேட்டபடியே சுத்தம் செய்து வெட்டுகிறோம்.'],
     s2_t_pre: ['Pay online', 'ಆನ್‌ಲೈನ್ ಪಾವತಿ', 'ஆன்லைனில் கட்டணம்'],
     s2_d_pre: ['Pay when you book, by UPI, card or net banking. The price is fixed.', 'ಬುಕ್ ಮಾಡುವಾಗಲೇ UPI, ಕಾರ್ಡ್ ಅಥವಾ ನೆಟ್ ಬ್ಯಾಂಕಿಂಗ್ ಮೂಲಕ ಪಾವತಿಸಿ. ಬೆಲೆ ನಿಗದಿ.', 'முன்பதிவின்போதே UPI, கார்டு அல்லது நெட் பேங்கிங் மூலம் செலுத்துங்கள். விலை நிலையானது.'],
-    s3_t: ['Final bill', 'ಅಂತಿಮ ಬಿಲ್', 'இறுதி பில்'],
-    s3_d: ['You pay for the weight before cleaning. After cleaning, it weighs less.', 'ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲಿನ ತೂಕಕ್ಕೆ ಪಾವತಿ. ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.', 'சுத்தம் செய்வதற்கு முன் உள்ள எடைக்கு கட்டணம். சுத்தம் செய்த பின் எடை குறையும்.'],
+    s3_t: ['You pay for exactly the weight you book', 'ಬುಕ್ ಮಾಡಿದ ತೂಕಕ್ಕೆ ಮಾತ್ರ ಪಾವತಿ', 'முன்பதிவு செய்த எடைக்கு மட்டுமே கட்டணம்'],
+    s3_d: ['Book 1 kg, pay for 1 kg. We weigh it before cleaning. After cleaning, it weighs less.', '1 ಕೆ.ಜಿ ಬುಕ್ ಮಾಡಿದರೆ 1 ಕೆ.ಜಿಗೆ ಪಾವತಿ. ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡುತ್ತೇವೆ. ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.', '1 கிலோ முன்பதிவு செய்தால் 1 கிலோவுக்குத்தான் கட்டணம். சுத்தம் செய்வதற்கு முன் எடை போடுவோம். சுத்தம் செய்த பின் எடை குறையும்.'],
     s3_t_pre: ['Weighed, then cleaned', 'ತೂಕ, ನಂತರ ಸ್ವಚ್ಛ', 'எடை, பிறகு சுத்தம்'],
     s3_d_pre: ['The exact weight you booked, weighed before cleaning, then cut the way you asked. After cleaning, it weighs less.', 'ನೀವು ಬುಕ್ ಮಾಡಿದ ನಿಖರ ತೂಕ, ಸ್ವಚ್ಛಗೊಳಿಸುವ ಮೊದಲು ತೂಕ ಮಾಡಿ, ನಂತರ ನೀವು ಕೇಳಿದಂತೆ ಕತ್ತರಿಸುತ್ತೇವೆ. ಸ್ವಚ್ಛಗೊಳಿಸಿದ ನಂತರ ತೂಕ ಕಡಿಮೆಯಾಗುತ್ತದೆ.', 'நீங்கள் முன்பதிவு செய்த சரியான எடை, சுத்தம் செய்வதற்கு முன் எடை போட்டு, பிறகு நீங்கள் கேட்டபடி வெட்டுகிறோம். சுத்தம் செய்த பின் எடை குறையும்.'],
     s4_d_pre: ['Delivered the next day in the slot you chose. Nothing to pay at the door.', 'ನೀವು ಆಯ್ಕೆ ಮಾಡಿದ ಸಮಯದಲ್ಲಿ ಮರುದಿನ ತಲುಪಿಸುತ್ತೇವೆ. ಬಾಗಿಲಲ್ಲಿ ಪಾವತಿ ಇಲ್ಲ.', 'நீங்கள் தேர்வு செய்த நேரத்தில் அடுத்த நாள் கொண்டு வருகிறோம். வாசலில் கட்டணம் இல்லை.'],
@@ -322,7 +318,7 @@
   }
 
   // ---------- Towns ----------
-  // 'door': book before 9 AM, pay at the door after weighing, zones, cancel until 9 AM.
+  // 'door': book before 9 AM, fixed weight, pay at the door, zones, cancel until 9 AM.
   // 'pre': book by 11:59 PM for the next day, pay online (Razorpay), fixed weight,
   //        Rs 15 per km up to 15 km, no cancelling. soon: shows "opening soon".
   var TOWNS = {
